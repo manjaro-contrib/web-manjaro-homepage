@@ -6,7 +6,7 @@ enable = "true"
 name = "Starlabs"
 intro = "Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, we decided to make one..."
 type = "hardware"
-image = "Star_LabTop_MK4.png"
+image = "Star_LabTop_MK4"
 buylink = "https://starlabs.systems/"
 datasheetcontent = [
 	"CPU",
