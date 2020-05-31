@@ -1,36 +1,33 @@
 +++
 class= "hardware"
 model = "Star Lite MK2"
-subdescription = "Manjaro XFCE pre-installed"
+subdescription = "Manjaro GNOME, KDE Plasma or XFCE pre-installed"
 pricebefore = "From "
-price = "1.099,00 EUR"
+price = "452.22 EUR"
 enable = "true"
-name = "Tuxedo Intro"
-intro = "We've partnered with computer manufacturers to provide the best Zorin OS experience out of the box.Every purchase helps contribute to the Zorin OS project."
+name = "Starlabs"
+intro = "Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, we decided to make one..."
 type = "hardware"
-image = "Manjaro-InfinityBook-Pro-15"
-buylink = "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks/15-16-inch/Manjaro-InfinityBook-Pro-15.tuxedo#"
+image = "Star_Lite_MK2.png"
+buylink = "https://starlabs.systems/pages/star-lite"
 datasheetcontent = [
 	"CPU",
-	"Intel® i5 to i7",
-	"GPU",
-	"from 17.4.2020: Intel Core i5-10210U (4x 1.6-4.2GHz Quad-Core, 8 Threads, 6MB Cache, 15W TDP) or i7",
+	"Intel® Pentium™ N4200 with Intel® HD 505 graphics",
 	"RAM",
-	"from 8 GB 1x 8GB 2666Mhz to 64GB",
+	"8 GB 1600MHz LPDDR3 onboard",
 	"Storage",
-	"250GB Samsung 860 EVO M.2 SATAIII to 2000GB",
+	"240GB Star Drive SSD, 560MB/s read 540MB/s write",
 	"Display",
-	"13.3\"",
+	"11.6\" 1920x1080 IPS hybrid, matte with glass overlay",
 	"Keyboard",
-	"backlit with Manjaro super-key",
+	"LED backlit",
 	"Ports",
-	"2x USB 3.1 Typ-A Gen1 up to 5Gbit/s, 1x USB Typ-C 3.1 Gen2 with Thunderbolt 3 incl. DisplayPort (max. 3840x2160@60Hz) and Charging-Function (USB Power-Delivery /USB-PD / DC-IN; Needs 19-20V charger) Additionally, external dedicated graphics cards (eGPU) are supported by the Thunderbolt 3 port! 1x MiniDisplayPort 1.3 (max.3840x2160@60Hz) 1x HDMI 1.4b with HDCP (max. 2560x1600@60Hz; 3840x2160@30Hz) 1x Headphones 1x Microphone 1x Gigabit-LAN-Port 1x Charging port 1x Card-Reader 1x Kensington",
+	"USB 3.0 Type A, USB 2.0 Type A, Micro HDMI, 3.5mm Headphone Jack, MicroSD card reader",
 	"Dimension",
-	"45cm x 27cm x 7cm",
+	"mm x mm x 13.6mm",
 	"Weight",
-	"2 kg",
+	"1.1 kg",
 	"Battery",
-	"Large 54 Wh lithium-ion battery, 12H"
+	"Up to 7H"
 	]
 +++
-

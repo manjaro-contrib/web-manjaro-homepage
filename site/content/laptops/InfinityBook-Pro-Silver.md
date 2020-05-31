@@ -3,7 +3,7 @@ class= "hardware"
 model = "InfinityBook Pro Silver"
 subdescription = "Manjaro KDE Plasma or XFCE pre-installed"
 pricebefore = "From "
-price = "1.199,00 EUR"
+price = "1,199.00 EUR"
 enable = "true"
 name = "Tuxedo"
 intro = "TUXEDO Computers are individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
@@ -12,7 +12,7 @@ image = "InfinityBook-Pro-Silver"
 buylink = "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks/15-16-inch/Manjaro-InfinityBook-Pro-15-SILVER.tuxedo"
 datasheetcontent = [
 	"CPU",
-	"Intel Core i5-10210U or i7-10510U",
+	"Intel® Core i5-10210U or i7-10510U",
 	"RAM",
 	"DDR4 SO-DIMM 8GB to 64GB",
 	"Storage",
