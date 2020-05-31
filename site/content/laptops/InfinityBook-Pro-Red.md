@@ -1,6 +1,6 @@
 +++
 class= "hardware"
-model = "InfinityBook 15 Red"
+model = "InfinityBook Pro Red"
 subdescription = "Manjaro KDE Plasma or XFCE pre-installed"
 pricebefore = "From "
 price = "1.199,00 EUR"
@@ -8,7 +8,7 @@ enable = "true"
 name = "Tuxedo"
 intro = "TUXEDO Computers are individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
 type = "hardware"
-image = "Manjaro-InfinityBook-Pro-15"
+image = "InfinityBook-Pro-Red"
 buylink = "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks/15-16-inch/Manjaro-InfinityBook-Pro-15.tuxedo#"
 datasheetcontent = [
 	"CPU",
