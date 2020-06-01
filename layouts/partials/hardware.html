@@ -1,43 +1,55 @@
 {{ if eq .Type "hardware" }}
 <div class="row">
-    {{ range $main_index, $main_element := (where .Site.Pages ".Type" "hardware") }}
-    {{ if and (isset .Params "datasheetcontent") (eq .Params.enable "true") }}
-    <div class="col-12 text-center">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-sm-12 col-lg-6">
-                    <div class="intro">
-                        <h4>{{ .Params.name }}</h4>
-                        <p>{{ .Params.intro }}</p>
-                        <img class="d-block" src="/img/hardware/{{ .Params.image }}.png">
-                    </div>
-                </div>
-
-                <div class="col-sm-12 col-lg-6">
-                    <div class="card-body text-left">
-                        <div class=card-header>
-                            <h2 class="card-subtitle text-dark">{{.Params.model}}</h2>
-                            <div class="card-title text-danger">{{.Params.pricebefore}} {{.Params.price}}</div>
-                        </div>
-                        <div class="card-footer">
-                            {{ range $index, $element := .Params.datasheetcontent}}
-                            {{if (modBool $index 2)}}
-                            <h3><b>{{$element}}</b></h3>
-                            {{else}}
-                            <span>{{$element}}</span><br>
-                            {{ end }}
-                            {{ end }}
-                            <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
-                                Where to buy
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="offset-2 col-sm-8 text-center">
+                <h3>TUXEDO Computers are individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!</h3>
         </div>
     </div>
+<div class="row">
+    {{ range $main_index, $main_element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Tuxedo" ) }}
+             <div class="col-sm-12 col-lg-4">
+                    <div class="intro">
+                        <h4 class="text-center">{{ .Params.model }}</h4>                      
+                        <img class="d-block" src="/img/hardware/{{ .Params.image }}.png">
+                    </div>
+                    <p class="text-center specs">
+                        {{ .Params.specs }} 
+                    </p>
+                    <p class="price text-center">
+                            {{ .Params.price }}
+                    </p>
+                   <div class="text-center">
+                       <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                            Where to buy
+                        </a> 
+                    </div>        
+    </div>
     {{ end }}
+</div>
+
+
+
+
+<div class="row">
+        <div class="offset-2 col-sm-8 text-center">
+                <h3>Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, we decided to make one...</h3>
+        </div>
+    </div>
+<div class="row">
+    {{ range $main_index, $main_element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Starlabs" ) }}
+             <div class="col-sm-12 col-lg-4">
+                    <div class="intro">
+                        <h4 class="text-center">{{ .Params.model }}</h4>                      
+                        <img class="d-block" src="/img/hardware/{{ .Params.image }}.png">
+                    </div>
+                    <p class="text-center specs">
+                        {{ .Params.specs }} 
+                    </p>
+                   <div class="text-center">
+                       <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                            Where to buy
+                        </a> 
+                    </div>        
+    </div>
     {{ end }}
 </div>
 {{ end }}
