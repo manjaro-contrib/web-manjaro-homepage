@@ -1,6 +1,6 @@
 {{ if eq .Type "hardware" }}
 <div class="row">
-        <div class="offset-2 col-sm-8 text-center tuxedo">
+        <div class="offset-md-2 col-sm-12 col-md-8 text-center intro">
             <img class="brand-logo" src="/img/tuxedo.svg">
             <h3>Individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!</h3>
         </div>
@@ -8,9 +8,9 @@
 <div class="row">
     {{ range $main_index, $main_element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Tuxedo" ) }}
              <div class="col-sm-12 col-lg-4">
-                    <div class="intro">
+                    <div>
                         <h4 class="text-center">{{ .Params.model }}</h4>                      
-                        <img class="d-block" src="/img/hardware/{{ .Params.image }}.png">
+                        <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
                     </div>
                     <p class="text-center specs">
                         {{ .Params.specs }} 
@@ -31,7 +31,7 @@
 
 
 <div class="row">
-        <div class="offset-2 col-sm-8 text-center">
+        <div class="offset-md-2 col-sm-12 col-md-8 text-center intro">
             <img class="brand-logo" src="/img/starlabs.png">
             <h3>Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, we decided to make one...</h3>
         </div>
@@ -39,13 +39,16 @@
 <div class="row">
     {{ range $main_index, $main_element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Starlabs" ) }}
              <div class="col-sm-12 col-lg-4">
-                    <div class="intro">
+                    <div>
                         <h4 class="text-center">{{ .Params.model }}</h4>                      
-                        <img class="d-block" src="/img/hardware/{{ .Params.image }}.png">
+                        <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
                     </div>
                     <p class="text-center specs">
                         {{ .Params.specs }} 
                     </p>
+                    <p class="price text-center">
+                        {{ .Params.price }}
+                </p>
                    <div class="text-center">
                        <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
                             Where to buy
