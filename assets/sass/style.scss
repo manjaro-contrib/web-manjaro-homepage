@@ -325,11 +325,19 @@ p,
         font-family: 'Open Sans', sans-serif;
         margin-bottom: 0;
         text-align: justify;
-        color: cadetblue;
     }
 
-    img[src="/img/hardware/Star_Lite_MK2.png"] {
-        height: 202px;
+    h3, .jumbotron p {
+        color: #009688;
+    }
+
+    .lead {
+        margin-bottom: 12px;
+    }
+
+    img[src="/img/hardware/starlite-mk2.png"] {
+        height: 191px;
+        margin: 0 auto;
     }
 
     .section {
