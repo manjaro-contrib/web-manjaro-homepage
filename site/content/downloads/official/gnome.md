@@ -1,10 +1,10 @@
 +++
 Download_x64 = "https://osdn.net/projects/manjaro/storage/gnome/20.0.3/manjaro-gnome-20.0.3-200606-linux56.iso"
-Download_x64_Checksum = "ceae704028ce01dae3e79c9342ee32ed78c4771d"
+Download_x64_Checksum = "6e2ef20950cba5d77e08b879fd33cee185a7e04b"
 Download_x64_Sig = "https://osdn.net/projects/manjaro/storage/gnome/20.0.3/manjaro-gnome-20.0.3-200606-linux56.iso.sig"
 Download_x64_Torrent = "https://osdn.net/projects/manjaro/storage/gnome/20.0.3/manjaro-gnome-20.0.3-200606-linux56.iso.torrent"
 Download_Minimal_x64 = "https://osdn.net/projects/manjaro/storage/gnome/20.0.3/minimal/manjaro-gnome-20.0.3-minimal-200606-linux56.iso"
-Download_Minimal_x64_Checksum = "d34012e9d2aa615e9bc5b9f4e918d227badc63e9"
+Download_Minimal_x64_Checksum = "a06006c01711b0c4eb9c1ca2058d69396f7fd9d3"
 Download_Minimal_x64_Sig = "https://osdn.net/projects/manjaro/storage/gnome/20.0.3/minimal/manjaro-gnome-20.0.3-minimal-200606-linux56.iso.sig"
 Download_Minimal_x64_Torrent = "https://osdn.net/projects/manjaro/storage/gnome/20.0.3/minimal/manjaro-gnome-20.0.3-minimal-200606-linux56.iso.torrent"
 Name = "GNOME"

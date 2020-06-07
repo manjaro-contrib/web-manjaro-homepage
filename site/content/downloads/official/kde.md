@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://osdn.net/projects/manjaro/storage/kde/20.0.3/manjaro-kde-20.0.3-200606-linux56.iso"
-Download_x64_Checksum = "ceae704028ce01dae3e79c9342ee32ed78c4771d"
+Download_x64_Checksum = "dc7427636040e9469861251858aae820c2ae16cc"
 Download_x64_Sig = "https://osdn.net/projects/manjaro/storage/kde/20.0.3/manjaro-kde-20.0.3-200606-linux56.iso.sig"
 Download_x64_Torrent = "https://osdn.net/projects/manjaro/storage/kde/20.0.3/manjaro-kde-20.0.3-200606-linux56.iso.torrent"
 Download_Minimal_x64 = "https://osdn.net/projects/manjaro/storage/kde/20.0.3/minimal/manjaro-kde-20.0.3-minimal-200606-linux56.iso"
