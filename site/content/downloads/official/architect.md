@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://manjaro.osdn.io/architect/latest"
-Download_x64_Checksum = "673b355f4e2496c5396f2d3f6ed0be8d5262a312"
+Download_x64_Checksum = "315dbdeaf8cf59ab47fee4dc499e3579cb54341f"
 Download_x64_Sig = "https://manjaro.osdn.io/architect/latest.sig"
 Download_x64_Torrent = "https://manjaro.osdn.io/architect/latest.torrent"
 Download_x86 = ""
@@ -12,8 +12,8 @@ Screenshot = "architect-full.jpg"
 edition = "Official"
 shortDescription = "Setup and configure Manjaro in every detail using the CLI."
 Thumbnail = "architect-full.jpg"
-Version = "20.0.2"
-date = "2020-06-01T10:59:49UTC"
+Version = "20.0.3"
+date = "2020-06-07T18:00:53UTC"
 title = "Architect"
 type="download-edition"
 weight = "7"
@@ -23,7 +23,7 @@ meta_keywords = "manjaro architect download, manjaro download"
 
 This edition comes with a TUI installer.
 
-date = "2020-06-01T10:59:49UTC"
+date = "2020-06-07T18:00:53UTC"
 
 Manjaro-Architect offers total customization on your Manjaro installation:
 
