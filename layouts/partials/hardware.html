@@ -1,12 +1,12 @@
 {{ if eq .Type "hardware" }}
 <div class="row">
         <div class="offset-md-2 col-sm-12 col-md-8 text-center intro">
-            <img class="brand-logo" src="/img/tuxedo.svg">
+            <a href="https://www.tuxedocomputers.com/"><img class="brand-logo" src="/img/tuxedo.svg"></a>
             <h3>Individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!</h3>
         </div>
     </div>
 <div class="row">
-    {{ range $main_index, $main_element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Tuxedo" ) }}
+    {{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Tuxedo" ) }}
              <div class="col-sm-12 col-lg-4">
                     <div>
                         <h4 class="text-center">{{ .Params.model }}</h4>                      
@@ -26,19 +26,15 @@
     </div>
     {{ end }}
 </div>
-
-
-
-
 <div class="row">
         <div class="offset-md-2 col-sm-12 col-md-8 text-center intro">
-            <img class="brand-logo" src="/img/starlabs.png">
-            <h3>Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, we decided to make one...</h3>
+            <a href="https://starlabs.systems"><img class="brand-logo" src="/img/starlabs.png"></a>
+            <h3>Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, Starlabs decided to make one...</h3>
         </div>
     </div>
 <div class="row">
-    {{ range $main_index, $main_element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Starlabs" ) }}
-             <div class="col-sm-12 col-lg-4">
+    {{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Starlabs" ) }}
+             <div class="col-sm-12 col-lg-4 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
                     <div>
                         <h4 class="text-center">{{ .Params.model }}</h4>                      
                         <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
