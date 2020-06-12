@@ -23,8 +23,6 @@ meta_keywords = "manjaro architect download, manjaro download"
 
 This edition comes with a TUI installer.
 
-date = "2020-06-07T18:00:53UTC"
-
 Manjaro-Architect offers total customization on your Manjaro installation:
 
 - choose which Manjaro kernels you want to use, or multiple kernels.
