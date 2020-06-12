@@ -1,12 +1,14 @@
 {{ define "title" }}
-<div class="container">
-  <div class="content-center title-container">
-    <h1 class="title">{{ .Title }}</h1>
-  </div>
-</div>
 {{ end }}
 
 {{ define "body" }}
+<div class="jumbotron">
+    <img class="logo" src="/img/logo.svg">
+  <div><h1 class="display-4">Buy hardware with Manjaro.</h1>
+  <h2 class="lead">Laptops with Manjaro pre-installed that you can get right now.</h2>
+  <p>We have partnered with manufacturers to design Manjaro dedicated hardware, KDE Plasma, GNOME or XFCE pre-installed</p>
+</div>
+</div>
 
 {{ partial "hardware.html" . }}
 <div class="row">
@@ -14,6 +16,9 @@
     {{ .Content }}
     </div>   
   </div>
+  
+
+  
 
 {{ end }}        
  

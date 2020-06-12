@@ -1,85 +1,126 @@
 {{ if eq .Type "hardware" }}
-<div class="row justify-content-center">
-    <div class="col-md-6 ml-auto mr-auto">
-        <div id="productCarousel" class="carousel slide" data-ride="carousel" data-interval="18000">
-            <ol class="carousel-indicators">
-					{{ range $index, $element := .Params.images}}
-						{{if eq $index 0}} 
-							<li data-target="#productCarousel" data-slide-to="{{ $index }}" class="active"></li>
-						{{else}}
-							<li data-target="#productCarousel" data-slide-to="{{ $index }}"></li>
-						{{end}}
-					{{ end }}
-            </ol>
-            <div class="carousel-inner" role="listbox">
-					{{ range $index, $element := .Params.images}}
-					{{if eq $index 0}} 
-						<div class="carousel-item active">
-							<img class="d-block img-raised" src="/img/hardware/{{ $element }}.jpg" alt="{{ $index }} slide">
-						</div>
-					{{else}}
-					<div class="carousel-item">
-							<img class="d-block img-raised" src="/img/hardware/{{ $element }}.jpg" alt="{{ $index }} slide">
-						</div>
-					{{ end }}
-				{{ end }}
-           </div>
-           <a class="carousel-control-prev" href="#productCarousel" role="button" data-slide="prev">
-               <button type="button" class="btn btn-primary btn-icon btn-round btn-sm" name="button">
-                   <i class="now-ui-icons arrows-1_minimal-left"></i>
-               </button>
-           </a>
-           <a class="carousel-control-next" href="#productCarousel" role="button" data-slide="next">
-               <button type="button" class="btn btn-primary btn-icon btn-round btn-sm" name="button">
-                   <i class="now-ui-icons arrows-1_minimal-right"></i>
-               </button>
-           </a>
+<div class="row">
+        <div class="offset-md-2 col-sm-12 col-md-8 text-center intro">
+            <a href="https://starlabs.systems?rfsn=3932868.5e88d65#"><img class="brand-logo" src="/img/hardware/starlabs.png" style="width:100px;"></a>
+            <h3>{{ $.Site.Params.hardwareIntro.starlabs }}</h3>
         </div>
-
-        <p class="blockquote blockquote-primary">
-            "{{.Params.blockquote}}"<br><br>
-            <small>{{.Params.blockquotewriter}}</small>
-        </p>
     </div>
-
-    <div class="col-md-6 ml-auto mr-auto">
-        <h2 class="title">{{.Params.subtitle}}</h2>
-        <h5 class="category">{{.Params.subdescription}}</h5>
-        <table style="width:100%" cellspacing="0">
-            <tr>
-                 <td>{{.Params.pricebefore}} <h2 class="main-price">{{.Params.price}}</h2></td>
-            </tr>
-            <tr>
-                 <td colspan="2">{{.Params.pricetax}}</td>
-            </tr>
-        </table>
-        <div id="accordion" role="tablist" aria-multiselectable="true" class="card-collapse">
-            <div class="card card-plain">
-                <div class="card-header" role="tab" id="headingOne">
-                    <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
-							{{.Params.datasheet}}
-                        <i class="now-ui-icons arrows-1_minimal-down"></i>
-                    </a>
-                </div>
-                <div id="collapseOne" class="collapse" role="tabpanel" aria-labelledby="headingOne">
-                    <div class="card-body">
-                        <dl class="data-sheet">
-								{{ range $index, $element := .Params.datasheetcontent}}
-									{{if (modBool $index 2)}} 
-									<dt class="name">{{$element}}</dt>
-									{{else}}
-									<dd class="value">{{$element}}</dd>
-									{{ end }}
-								{{ end }}
-                        </dl>
+<div class="row">
+    {{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Starlabs" ) }}
+             <div class="col-sm-12 col-lg-4 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
+                    <div>
+                        <h4 class="text-center">{{ .Params.model }}</h4>                      
+                        <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
                     </div>
-                </div>
-            </div>
+                    <p class="text-center specs">
+                        {{ .Params.specs }} 
+                    </p>
+                    <p class="price text-center">
+                        {{ .Params.price }}
+                </p>
+                   <div class="text-center">
+                       <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                            Where to buy
+                        </a> 
+                    </div>        
+    </div>
+    {{ end }}
+</div>
+
+    <div class="row">
+        <div class="offset-md-2 col-sm-12 col-md-8 text-center intro" style="margin-top:100px;">
+            <a href="https://www.tuxedocomputers.com/"><img class="brand-logo" src="/img//hardware/tuxedo.svg" style="width:200px;"></a>
+            <h3>{{ $.Site.Params.hardwareIntro.tuxedo }}</h3>
         </div>
     </div>
-    <p><iframe width="640" height="360" src="{{.Params.videolink}}" allowfullscreen frameborder="0"></iframe></p>
+<div class="row">
+    {{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Tuxedo" ) }}
+             <div class="col-sm-12 col-lg-4">
+                    <div>
+                        <h4 class="text-center">{{ .Params.model }}</h4>                      
+                        <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
+                    </div>
+                    <p class="text-center specs">
+                        {{ .Params.specs }} 
+                    </p>
+                    <p class="price text-center">
+                            {{ .Params.price }}
+                    </p>
+                   <div class="text-center">
+                       <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                            Where to buy
+                        </a> 
+                    </div>        
+    </div>
+    {{ end }}
 </div>
 
 
+<div class="row">
+    <div class="offset-md-2 col-sm-12 col-md-8 text-center intro" style="margin-top:100px;">
+        <a href="https://manjarocomputer.eu/"><img class="brand-logo" src="/img/hardware/manjaro-computer.png" style="width:300px;"></a>
+        <h3>{{ $.Site.Params.hardwareIntro.manjaro }}</h3>
+    </div>
+</div>
+<div class="row">
+{{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Manjaro" ) }}
+         <div class="col-sm-12 col-lg-4">
+                <div>
+                    <h4 class="text-center">{{ .Params.model }}</h4>                      
+                    <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
+                </div>
+                <p class="text-center specs">
+                    {{ .Params.specs }} 
+                </p>
+                <p class="price text-center">
+                        {{ .Params.price }}
+                </p>
+               <div class="text-center">
+                   <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                        Where to buy
+                    </a> 
+                </div>        
+</div>
+{{ end }}
+</div>
+<div class="row">
+    <div class="col-sm-12">
+        <div class="text-center">
+            <a href="https://manjarocomputer.eu/" target="_blank" class="btn btn-success">
+                 See more Hardware
+             </a> 
+         </div>
+    </div>
+</div>
+
+
+
+<div class="row">
+    <div class="offset-md-2 col-sm-12 col-md-8 text-center intro" style="margin-top:100px;">
+        <a href="https://www.tuxedocomputers.com/"><img class="brand-logo" src="/img/hardware/pine64.png" style="width:200px;"></a>
+        <h3>{{ $.Site.Params.hardwareIntro.pine64 }}</h3>
+    </div>
+</div>
+<div class="row">
+{{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Pine64" ) }}
+         <div class="col-sm-12 col-lg-4 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
+                <div>
+                    <h4 class="text-center">{{ .Params.model }}</h4>                      
+                    <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
+                </div>
+                <p class="text-center specs">
+                    {{ .Params.specs }} 
+                </p>
+                <p class="price text-center">
+                        {{ .Params.price }}
+                </p>
+               <div class="text-center">
+                   <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                        Where to buy
+                    </a> 
+                </div>        
+</div>
+{{ end }}
+</div>
 
 {{ end }}

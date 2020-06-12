@@ -43,6 +43,12 @@ unsafe= true
     download_gpg = "Download GPG signature"
     download_torrent = "Download Torrent"
 
+[params.hardwareIntro]
+    starlabs = "Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, Starlabs decided to make one..."
+    tuxedo = "Individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
+    manjaro = "Manjaro Computers by LINUX-SERVICE.BE BVBA from Belgium provide you hardware adjustable to your personal needs with anonymity addons and website/trackers blocker pre-configured, including excellent after-sale support."
+    pine64 = "Our goal is to push the envelope and deliver 64-bit ARM devices that you want to use and develop for. Made with the community for the community!"
+
 # --- Top Menu
 
 [[menu.main]]
@@ -205,54 +211,11 @@ unsafe= true
 
 
 [[menu.main]]
-    name = "Hardware - Star Lite Mk II"
-    url = "https://starlabs.systems/pages/star-lite"
-    pre = "<i class='fas fa-laptop'></i>"
-    weight = 3
-    parent = "shop"
-
-[[menu.main]]
-    name = "Hardware - Star LabTop Mk III"
-    url = "https://starlabs.systems/pages/star-labtop"
+    name = "Manjaro Hardware"
+    url = "/hardware"
     pre = "<i class='fas fa-laptop'></i>"
     weight = 4
     parent = "shop"
-
-[[menu.main]]
-    name = "Hardware - InfinityBook S14 (Silver)"
-    url = "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks/10-14-inch/Manjaro-InfinityBook-S-14-v5_1.tuxedo"
-    pre = "<i class='fas fa-laptop'></i>"
-    weight = 5
-    parent = "shop"
-
-[[menu.main]]
-    name = "Hardware - InfinityBook 15 (Red)"
-    url = "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks/15-16-inch/Manjaro-InfinityBook-Pro-15.tuxedo"
-    pre = "<i class='fas fa-laptop'></i>"
-    weight = 6
-    parent = "shop"
-
-[[menu.main]]
-    name = "Hardware - InfinityBook 15 (Silver)"
-    url = "https://www.tuxedocomputers.com/en/Linux-Hardware/Linux-Notebooks/15-16-inch/Manjaro-InfinityBook-Pro-15-SILVER.tuxedo"
-    pre = "<i class='fas fa-laptop'></i>"
-    weight = 7
-    parent = "shop"
-
-[[menu.main]]
-    name = "Hardware - Notebooks & PCs"
-    url = "https://manjarocomputer.eu/"
-    pre = "<i class='fas fa-desktop'></i>"
-    weight = 8
-    parent = "shop"
-
-
-# [[menu.main]]
-#    name = "Hardware - Bladebook"
-#    url = "/hardware-bladebook"
-#    pre = ""
-#    weight = 4
-#    parent = "shop"
 
 #
 # --- End SubMenu Shop --- 
