@@ -25,6 +25,7 @@ meta_keywords = "manjaro webdad download, manjaro download"
 New and fresh Edition based on Just Another Desktop Enviroment, Modern Desktop concept, Current version will differ from the video.
 
 Features:
+
 - Clean and minimalistic interface
 - Hot corners
 - Settings panel
