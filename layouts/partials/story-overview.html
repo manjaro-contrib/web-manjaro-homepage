@@ -9,11 +9,6 @@
 							{{ replace $element "<p>" "<p class='col-left'>" | safeHTML }}<!-- This is my precious -->
 						{{end}}
 					{{end}}
-					<p class="blockquote blockquote-primary"><i class="fa fa-quote-left"></i> {{.Params.quote}} <i class="fa fa-quote-right"></i>
-						<br>
-						<br>
-						<small>{{.Params.quotewriter}}</small>
-					</p>
 				</div>
 				<div class="col-md-6">
 				{{ range $index, $element := split .Content "érightside" }}
