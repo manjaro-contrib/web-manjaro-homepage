@@ -1,6 +1,7 @@
 +++
 class= "hardware"
 model = "Star LabTop MK4"
+price = "From 699.00 GBP"
 brand = "Starlabs"
 type = "hardware"
 image = "Star_LabTop_MK4"

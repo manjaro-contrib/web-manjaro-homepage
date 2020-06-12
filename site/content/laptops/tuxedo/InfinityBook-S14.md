@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "InfinityBook S 14 v5"
-price = "1.264,00 EUR"
+price = "From 1.264,00 EUR"
 brand = "Tuxedo"
 intro = "TUXEDO Computers are individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
 type = "hardware"

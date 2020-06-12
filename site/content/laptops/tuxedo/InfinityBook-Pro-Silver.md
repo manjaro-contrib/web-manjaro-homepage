@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "InfinityBook Pro Silver"
-price = "1,199.00 EUR"
+price = "From 1,199.00 EUR"
 brand = "Tuxedo"
 type = "hardware"
 image = "InfinityBook-Pro-Silver"
