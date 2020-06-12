@@ -1,6 +1,6 @@
 +++
 class= "hardware"
-model = "Manjaro AIO 23,8" Slim Bezel"
+model = 'Manjaro AIO 23,8" Slim Bezel'
 price = "From 835.00 EUR"
 brand = "Manjaro"
 type = "hardware"

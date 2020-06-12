@@ -1,6 +1,6 @@
 +++
 class= "hardware"
-model = "ManjaroBook 14" Alloy Comet"
+model = 'ManjaroBook 14" Alloy Comet'
 price = "From 1295.00 EUR"
 brand = "Manjaro"
 type = "hardware"
