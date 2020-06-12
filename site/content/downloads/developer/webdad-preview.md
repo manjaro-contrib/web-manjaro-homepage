@@ -25,17 +25,18 @@ meta_keywords = "manjaro webdad download, manjaro download"
 New and fresh Edition based on Just Another Desktop Enviroment, Modern Desktop concept, Current version will differ from the video.
 
 Features:
-* Clean and minimalistic interface
-* Hot corners
-* Settings panel
-* Show/Hide application type
-* Keyboard application search
-* Visual application search
-* Settings panel integrates with individual applications settings
-* Dbus integration
-* UI inspector
-* Restore Manjaro factory profile settings
-* Manjaro Software branch integration
-* Settings panel MSM Manjaro integration
-* New Software Center with Manjaro integration
-* Animated Backgrounds
+
+- Clean and minimalistic interface
+- Hot corners
+- Settings panel
+- Show/Hide application type
+- Keyboard application search
+- Visual application search
+- Settings panel integrates with individual applications settings
+- Dbus integration
+- UI inspector
+- Restore Manjaro factory profile settings
+- Manjaro Software branch integration
+- Settings panel MSM Manjaro integration
+- New Software Center with Manjaro integration
+- Animated Backgrounds
