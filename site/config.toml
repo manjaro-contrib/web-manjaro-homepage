@@ -46,8 +46,8 @@ unsafe= true
 [params.hardwareIntro]
     starlabs = "Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, Starlabs decided to make one..."
     tuxedo = "Individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
-    manjaro = "Manjaro computer intro"
-    pine64 = "pine64 intro"
+    manjaro = "Manjaro Computers by LINUX-SERVICE.BE BVBA from Belgium provide you hardware adjustable to your personal needs with anonymity addons and website/trackers blocker pre-configured, including excellent after-sale support."
+    pine64 = "Our goal is to push the envelope and deliver 64-bit ARM devices that you want to use and develop for. Made with the community for the community!"
 
 # --- Top Menu
 
