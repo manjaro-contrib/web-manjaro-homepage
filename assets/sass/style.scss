@@ -739,6 +739,42 @@ h1:before {
         z-index: 999;
     }
 
+    .divider {
+        position: relative;
+        padding: 20px;
+        background: white;
+        padding-bottom: 60px;
+    }
+
+    .divider h3 {
+        margin-top: 40px;
+        margin-bottom: 60px;
+    }
+    
+    .divider_bg {
+      border-top: 40px #607d8b solid;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: white;
+      transform: skewY(3deg);
+      transform-origin: right top;
+    }
+
+    .divider img {
+        height: 40px;
+        width: auto;
+        margin-bottom: 40px;
+    }
+
+    .section-story-overview .col-md-6:first-child {
+        border: 0;
+    }
+
     #buorg {
         border: 0px solid white !important;
 
@@ -787,6 +823,10 @@ h1:before {
 
     .section:not(.section-team) .container {
         background: #FFFFFF;
+    }
+
+    .section {
+        padding-bottom: 0;
     }
 
     .section .container>.row {
