@@ -1,0 +1,257 @@
+{{ define "title" }}
+<div class="container">
+  <div class="content-center title-container">
+    <h1 class="title">Branch-Compare</h1>
+  </div>
+</div>
+{{ end }}
+
+{{ define "body" }}
+
+<style type="text/css">
+table.dataTable tr.diff:hover { background-color:#eeeeff; }
+/*table.dataTable tr.diff td:nth-child(3) { color:#bb9900; }
+table.dataTable tr.diff td:nth-child(4) { color:#bb9900; }
+table.dataTable tr.diff1 td:nth-child(3) { color:#bb9900; }
+table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
+table.dataTable td.testing  { color:#bb9900; }
+table.dataTable td.unstable { color:#bb4444; }
+
+table.dataTable tr.removed td:nth-child(1) { font-style: italic; border-left:1px solid #ffaaaa; }
+table.dataTable tr.new td:nth-child(1) { font-style: oblique; border-left:1px solid #aaffaa; }
+
+table.dataTable tbody tr td b { font-width:900; }
+
+#curentfilter { text-transform: capitalize; }
+</style>
+
+<p class="menu">
+    <a href="#" class="repofilter btn btn-success" id="fcore">Core</a> 
+    <a href="#" class="repofilter btn btn-success" id="fextra">Extra</a> 
+    <a href="#" class="repofilter btn btn-success" id="fcommunity">Community</a> 
+    <a href="#" class="repofilter btn btn-success" id="fmultilib">Multilib</a> 
+    <a href="#" class="repofilter btn btn-success" id="fall">All</a> 
+    <a href="#" class="repofilter btn btn-success" id="fkernels">Kernels</a>
+
+    <a href="#" class="repofilter2 badge badge-success" id="fnew">new</a>
+    <a href="#" class="repofilter2 badge badge-success" id="fremoved">deleted</a> 
+    <a href="#" class="repofilter2 badge badge-success" id="fdiff">modified</a> 
+</p>
+
+<h3 id="curentfilter">All</h3>
+
+<table id="maintable" class="display" style="width:100%">
+        <thead>
+            <tr>
+                <th>Package</th>
+                <th>stable</th>
+                <th>testing</th>
+                <th>unstable</th>
+                <th>repo</th>
+            </tr>
+        </thead>
+        <tfoot>
+            <tr>
+                <th>Package</th>
+                <th>stable</th>
+                <th>testing</th>
+                <th>unstable</th>
+                <th>repo</th>
+            </tr>
+        </tfoot>
+    </table>
+
+<p id="lastupdate"></p>
+
+{{ .Content }}
+
+{{ end }}
+{{ define "script" }}
+
+<script type="text/javascript" charset="utf8" src="/branch/datatables.min.js"></script>
+<script type="text/javascript">
+$(document).ready(function() {
+
+    const cnone= -1, cname = 0, cstable = 1, ctesting=2, cunstable=3, crepo=4, cdiff=5, ckernel=6; // colums
+    var urlDatas = '/repo-compare/datas.txt',
+        filterStr = 'all',
+        filterIndex = cnone;
+    const params = new URLSearchParams(window.location.search);
+    
+    $.fn.dataTable.ext.search.push(
+        function filterDatas(oSettings, aData, iDataIndex){
+            if (filterStr == 'all') {
+                if (filterIndex<1) {
+                    return true;
+                }
+                else {
+                    if (filterIndex == ckernel ){
+                        if (aData[0].startsWith('linux')) {
+                            var re = new RegExp('^linux([0-9]{2,3}|-lts|-latest)$');
+                            return re.test(aData[0]);
+                        }
+                        else {
+                            return false
+                        }
+                    }
+                    if (filterIndex == cdiff) {
+                        return aData[filterIndex] > 0;
+                    }
+                    return aData[filterIndex] == 'n/a';
+                }
+            }
+            return aData[4].indexOf(filterStr)==0;
+        }
+    );
+
+    $( document ).ajaxComplete(function( event, xhr, settings ) {
+        if ( settings.url.indexOf(urlDatas)==0) {
+            try {
+                if (xhr.responseJSON.lastupdate) {
+                    document.getElementById('lastupdate').innerHTML = 'Last database update: '+xhr.responseJSON.lastupdate;
+                }
+            }
+            catch(error) { }
+        }
+    });
+
+    $('#maintable').DataTable( {
+        "ajax": {
+            "url" : urlDatas,
+            "cache" : true
+        },
+        /*"language": {
+            "url": "assets/fr_fr.lang"
+        },*/
+        "columnDefs": [
+            {
+                "targets": [ cdiff ],
+                "visible": false
+            },
+            {
+                "targets": [ctesting],
+                "searchable": false,
+                "createdCell": function (td, cellData, rowData, row, col) {
+                    if ( rowData[cstable] != rowData[ctesting] ) {
+                        $(td).addClass('testing');
+                    }
+                }
+            },
+            {
+                "targets": [cunstable],
+                "createdCell": function (td, cellData, rowData, row, col) {
+                    if ( rowData[ctesting] != rowData[cunstable] ) {
+                        $(td).addClass('unstable');
+                    }
+                }
+            }
+        ],
+        "createdRow": function( row, data, dataIndex ) {
+            if ( data[cdiff] > 0 ) {
+                $(row).addClass('diff');
+                $(row).addClass('diff'+data[cdiff]);
+            }
+            if ( data[cstable] == 'n/a' ) {
+                $(row).addClass('new');
+                $(row).attr("title", "new package")
+            }
+            if ( data[cunstable] == 'n/a' ) {
+                $(row).addClass('removed');
+                $(row).attr("title", "removed package")
+            }
+        }
+    } );
+
+    const initialFilter = params.get("q");
+    if (initialFilter) {
+        console.log('initial search by url:',initialFilter);
+        const initialRepo = params.get("r");
+        if (initialRepo) {
+            filterStr = initialRepo;
+            console.log('filterStr:',filterStr);
+        }
+        $('#maintable').DataTable().search( initialFilter, true ).draw();
+    }
+
+    $('.repofilter').bind('click', function(e) {   
+        e.preventDefault();
+        filterIndex = cnone
+        filterStr = $(this).attr('id').substring(1);
+        if (filterStr == 'kernels') {
+            filterStr='all'
+            filterIndex = ckernel
+        }
+        console.log('filterStr:',filterStr, filterIndex);
+        $('#maintable').DataTable().draw();
+        $('#curentfilter').html($(this).attr('id').substring(1))
+    });
+
+    $('.repofilter2').bind('click', function(e) {
+        e.preventDefault();
+        filterStr = 'all';
+        filterIndex = cunstable
+        if ($(this).attr('id') == 'fnew'){
+            filterIndex = cstable
+        }
+        if ($(this).attr('id') == 'fdiff'){
+            filterIndex = cdiff
+        }
+        console.log('filterStr:',filterStr, filterIndex);
+        $('#maintable').DataTable().draw();
+        $('#curentfilter').html(filterStr)
+    });
+
+    /*$('#fkernel').bind('click', function(e) {
+        filterStr = '';
+        //filterStr = 'core'; $('#maintable').DataTable().search( '^linux[0-9]{2,3}[^-][^-]', true ).draw();
+        $('#maintable').DataTable().search( '^linux([0-9]{2,3}[^-]|\-lts|\-latest)[^-]', true ).draw();
+        $('#curentfilter').html('All')
+    });*/
+
+    function setDiffColor(a_col, b_col) {
+        if (a_col == 'n/a') {
+            return b_col;
+        }
+        result = ''
+        first = true
+        for (const c of b_col) {
+            if (a_col.indexOf(result+c)===0) {
+                result += c;
+            }
+            else {
+                if (first) {
+                    first = false;
+                    result += '<b>'+c;
+                }
+                else {
+                    result += c;
+                }
+            }
+        }
+        if (!first) {
+            result += '</b>';
+        }
+        return result
+    }
+
+    $('#maintable').on('draw.dt', function () {
+        $('#maintable').find('tr.diff td:nth-child(3),tr.new td:nth-child(3)').each(function() { // get testing column
+            var vstable = $(this).closest('td').prev().text(),
+                vtesting = $(this).text(),
+                vunstable = $(this).closest('td').next().text();
+            //console.log(vstable, vtesting, vunstable );
+            if (vstable != vtesting) {
+                colorvalue = setDiffColor(vstable, vtesting)
+                $(this).html(colorvalue)
+            }
+            if (vtesting != vunstable) {
+                colorvalue = setDiffColor(vtesting, vunstable)
+                $(this).closest('td').next().html(colorvalue)
+            }
+        });
+    });
+
+});
+</script>    
+ 
+{{ end }}
