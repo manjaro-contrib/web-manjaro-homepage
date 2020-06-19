@@ -139,6 +139,13 @@ unsafe= true
     pre = "<i class='fa fa-users'></i></i>"
     weight = 1
     parent = "about"
+    
+[[menu.main]]
+    name = "Partners"
+    url = "/partners/"
+    pre = "<i class='fa fa-users'></i></i>"
+    weight = 1
+    parent = "about"
 
 [[menu.main]]
     name = "Linux"

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  {{partial "head" . }}
+	<body class="{{ .Params.class | default "partners" }} sidebar-collapse">
+    {{ partial "loading-screen" . }}
+    {{ partial "navbar" . }}
+    
+
+        <div class="{{ .Params.section | default "section"}} d-flex justify-content-center">
+            <div class="main container" style="margin-top:40px;">
+              
+                {{ partial "partners.html" . }}
+
+            </div>
+        </div>
+      {{ partial "footer" . }}
+  </body>
+{{partial "javascript" . }}
+</html>

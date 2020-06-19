@@ -1,0 +1,17 @@
+{{ if eq .Type "partners" }}
+
+<div class="row">
+    <h2 class="text-center col-12">Meet Our Partners</h2>
+    {{ range where .Site.Pages ".Type" "partners" }}
+             <div class="col-sm-12 col-lg-4">
+                    <span>
+                        <img class="d-block picture" src="{{ .Params.image }}" style="height:80px;">
+                    </span>
+                    <p class="text-left">
+                        {{ .Content }}
+                    </p>
+                    
+    </div>
+    {{ end }}
+</div>
+{{ end }}

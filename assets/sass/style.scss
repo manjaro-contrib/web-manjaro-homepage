@@ -727,6 +727,16 @@ h1:before {
     margin-top: 30px;
 }
 
+.partners {
+    .row div {
+        padding: 40px;
+    }
+
+    h2 {
+        margin-top: 40px;
+    }
+}
+
 .landing-page {
 
     .twitter-container {
@@ -2309,7 +2319,7 @@ h1:before {
     }
 
     .jumbo-submenu {
-        width: 720px;
+        width: 740px;
 
         .menu-block {
             float: left;
@@ -2324,6 +2334,7 @@ h1:before {
             padding-bottom: .8rem;
             margin-bottom: .6rem;
             font-size: .9em !important;
+            text-align: center;
         }
     }
 
