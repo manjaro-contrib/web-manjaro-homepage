@@ -73,7 +73,7 @@ table.dataTable tbody tr td b { font-width:900; }
 $(document).ready(function() {
 
     const cnone= -1, cname = 0, cstable = 1, ctesting=2, cunstable=3, crepo=4, cdiff=5, ckernel=6; // colums
-    var urlDatas = '/repo-compare/datas.txt',
+    var urlDatas = '{{ .Params.json_url }}',
         filterStr = 'all',
         filterIndex = cnone;
     const params = new URLSearchParams(window.location.search);
@@ -221,7 +221,7 @@ $(document).ready(function() {
             else {
                 if (first) {
                     first = false;
-                    result += '<b>'+c;
+                    result += '<b class="{{ .Params.class_diff }}">'+c;
                 }
                 else {
                     result += c;
