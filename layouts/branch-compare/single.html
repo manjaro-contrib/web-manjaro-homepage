@@ -18,11 +18,11 @@ table.dataTable tr.diff td:nth-child(4) { color:#bb9900; }
 table.dataTable tr.diff1 td:nth-child(3) { color:#bb9900; }
 table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
     table.dataTable td.testing {
-        color: #bb9900;
+        color: {{ .Params.colors.testing }};
     }
 
     table.dataTable td.unstable {
-        color: #bb4444;
+        color: {{ .Params.colors.unstable }};
     }
 
     table.dataTable tr.removed td:nth-child(1) {
@@ -36,8 +36,21 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
     }
 
     table.dataTable tbody tr td b {
-        font-width: 900;
+        font-weigth: 400;
     }
+
+    table.dataTable b.badger {
+        border-bottom-style: solid;
+        border-bottom-color: #ddd;
+        /*background-color: #ddd;
+        color: var(--dark);*/
+        color:#000,
+        font-weight: 500 ;
+    }
+    /*table.dataTable b.badger:hover {
+        background-color: var(--dark);
+        color: var(--white);
+    }*/
 
     #curentfilter {
         text-transform: capitalize;
@@ -107,7 +120,7 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
             crepo = 4,
             cdiff = 5,
             ckernel = 6; // colums
-        var urlDatas = '{{ .Params.json_url }}',
+        var urlDatas = '{{ .Params.urls.json }}',
             filterStr = 'all',
             filterIndex = cnone;
         const params = new URLSearchParams(window.location.search);
@@ -163,6 +176,10 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
                     "targets": [ctesting],
                     "searchable": false,
                     "createdCell": function (td, cellData, rowData, row, col) {
+                        if (cellData == '') {   // for a light json
+                            rowData[ctesting] = rowData[cstable];
+                            $(td).html(rowData[ctesting])
+                        }
                         if (rowData[cstable] != rowData[ctesting]) {
                             $(td).addClass('testing');
                         }
@@ -171,6 +188,10 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
                 {
                     "targets": [cunstable],
                     "createdCell": function (td, cellData, rowData, row, col) {
+                        if (cellData == '') {   // for a light json
+                            rowData[cunstable] = rowData[ctesting];
+                            $(td).html(rowData[cunstable])
+                        }
                         if (rowData[ctesting] != rowData[cunstable]) {
                             $(td).addClass('unstable');
                         }
@@ -251,7 +272,7 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
                 } else {
                     if (first) {
                         first = false;
-                        result += '<b class="{{ .Params.class_diff }}">' + c;
+                        result += '<b class="{{ .Params.classes.diff }}">' + c;
                     } else {
                         result += c;
                     }
@@ -265,7 +286,7 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
 
         $('#maintable').on('draw.dt', function () {
             $('#maintable').find('tr.diff td:nth-child(3),tr.new td:nth-child(3)').each(
-        function () { // get testing column
+        function () {
                 var vstable = $(this).closest('td').prev().text(),
                     vtesting = $(this).text(),
                     vunstable = $(this).closest('td').next().text();
@@ -284,4 +305,12 @@ table.dataTable tr.diff2 td:nth-child(4) { color:#bb9900; }*/
     });
 </script>
 
+/*
+TODO for a light json in cron
+if versions are same, can pass only first :
+,[ "389-ds-base","1.4-1","1.4-2","","extra",1]
+,[ "389-ds-base","1.4-1","","","extra",1]
+*/
+
 {{ end }}
+

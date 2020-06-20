@@ -5,11 +5,16 @@ type = "branch-compare"
 meta_description = "package"
 meta_keywords = "packages, compare manjaro branch"
 
-json_url = "/repo-compare/datas.txt"
-class_diff = "badge"
+[urls]
+    json = "/repo-compare/datas.txt"
+[classes]
+    diff = "badger"
+[colors]
+    testing = "#FF8C00"
+    unstable = "#BB0B0B"
 +++
 
 Manjaro adds additional layers of testing to the repositories.
-for more in [informations](/features/fresh-and-stable/)...
+for more [informations](/features/fresh-and-stable/)...
 
 
