@@ -6,7 +6,7 @@ meta_description = "package"
 meta_keywords = "packages, compare manjaro branch"
 
 [urls]
-    json = "/branch-compare/datas.txt"
+    json = "/branch-compare/datas.x86_64.txt"
 [classes]
     diff = "badger"
 [colors]
