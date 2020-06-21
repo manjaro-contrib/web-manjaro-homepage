@@ -19,7 +19,9 @@ for branch in stable testing unstable; do
 	done
 done
 
-cat > "datas.txt" << EOH
+cp datas.txt datas.work -f
+
+cat > "datas.work" << EOH
 {
   "lastupdate": "$(date)",
   "data": [
@@ -37,11 +39,13 @@ for repo in core extra community multilib; do
 		IFS=$' ' read -r name stable testing unstable <<< "$package"
 		[[ $(./vercmp-static "$testing"  "$stable")  -eq 1 ]] && style='1'
 		[[ $(./vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
-		[[ $first == 1 ]] && echo -n "," >> "datas.txt"
-		echo "[ \"$name\",\"$stable\",\"$testing\",\"$unstable\",\"$repo\",$style]" >> "datas.txt"
+		[[ $first == 1 ]] && echo -n "," >> "datas.work"
+		echo "[ \"$name\",\"$stable\",\"$testing\",\"$unstable\",\"$repo\",$style]" >> "datas.work"
 		first=1
 	done
 
 done
 
-echo -e "]\n}" >> "datas.txt"
+echo -e "]\n}" >> "datas.work"
+
+cp datas.work datas.txt -f
