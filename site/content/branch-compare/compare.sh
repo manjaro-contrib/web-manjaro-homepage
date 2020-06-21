@@ -28,7 +28,7 @@ cat > "datas.work" << EOH
   "lastupdate": "$(date)",
   "data": [
 EOH
-first=0
+declare sep=""
 # Process each repo in turn
 for repo in core extra community multilib; do
 	mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
@@ -41,9 +41,8 @@ for repo in core extra community multilib; do
 		IFS=$' ' read -r name stable testing unstable <<< "$package"
 		[[ $(./vercmp-static "$testing"  "$stable")  -eq 1 ]] && style='1'
 		[[ $(./vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
-		[[ $first == 1 ]] && echo -n "," >> "datas.work"
-		echo "[ \"$name\",\"$stable\",\"$testing\",\"$unstable\",\"$repo\",$style]" >> "datas.work"
-		first=1
+		echo "${sep}[\"$name\",\"$stable\",\"$testing\",\"$unstable\",\"$repo\",$style]" >> "datas.work"
+		[[ -z "$sep" ]] && sep=","
 	done
 
 done
