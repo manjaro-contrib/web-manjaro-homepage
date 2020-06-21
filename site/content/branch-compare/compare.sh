@@ -41,6 +41,8 @@ for repo in core extra community multilib; do
 		IFS=$' ' read -r name stable testing unstable <<< "$package"
 		[[ $(./vercmp-static "$testing"  "$stable")  -eq 1 ]] && style='1'
 		[[ $(./vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
+		[[ "$testing" == "$unstable" ]] && unstable=""
+		[[ "$testing" == "$stable" ]] && testing=""
 		echo "${sep}[\"$name\",\"$stable\",\"$testing\",\"$unstable\",\"$repo\",$style]" >> "datas.work"
 		[[ -z "$sep" ]] && sep=","
 	done
