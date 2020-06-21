@@ -19,7 +19,9 @@ for branch in stable testing unstable; do
 	done
 done
 
-cp datas.txt datas.work -f
+if [[ -f datas.txt ]]; then
+    cp datas.txt datas.work -f
+fi
 
 cat > "datas.work" << EOH
 {
