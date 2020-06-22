@@ -327,7 +327,8 @@ p,
         text-align: justify;
     }
 
-    h3, .jumbotron p {
+    h3,
+    .jumbotron p {
         color: #009688;
     }
 
@@ -410,7 +411,8 @@ p,
             margin-top: 20px;
         }
 
-        .intro, .specs {
+        .intro,
+        .specs {
             padding-left: 3.2rem;
             padding-right: 3.2rem;
         }
@@ -725,6 +727,19 @@ h1:before {
 
 .linux .row h2:first-child {
     margin-top: 30px;
+}
+
+.branch {
+    .menu {
+        margin-top: 40px;
+        margin-bottom: 40px;
+
+        .btn {
+            font-size: 12px;
+            font-weight: bold;
+        }
+    }
+
 }
 
 .landing-page {

@@ -36,6 +36,10 @@
     <link rel="preload" href="/js/corsFeedReader.min.js" as="script" type="text/javascript">
     <link rel="preload" href="/js/news.js" as="script" type="text/javascript">
     {{ end }}
+    {{ if eq .Type "branch-compare"}}
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/jquery.dataTables.min.css">
+    <!--link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/dataTables.bootstrap.min.css"-->
+    {{ end }}
     <!-- Feeds -->
     <link rel="apple-touch-icon" sizes="76x76" href="{{ "img/apple-icon.png" | relURL }}">
     <link rel="icon" type="image/png" href="{{ "img/favicon.png" | relURL }}">
@@ -75,6 +79,7 @@
     <!--  Non-Essential, But Recommended -->
     <meta property="og:site_name" content="Manjaro">
     <meta name="twitter:image:alt" content="Manjaro {{.Title}}">
+    
 
     <!--  todo - Non-Essential, But Required for Analytics 
 
