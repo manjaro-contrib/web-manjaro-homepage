@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en">
   {{partial "head" . }}
-  
+
 	<body class="{{ .Params.class | default "branch" }} sidebar-collapse">
    {{ partial "loading-screen" . }} 
-   {{ partial "navbar" . }}    
-    
+   {{ partial "navbar" . }}
+
         <div class="{{ .Params.section | default "section"}}" style="min-height: 90vh;">
             <div class="container">
-              
+
             {{ block "body" . }}
             {{ end }}
 

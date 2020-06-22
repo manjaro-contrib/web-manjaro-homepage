@@ -1,6 +1,7 @@
 +++
-title= "Branch Compare"
-class= "branch"
+title = "Branch Compare"
+thumbnail = "/img/features/repositories.png"
+class = "branch"
 type = "branch-compare"
 meta_description = "package"
 meta_keywords = "packages, compare manjaro branch"
