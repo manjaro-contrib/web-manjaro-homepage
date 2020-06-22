@@ -42,9 +42,11 @@ if [[ -f ../datas.${arch}.txt ]]; then
     cp ../datas.${arch}.txt datas.work -f
 fi
 
+udate="$(curl -s ${mirror}/${prearch}unstable/state | awk -F'=' '/^date/ {print $2}')"
+udate="${udate:0:-4}"
 cat > "datas.work" << EOH
 {
-  "lastupdate": "$(date)",
+  "lastupdate": "${udate//T/ }",
   "data": [
 EOH
 sep=""
