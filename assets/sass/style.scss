@@ -739,7 +739,82 @@ h1:before {
             font-weight: bold;
         }
     }
+    #maintable {
+        .testing *, .unstable * {
+        font-weight: bold;
+        }
+    }
+    table.dataTable {
+        .testing b.badger {
+        color: #ff9800;
+        }
+        .unstable b.badger {
+            color: #ef5350;
+        }
+    }
+    
+    table.dataTable tr.diff:hover {
+        background-color: #eeeeff;
+    }
+    
+    table.dataTable tbody tr td b {
+        font-weight: 400;
+    }
 
+    table.dataTable b.badger {
+        color:#000;
+        font-weight: 500;
+    }
+    
+    #curentfilter {
+        text-transform: capitalize;
+    }
+    .sorting_asc, .sorting {
+        background-image: none !important;
+    }
+    table.dataTable.no-footer {
+        border-bottom: none;
+    }
+    input {
+        border: 0px;
+        padding: 4px;
+        border-radius: 4px;
+        margin-left: -50px !important;
+        &:focus {
+            outline:none;
+        }
+    }
+    .dataTables_info, #lastupdate {
+        color: #2196f3;
+    }
+    #currentfilter {
+        color: #585757;
+        font-weight: bold !important;
+    }
+    .dataTables_length {
+        height: 22px;
+        overflow: hidden;
+        width: 90px;
+    }
+    .dataTables_paginate {
+        margin-top:20px;
+        .paginate_button {
+            border:none !important;
+        }
+        .paginate_button.current {
+        & ,&:hover{
+        border:none !important;
+        background: #009688;
+        color: white !important;
+           }
+        }
+    }
+    .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+        background:none !important;
+        background-color: #545b62 !important;
+        border:none !important;
+        }
+    
 }
 
 .landing-page {

@@ -10,11 +10,10 @@ meta_keywords = "packages, compare manjaro branch"
 [classes]
     diff = "badger"
 [colors]
-    testing = "#FF8C00"
-    unstable = "#BB0B0B"
+    testing = "#ff9800"
+    unstable = "#ef5350"
 +++
 
-Manjaro adds additional layers of testing to the repositories.
-for more [informations](/features/fresh-and-stable/)...
+Manjaro has additional layers of [testing](/features/fresh-and-stable/)...
 
 
