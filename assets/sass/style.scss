@@ -730,6 +730,15 @@ h1:before {
 .partners {
     .row div {
         padding: 40px;
+        img {
+            margin: auto;
+        }
+        img[src="/img/partners/manjaro-computer.png"] {
+            width: 100%;
+            height: auto !important;
+            margin-top: 16px;
+            margin-bottom: 56px;
+        }
     }
 
     h2 {
