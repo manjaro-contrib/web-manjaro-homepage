@@ -5,7 +5,7 @@
     {{ range where .Site.Pages ".Type" "partners" }}
              <div class="col-sm-12 col-md-6">
                     <span>
-                        <img class="d-block picture" src="{{ .Params.image }}" style="height:80px;">
+                        <a href="{{ .Params.href }}"><img class="d-block picture" src="{{ .Params.image }}" style="height:80px;"></a>
                     </span>
                     <p class="text-left">
                         {{ .Content }}
