@@ -181,8 +181,9 @@
                 {
                     "targets": [cname],
                     "createdCell": function (td, cellData, rowData, row, col) {
-                        if (archCurrent == "x86_64") {
-                            $(td).html('<a href="https://discover.manjaro.org/packages/'+ cellData + '" title="' + cellData + " Details" + '" name="' + cellData + '" target="discover" class="discover">' + cellData + '</a>');
+                        const existInStable = rowData[1] != "n/a"
+                        if (archCurrent == "x86_64" && existInStable) {
+                            $(td).html('<a href="https://discover.manjaro.org/packages/'+ cellData + '" title="' + "Details" + '" name="' + cellData + '" target="discover" class="discover">' + cellData + '</a>');
                         }
                     }
                 },
