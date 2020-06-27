@@ -13,7 +13,7 @@
 				<div class="col-md-6">
 				{{ range $index, $element := split .Content "érightside" }}
 					{{if eq $index 1}} 
-						{{ substr $element 6  | safeHTML }}
+						{{ substr $element 5 | safeHTML }}
 					{{end}}
 				{{end}}
 				</div>
