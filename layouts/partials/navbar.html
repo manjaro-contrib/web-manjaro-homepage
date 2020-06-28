@@ -17,6 +17,10 @@
                   {{ partial "editions-nav" . }}
               </ul>
                   {{ end }}
+                  {{ if eq .Title "Branch Compare"}}
+                  {{ partial "branch-nav" . }}
+              </ul>
+                  {{ end }}
                
       {{ range .Site.Menus.main }}
         {{ if .HasChildren }}
