@@ -8,38 +8,8 @@
 
 {{ define "body" }}
 
-<div class="menu btn-group btn-group-toggle" data-toggle="buttons">
-    <label class="btn btn-secondary active repofilter" id="fall">
-        <input type="radio" name="options" autocomplete="off" checked> All
-    </label>
-    <label class="btn btn-secondary repofilter" id="fcore">
-        <input type="radio" name="options" autocomplete="off"> Core
-    </label>
-    <label class="btn btn-secondary repofilter" id="fextra">
-        <input type="radio" name="options" autocomplete="off"> Extra
-    </label>
-    <label class="btn btn-secondary repofilter" id="fcommunity">
-        <input type="radio" name="options" autocomplete="off"> Community
-    </label>
-    <label class="btn btn-secondary repofilter" id="fmultilib">
-        <input type="radio" name="options" autocomplete="off"> Multilib
-    </label>
-    <label class="btn btn-secondary repofilter" id="fkernels" >
-        <input type="radio" name="options" autocomplete="off"> Kernels
-    </label>
-    <label class="btn btn-secondary repofilter2" id="fnew">
-        <input type="radio" name="options" autocomplete="off"> New
-    </label>
-    <label class="btn btn-secondary repofilter2" id="fremoved">
-        <input type="radio" name="options" autocomplete="off"> Deleted
-    </label>
-    <label class="btn btn-secondary repofilter2" id="fdiff">
-        <input type="radio" name="options" autocomplete="off"> Modified
-    </label>
-</div>
-
 <h3 class="branch-title">
-    <a id="toggle-arch" class="btn btn-info" href="./?a=arm" title="Toggle architecture">X86</a> 
+    <span id="arch-label">X86</span> 
     <span id="curentfilter">All</span>
 </h3>
 
@@ -78,7 +48,7 @@
         urlDatas = urlDatasArray[0] + '.' + id + '.' + urlDatasArray[2];
         console.log('load new json:', urlDatas);
         $('#maintable').DataTable().ajax.url( urlDatas ).load();
-        $('#toggle-arch').attr('href', arch[0]).html(arch[1].toUpperCase());
+        $('.toggle-arch').attr('href', arch[0]);
         archCurrent = id
     }
 
@@ -223,13 +193,20 @@
         }
 
         /* switch architecture by btn */
-        $('#toggle-arch').bind('click', function (e) {
+        $('.toggle-arch').bind('click', function (e) {
             e.preventDefault();
+            // setimeout wait for menu to close
             if ($(this).text() == 'X86') {
-                loadArch(urlDatas, 'arm')
+                $('#arch-label').text("X86")
+                setTimeout(function(){ 
+                    loadArch(urlDatas, 'x86_64')
+                 }, 200);                
             }
             else {
-                loadArch(urlDatas, 'x86_64')
+                $('#arch-label').text("ARM")
+                setTimeout(function(){ 
+                    loadArch(urlDatas, 'arm')
+                 }, 200); 
             }
         });
 
