@@ -13,7 +13,7 @@ weight = 3
     $query=isset($_POST['q']) ? $_POST['q'] : '';
 ?>
 <form method="POST" action="?">
-    <label for="q">Search in gitlab:</label><input name="q" id="q" size="22" required type="text" placeholder="name" value="<?php echo $query; ?>">
+    <label for="q">Search in gitlab:</label><input name="q" id="q" size="22" required type="text" placeholder="name" minlength="3" value="<?php echo $query; ?>">
 </form><br>
 <div class="news">
 <?php
