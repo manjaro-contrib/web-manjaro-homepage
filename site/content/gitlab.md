@@ -26,7 +26,7 @@ weight = 3
             return $content;
         }
         //
-        $url = 'https://gitlab.manjaro.org/api/v4/search?scope=projects&search='.$query.'&order_by=updated&sort=asc&per_page=45&access_token='.$token;
+        $url = 'https://gitlab.manjaro.org/api/v4/search?scope=projects&search='.urlencode($query).'&order_by=updated&sort=asc&per_page=45&access_token='.$token;
         foreach (urlToJson($url, false) as $item) {
             echo '<div class="card">';
             $ico = empty($item->avatar_url) ? '' : '<img src="'.$item->avatar_url.'" style="float:right;max-height:36px;">';
