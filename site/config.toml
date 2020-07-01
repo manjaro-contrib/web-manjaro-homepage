@@ -381,3 +381,18 @@ unsafe= true
     url = "https://gitlab.manjaro.org"
     weight = 6
 
+#
+# -- php
+#
+
+[mediaTypes]
+    [mediaTypes."application/php"]
+        suffixes = ["php"]
+
+[outputFormats]
+    [outputFormats.xphp]
+        baseName = "index"
+        #isPlainText = false
+        isHTML = true
+        #noUgly = true
+        mediaType = "application/php"
