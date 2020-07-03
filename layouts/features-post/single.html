@@ -4,23 +4,18 @@
         <h1 class="title">{{ .Title }}</h1>
     </div>
 </div>
-{{ end }} {{ define "body" }}
-
+{{ end }} 
+{{ define "body" }}
 <div class="container-fluid mb-6 pb-5">
-
-    {{ range $index, $element := .Params.subcontent}} {{ with $.GetPage $element }} {{ if mod $index 2 | eq 0 }}
     <div class="row justify-content-around mt-5">
-        {{end}}
+        {{ range (where .Site.Pages ".Type" "under-your-control") }}
         <div class="card col-lg-5 mb-4 px-4 py-5 bg-white shadow text-center d-block">
             <i class="fas {{ .Params.icon}} fa-4x d-block mb-4" style="color: #212529;"></i>
             <h3 class="mb-3 mt-0">{{ .Title }}</h3>
             <hr style=" background-color: #e8f5e9; height: 1px; border: 0;" />
             <p class="mb-0">{{ .Content }}</p>
         </div>
-        {{ if mod $index 2 | ne 0 }}
+        {{end}}
     </div>
-    {{end}} {{ end }} {{ end }}
-
 </div>
-
 {{ end }}
