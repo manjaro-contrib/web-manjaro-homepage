@@ -47,7 +47,7 @@ The Community board is approving the use of donations to fund project-related ex
 
 ### Can my donation be anonymous?
 
-You can decided for yourself if you want to donate anonymous or in your name. We won’t share or publish any details about you, except the amount you had donated. Read more about it [here](https://docs.opencollective.com/help/product/user-profile#using-open-collective-anonymously).
+You can decide for yourself if you want to donate anonymously or in your name. We won’t share or publish any details about you, except the amount you had donated. Read more about it [here](https://docs.opencollective.com/help/product/user-profile#using-open-collective-anonymously).
 
 ### What do I get if I donate?
 

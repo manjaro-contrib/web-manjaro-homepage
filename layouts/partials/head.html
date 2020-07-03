@@ -15,9 +15,9 @@
     <link href="{{ .Site.BaseURL }}" rel="canonical">
     <link href="{{ .Site.BaseURL }}" rel="home">
     <!-- prefetch resources -->
-    <link rel="prefetch" href="/js/isotope.pkgd.min.js" as="script" type="text/javascript">
-    <link rel="prefetch" href="/js/imagesloaded.pkgd.min.js" as="script" type="text/javascript">
-    <link rel="prefetch" href="/js/corsFeedReader.js?{{ .Site.Params.website_version }}" as="script" type="text/javascript">
+    <link rel="prefetch" href="/js/isotope.pkgd.min.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
+    <link rel="prefetch" href="/js/imagesloaded.pkgd.min.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
+    <link rel="prefetch" href="/js/corsFeedReader.min.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.11"></script>
     <!-- end prefetch resources -->
     {{ end }}
@@ -31,10 +31,10 @@
     <link rel="alternate" type="application/rss+xml" title="Subscribe to Manjaro Stable Updates" href="https://forum.manjaro.org/c/announcements/stable-updates.rss" />
     <link rel="alternate" type="application/rss+xml" title="Subscribe to Manjaro Testing Updates" href="https://forum.manjaro.org/c/announcements/testing-updates.rss" />
     <link rel="alternate" type="application/rss+xml" title="Subscribe to Manjaro Unstable Updates" href="https://forum.manjaro.org/c/announcements/unstable-updates.rss" />
-    <link rel="preload" href="/js/isotope.pkgd.min.js" as="script" type="text/javascript">
-    <link rel="preload" href="/js/imagesloaded.pkgd.min.js" as="script" type="text/javascript">
-    <link rel="preload" href="/js/corsFeedReader.min.js" as="script" type="text/javascript">
-    <link rel="preload" href="/js/news.js" as="script" type="text/javascript">
+    <link rel="preload" href="/js/isotope.pkgd.min.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
+    <link rel="preload" href="/js/imagesloaded.pkgd.min.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
+    <link rel="preload" href="/js/corsFeedReader.min.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
+    <link rel="preload" href="/js/news.js?v={{ .Site.Params.website_version }}" as="script" type="text/javascript">
     {{ end }}
     {{ if eq .Type "branch-compare"}}
     <link rel="stylesheet" href="https://cdn.datatables.net/1.10.21/css/jquery.dataTables.min.css">
