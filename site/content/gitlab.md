@@ -10,7 +10,7 @@ weight = 3
 +++
 
 <?php
-    $query=isset($_POST['q']) ? $_POST['q'] : '';
+    $query=isset($_POST['q']) ? urlencode($_POST['q']) : '';
 ?>
 <form method="POST" action="?">
     <label for="q">Search in gitlab:</label><input name="q" id="q" size="22" required type="text" placeholder="name" minlength="3" value="<?php echo $query; ?>">
@@ -26,7 +26,7 @@ weight = 3
             return $content;
         }
         //
-        $url = 'https://gitlab.manjaro.org/api/v4/search?scope=projects&search='.urlencode($query).'&order_by=updated&sort=asc&per_page=45&access_token='.$token;
+        $url = 'https://gitlab.manjaro.org/api/v4/search?scope=projects&search='.$query.'&order_by=updated&sort=asc&per_page=45&access_token='.$token;
         foreach (urlToJson($url, false) as $item) {
             echo '<div class="card">';
             $ico = empty($item->avatar_url) ? '' : '<img src="'.$item->avatar_url.'" style="float:right;max-height:36px;">';

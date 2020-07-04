@@ -26,10 +26,9 @@ docker: dockerservice
 	@cd site/; \
 	hugo
 	@echo -e "\nrun: ' docker-compose -f  docker/docker-compose.yml down ' after exit\n"; \
-	echo ":: test url: http://localhost/\n"
+	echo -e ":: test url: http://localhost/\n"
 	@cd docker/; \
 	docker-compose up; # -d ??
-	@echo -e "\nrun: ' docker-compose -f  docker/docker-compose.yml down ' after exit\n"; \
 
 dockerservice:
 	@echo "docker: $(DSTATE)"
