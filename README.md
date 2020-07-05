@@ -1,4 +1,4 @@
-# manjaro.org
+# manjaro.org ( Maintenance mode )
 
 This readme is a work in progress if anything is missing let us know.
 
