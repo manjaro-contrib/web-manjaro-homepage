@@ -2,6 +2,9 @@
 
 This readme is a work in progress if anything is missing let us know.
 
+Please read the Contributor Covenant, code of conduct.
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](code_of_conduct.md)
+
 ## Built With
 
 * [Hugo](https://gohugo.io/getting-started/) - Static Website Generator
