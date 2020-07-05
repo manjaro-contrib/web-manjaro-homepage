@@ -1,0 +1,66 @@
+- new:
+    title: "[Testing Update] 2020-07-04 - Firefox, Jade, Deepin, LibreOffice, Curl"
+    href: "https://forum.manjaro.org/t/testing-update-2020-07-04-firefox-jade-deepin-libreoffice-curl/151745"
+    desc: "Hello community, Another testing branch update with some interesting updates for you! 1920×1080 Say Hi to our latest Ryzen Laptop. Ready to be ordered! #stayhome, #staysafe, #stayhealthy   Deepin packages got mostly renewed Some more fixes to our Jade des"
+    tag: Testing Updates
+
+- new:
+    title: "Manjaro XFCE 20.0.3 - Persistent USB - released"
+    href: "https://forum.manjaro.org/t/manjaro-xfce-20-0-3-persistent-usb-released/151622"
+    desc: "1603×941 There was always the demand of persistent USB-images. Since our manjaro-tools are not able to produce them, we looked for a different way. We found ALMA, which we modified to our needs. With it it is easy to create your personal persistent USB-im"
+    tag: Releases
+
+- new:
+    title: "[Testing Update] 2020-07-01 - Kernel, Fonts, Deepin, Browser, Thunderbird, Nvidia, AMDVLK"
+    href: "https://forum.manjaro.org/t/testing-update-2020-07-01-kernel-fonts-deepin-browser-thunderbird-nvidia-amdvlk/151211"
+    desc: "Hello community, Another testing branch update with some interesting updates for you!  We say goodbye to our sister-project Manjaro32. #stayhome, #staysafe, #stayhealthy  Most of the Kernels got updated  Deepin packages got mostly renewed Some KDE develop"
+    tag: Testing Updates
+
+- new:
+    title: "[Testing Update] 2020-06-26 - Kernels, Mesa 20.1.2, Haskell"
+    href: "https://forum.manjaro.org/t/testing-update-2020-06-26-kernels-mesa-20-1-2-haskell/150212"
+    desc: "Hello community, Another testing branch update with some interesting updates for you! 1920×1080 A glimpse of what is coming to Mikah 20.1 release you can see in our first preview! #stayhome, #staysafe, #stayhealthy  Some of the Kernels got updated  Mesa i"
+    tag: Testing Updates
+
+- new:
+    title: "[Testing Update] 2020-06-25 - Kernel, Plasma 5.19.2, Perl, Calamares, AMDVLK, Cinnamon, Deepin"
+    href: "https://forum.manjaro.org/t/testing-update-2020-06-25-kernel-plasma-5-19-2-perl-calamares-amdvlk-cinnamon-deepin/150042"
+    desc: "Hello community, Another testing branch update with some interesting updates for you! 1920×1080 If you need a new Office Suite compatible to MS-Office, maybe Softmaker 2021 is your thing! 50% discount now! #stayhome, #staysafe, #stayhealthy  Some of the K"
+    tag: Testing Updates
+
+- new:
+    title: "[Testing Update] 2020-06-23 - Kernel, KDE-git, Cinnamon, Firefox, Pamac, Plasma, Deepin"
+    href: "https://forum.manjaro.org/t/testing-update-2020-06-23-kernel-kde-git-cinnamon-firefox-pamac-plasma-deepin/149697"
+    desc: "Hello community, Another testing branch update with some interesting updates for you! 1920×1080 If the thing is still a thing you might take a look at our latest merch #stayhome, #staysafe, #stayhealthy  Most of the Kernels got updated Some Cinnamon and D"
+    tag: Testing Updates
+
+- new:
+    title: "[Testing Update] 2020-06-16 - Kernel, Browser, KDE, Cinnamon, Deepin, Haskell, Mesa, Virtualbox"
+    href: "https://forum.manjaro.org/t/testing-update-2020-06-16-kernel-browser-kde-cinnamon-deepin-haskell-mesa-virtualbox/148555"
+    desc: "Hello community, Another testing branch update with some interesting updates for you! 1920×1080 3 days left to gain 15% discount on our #Merch! Check it out now #stayhome, #staysafe, #stayhealthy  Most of the Kernels got updated Some Cinnamon and Deepin u"
+    tag: Testing Updates
+
+- new:
+    title: "[Stable Update] 2020-06-13 - Kernels, Systemd, Pamac, Cinnamon, Deepin, Firefox, Thunderbird, Qt, Kodi"
+    href: "https://forum.manjaro.org/t/stable-update-2020-06-13-kernels-systemd-pamac-cinnamon-deepin-firefox-thunderbird-qt-kodi/147951"
+    desc: "Hello community, Another stable branch update with some interesting updates for you! 1920×1080 The Fourth Awakens! Get the latest details on the new StarLaptop MK-IV and pre-order now! #stayhome, #staysafe, #stayhealthy  Most of the Kernels got updated  P"
+    tag: Stable Updates
+
+- new:
+    title: "[LXQt] 20200613 ISO preview"
+    href: "https://forum.manjaro.org/t/lxqt-20200613-iso-preview/147719"
+    desc: "LXQt rebuild I have been tinkering the LXQt community edition - bringing some long awaited attention to theming and package selection. lxqt-manjaro-arc-maia-themed1032×601 407 KB lxqt-pacbang-themed1032×601 153 KB I have kept the GTK packages at a minimum"
+    tag: Unstable Updates
+
+- new:
+    title: "[Testing Update] 2020-06-07 - Kernels, Kodi, Cinnamon, Deepin, Qt 5.15, Thunderbird, Firefox"
+    href: "https://forum.manjaro.org/t/testing-update-2020-06-07-kernels-kodi-cinnamon-deepin-qt-5-15-thunderbird-firefox/146973"
+    desc: "Hello community, Another testing branch update with some interesting updates for you! 1280×720 Learn more about our WebDad edition by Vitor... #stayhome, #staysafe, #stayhealthy  Most of the Kernels got updated Some Cinnamon and Deepin updates More update"
+    tag: Testing Updates
+
+- new:
+    title: "[Stable Update] 2020-06-06 - Linux 5.7.0, Firefox 77 and 78, Arc-Themes, Software Center, Haskell, Python"
+    href: "https://forum.manjaro.org/t/stable-update-2020-06-06-linux-5-7-0-firefox-77-and-78-arc-themes-software-center-haskell-python/146837"
+    desc: "Hello community, Another stable branch update with some interesting updates for you! 1920×1080 Get 15% off on our Merch by tomorrow! #stayhome, #staysafe, #stayhealthy  We added our web software center as a package  Arc Themes got updated We pushed out th"
+    tag: Stable Updates
+

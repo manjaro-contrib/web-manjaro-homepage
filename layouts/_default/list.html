@@ -4,6 +4,12 @@
 
 {{ define "body" }}
 
+<noscript>
+  {{range $.Site.Data.news.all }}
+	<div class="card"><h5><a href="{{.new.href}}" target="forum">{{.new.title}}</a></h5><p>{{.new.desc}}</p></div>
+  {{- end }}
+</noscript>
+
 <section class="blog section">
 		<div {{ if eq .Title "News" }}
 		id="news-grid" {{ end }} class="row">
