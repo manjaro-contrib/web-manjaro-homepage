@@ -381,3 +381,9 @@ unsafe= true
     url = "https://gitlab.manjaro.org"
     weight = 6
 
+
+# --- To generate JSON outputs ---
+
+
+[outputs]
+    page = ["HTML","json"]
