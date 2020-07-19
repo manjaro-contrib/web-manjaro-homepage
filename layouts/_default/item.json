@@ -1,0 +1,11 @@
+{
+    "name": "{{ .Title }}",
+    "Download_x64" : "{{ .Params.Download_x64 }}",
+    "Download_x64_Checksum" : "{{ .Params.Download_x64_Checksum }}",
+    "Download_x64_Sig": "{{ .Params.Download_x64_Sig }}",
+    "Download_x64_Torrent" : "{{ .Params.Download_x64_Torrent }}",
+    "Download_Minimal_x64" : "{{ .Params.Download_Minimal_x64 }}",
+    "Download_Minimal_x64_Checksum" : "{{ .Params.Download_Minimal_x64_Checksum }}",
+    "Download_Minimal_x64_Sig" : "{{ .Params.Download_Minimal_x64_Sig }}",
+    "Download_Minimal_x64_Torrent" : "{{ .Params.Download_Minimal_x64_Torrent }}"
+}
