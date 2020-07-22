@@ -1,1 +1,23 @@
-{{ define "response" }} {{ .Render "item" }} {{ end }}
+{
+  {{ $editions := split "ARM,Official,Community,Development" "," }}
+  {{ $pages := $.Site.Pages }}
+  {{ $firstPage :=true}}   
+    {{ range $indexOfEdition,$edition :=$editions -}}
+       "{{ . }}":[
+      {{ range $indexOfPage,$page:=$pages -}}
+        {{ if and (.Params.Download_x64) (eq .Params.edition $edition) -}}
+        {{ if eq $firstPage true}}{{$firstPage = false}}{{else}},{{end}}{ "name": "{{ .Name -}}"
+            {{- with .Params.Download_x64 }} ,"Download_x64" : "{{ . }}"{{end}}
+            {{- with .Params.Download_x64_Checksum }} ,"Download_x64_Checksum" : "{{ . }}"{{end}}
+            {{- with .Params.Download_x64_Sig }} ,"Download_x64_Sig" : "{{ . }}"{{end}}
+            {{- with .Params.Download_x64_Torrent }} ,"Download_x64_Torrent" : "{{ . }}"{{end}}
+            {{- with .Params.Download_Minimal_x64 }} ,"Download_Minimal_x64" : "{{ . }}"{{end}}
+            {{- with .Params.Download_Minimal_x64_Checksum }} ,"Download_Minimal_x64_Checksum" : "{{ . }}"{{end}}
+            {{- with .Params.Download_Minimal_x64_Sig }} ,"Download_Minimal_x64_Sig" : "{{ . }}"{{end}}
+            {{- with .Params.Download_Minimal_x64_Torrent }} ,"Download_Minimal_x64_Torrent" : "{{ . }}"{{end}}
+          
+          }
+      {{- end}}
+      {{- end -}}] {{ if lt (add $indexOfEdition 1) (len $editions)}},{{$firstPage = true}}{{end}}
+    {{- end }}
+}
