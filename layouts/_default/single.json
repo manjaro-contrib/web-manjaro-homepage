@@ -15,7 +15,10 @@
             {{- with .Params.Download_Minimal_x64_Checksum }} ,"Download_Minimal_x64_Checksum" : "{{ . }}"{{end}}
             {{- with .Params.Download_Minimal_x64_Sig }} ,"Download_Minimal_x64_Sig" : "{{ . }}"{{end}}
             {{- with .Params.Download_Minimal_x64_Torrent }} ,"Download_Minimal_x64_Torrent" : "{{ . }}"{{end}}
-          
+            {{- with .Params.Version }} ,"Version" : "{{ . }}"{{end}}
+            {{- with .Params.date }} ,"Date" : "{{ . }}"{{end}}
+            {{- with .Params.Youtube }} ,"Youtube" : "{{ . }}"{{end}}
+            {{- with .Params.Screenshot }} ,"Screenshot" : "{{ . }}"{{end}}
           }
       {{- end}}
       {{- end -}}] {{ if lt (add $indexOfEdition 1) (len $editions)}},{{$firstPage = true}}{{end}}
