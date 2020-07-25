@@ -380,10 +380,3 @@ unsafe= true
     pre = "<i class='fab fa-gitlab'></i>"
     url = "https://gitlab.manjaro.org"
     weight = 6
-
-
-# --- To generate JSON outputs ---
-
-
-[outputs]
-    page = ["HTML","json"]
