@@ -19,6 +19,11 @@
             {{- with .Params.date }} ,"Date" : "{{ . }}"{{end}}
             {{- with .Params.Youtube }} ,"Youtube" : "{{ . }}"{{end}}
             {{- with .Params.Screenshot }} ,"Screenshot" : "{{ . }}"{{end}}
+            {{- with .Params.Screenshot }} ,"meta_description" : "{{ . }}"{{end}}
+            {{$content := replace .Content "\n" "<br/>"}}
+            {{$content := replace $content "\"" "'"}}
+            {{- with $content }} ,"content" : "{{ . }}"{{end}}
+            
           }
       {{- end}}
       {{- end -}}] {{ if lt (add $indexOfEdition 1) (len $editions)}},{{$firstPage = true}}{{end}}
