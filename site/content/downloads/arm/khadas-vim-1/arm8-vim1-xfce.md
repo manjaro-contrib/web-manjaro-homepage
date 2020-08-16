@@ -2,7 +2,7 @@
 Download_x64 = "https://osdn.net/projects/manjaro-arm/storage/vim1/xfce/20.08/Manjaro-ARM-xfce-vim1-20.08.img.xz"
 Download_x64_Checksum = "5cb655ef21da35dd900d12a5327b344e04e25872"
 Download_x64_Sig = "https://osdn.net/projects/manjaro-arm/storage/vim1/xfce/20.08/Manjaro-ARM-xfce-vim1-20.08.img.xz.sig"
-Download_x64_Torrent = "https://osdn.net/projects/manjaro-arm/storage/vim1/xfce/20.08/Manjaro-ARM-xfce-vim1-20.08.img.xz"
+Download_x64_Torrent = "https://osdn.net/projects/manjaro-arm/storage/vim1/xfce/20.08/Manjaro-ARM-xfce-vim1-20.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
