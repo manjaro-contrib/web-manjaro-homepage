@@ -12,7 +12,7 @@ The mission and goals of Manjaro will remain the same as before – to support t
 
 Most of the Core Team members and community volunteers dedicate their time and energy and resources, to develop and improve Manjaro Linux in their spare time. There will be many other possibilities where community initiatives can be subsidized to help grow the Manjaro project and community. One way is to donate a small amount of money, to help covering some costs, giving developers time and freedom to improve Manjaro’s features or spreading the word by attending conferences.
 
-## Choose a donation method
+## Choose a donation method (x64)
 
 <div style="text-align:center">
     <p class="donate-option">Manjaro Global ( Preferred )</p>
@@ -28,6 +28,17 @@ Most of the Core Team members and community volunteers dedicate their time and e
 <div style="text-align:center;margin-bottom:80px;">
     <p class="donate-option">Manjaro US</p>  
     <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a>  
+</div>
+
+## Choose a donation method (ARM)
+
+<div style="text-align:center">
+    <p class="donate-option">Manjaro ARM Europe</p>  
+    <a href="https://opencollective.com/manjaro-arm/donate" target="_blank"><img src="https://opencollective.com/manjaro-arm/donate/button@2x.png?color=blue" width=240 /></a>  
+</div>
+<div style="text-align:center">
+    <p class="donate-option">Manjaro ARM Patreon</p>  
+    <a href="https://www.patreon.com/bePatron?u=12307494" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script></a>  
 </div>
 
 ### For what will my donations be used for?
