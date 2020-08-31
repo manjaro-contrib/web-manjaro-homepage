@@ -1,5 +1,33 @@
 {{ if eq .Type "hardware" }}
 <div class="row">
+    <div class="offset-md-2 col-sm-12 col-md-8 text-center intro" style="margin-top:100px;">
+        <a href="https://www.tuxedocomputers.com/"><img class="brand-logo" src="/img/hardware/pine64.png" style="width:200px;"></a>
+        <h3>{{ $.Site.Params.hardwareIntro.pine64 }}</h3>
+    </div>
+</div>
+<div class="row">
+{{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Pine64" ) }}
+         <div class="col-sm-12 col-lg-4 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
+                <div>
+                    <h4 class="text-center">{{ .Params.model }}</h4>                      
+                    <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
+                </div>
+                <p class="text-center specs">
+                    {{ .Params.specs }} 
+                </p>
+                <p class="price text-center">
+                        {{ .Params.price }}
+                </p>
+               <div class="text-center">
+                   <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
+                        Where to buy
+                    </a> 
+                </div>        
+</div>
+{{ end }}
+</div>
+
+<div class="row">
         <div class="offset-md-2 col-sm-12 col-md-8 text-center intro">
             <a href="https://starlabs.systems?rfsn=3932868.5e88d65#"><img class="brand-logo" src="/img/hardware/starlabs.png" style="width:100px;"></a>
             <h3>{{ $.Site.Params.hardwareIntro.starlabs }}</h3>
@@ -91,36 +119,6 @@
              </a> 
          </div>
     </div>
-</div>
-
-
-
-<div class="row">
-    <div class="offset-md-2 col-sm-12 col-md-8 text-center intro" style="margin-top:100px;">
-        <a href="https://www.tuxedocomputers.com/"><img class="brand-logo" src="/img/hardware/pine64.png" style="width:200px;"></a>
-        <h3>{{ $.Site.Params.hardwareIntro.pine64 }}</h3>
-    </div>
-</div>
-<div class="row">
-{{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Pine64" ) }}
-         <div class="col-sm-12 col-lg-4 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
-                <div>
-                    <h4 class="text-center">{{ .Params.model }}</h4>                      
-                    <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
-                </div>
-                <p class="text-center specs">
-                    {{ .Params.specs }} 
-                </p>
-                <p class="price text-center">
-                        {{ .Params.price }}
-                </p>
-               <div class="text-center">
-                   <a href="{{.Params.buylink}}" target="_blank" class="btn bg-info">
-                        Where to buy
-                    </a> 
-                </div>        
-</div>
-{{ end }}
 </div>
 
 {{ end }}
