@@ -7,7 +7,7 @@
 </div>
 <div class="row">
 {{ range $index, $element := (where (where .Site.Pages ".Type" "hardware")  ".Params.brand" "Pine64" ) }}
-         <div class="col-sm-12 col-lg-4 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
+         <div class="col-sm-12 col-lg-6 {{ if eq $index 0 }}offset-sm-0 offset-lg-2{{ end }}">
                 <div>
                     <h4 class="text-center">{{ .Params.model }}</h4>                      
                     <img class="d-block picture" src="/img/hardware/{{ .Params.image }}.png">
