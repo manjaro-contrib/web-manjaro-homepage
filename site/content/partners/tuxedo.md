@@ -5,4 +5,4 @@ image = "/img/partners/tuxedo.svg"
 href = "https://www.tuxedocomputers.com/"
 +++
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque maximus porttitor aliquet. Duis at tortor eu dolor hendrerit mattis quis non purus. Sed nec rhoncus nulla. Maecenas et sodales tellus. Suspendisse potenti. Aliquam eget mollis elit. Donec commodo pretium odio, a cursus libero ornare id. Cras vitae vehicula dui. Nullam enim tortor, pretium et elit ut, sodales cursus nunc.
+At TUXEDO Computers you don't only get individually configurable Linux No‍te‍books und PCs, but also hardware that is perfectly optimized for running Linux! Besides the technical aspects, the work of the community is the most important aspect. In Manjaro TUXEDO Computers has found a partner that is both professional and committed. This partnership and with it the work of the Manjaro Community shall be supported. Therefore TUXEDO Computers is directly involved in the work of the Manjaro community, supporting developers with own resources.
