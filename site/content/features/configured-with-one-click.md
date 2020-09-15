@@ -5,7 +5,6 @@ navsection = "features"
 right = false
 title = "Configured With One Click"
 type = "features-oneclick"
-subcontent = ["choose-install-finished","manjaro-speaks-your-language","new-graphics-card","traveling-a-lot","divide-and-conquer","switch-the-core-with-one-click"]
 weight = 1
 meta_description = "Manjaro configured with one click"
 meta_keywords = "manjaro features"

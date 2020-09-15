@@ -173,18 +173,6 @@ function getFeeds() {
         }
     });
     
-     let manjaro32 = new CorsFeedReader("#news-grid", {}, {
-        feedUrl: "https://forum.manjaro.org/c/announcements/manjaro32.rss",
-        items: 1,
-        template: template(),
-        beforeTemplate: function(content) {
-            cleanup(content)
-        }, 
-        afterTemplate: function(content) {
-            updateGrid(content)
-        }
-    });
-
     let news = new CorsFeedReader("#news-grid", {}, {
         feedUrl: "https://forum.manjaro.org/c/announcements/news.rss",
         template: template(),
@@ -193,7 +181,19 @@ function getFeeds() {
         }, 
         afterTemplate: function(content) {
             updateGrid(content)
-        }});
+        }
+    });
+        
+    let armNews = new CorsFeedReader("#news-grid", {}, {
+        feedUrl: "https://forum.manjaro.org/c/arm/news.rss",
+        template: template(),
+        beforeTemplate: function(content) {
+            cleanup(content)
+        }, 
+        afterTemplate: function(content) {
+            updateGrid(content)
+        }
+    });        
 
     let releases = new CorsFeedReader("#news-grid", {}, {
         feedUrl: "https://forum.manjaro.org/c/announcements/releases.rss",
@@ -206,7 +206,7 @@ function getFeeds() {
         }});
 
     let armReleases = new CorsFeedReader("#news-grid", {}, {
-        feedUrl: "https://forum.manjaro.org/c/manjaro-arm/releases.rss",
+        feedUrl: "https://forum.manjaro.org/c/arm/releases.rss",
         template: template(),
         beforeTemplate: function(content) {
             cleanup(content)
@@ -217,7 +217,7 @@ function getFeeds() {
     });
     
     let armStableUpdates = new CorsFeedReader("#news-grid", {}, {
-        feedUrl: "https://forum.manjaro.org/c/manjaro-arm/arm-stable-updates.rss",
+        feedUrl: "https://forum.manjaro.org/c/arm/stable-updates.rss",
         template: template(),
         beforeTemplate: function(content) {
             cleanup(content)
@@ -228,7 +228,7 @@ function getFeeds() {
     });
 
     let armTestingUpdates = new CorsFeedReader("#news-grid", {}, {
-        feedUrl: "https://forum.manjaro.org/c/manjaro-arm/arm-testing-updates.rss",
+        feedUrl: "https://forum.manjaro.org/c/arm/testing-updates.rss",
         template: template(),
         beforeTemplate: function(content) {
             cleanup(content)
@@ -238,6 +238,16 @@ function getFeeds() {
         }
     });
     
+    let armUnstableUpdates = new CorsFeedReader("#news-grid", {}, {
+        feedUrl: "https://forum.manjaro.org/c/arm/unstable-updates.rss",
+        template: template(),
+        beforeTemplate: function(content) {
+            cleanup(content)
+        }, 
+        afterTemplate: function(content) {
+            updateGrid(content)
+        }
+    });    
 }
  getFeeds(); 
 function setUnsortLayout() {

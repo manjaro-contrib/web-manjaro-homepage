@@ -1,6 +1,9 @@
-# manjaro.org
+# manjaro.org ( Maintenance mode )
 
 This readme is a work in progress if anything is missing let us know.
+
+Please read the Contributor Covenant, code of conduct.
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](code_of_conduct.md)
 
 ## Built With
 
@@ -8,7 +11,7 @@ This readme is a work in progress if anything is missing let us know.
 
 ### Installing and running localy 
 
-* Install on Manjaro with `pacman -S hugo, git`
+* Install on Manjaro with `pacman -S hugo git`
 * clonning repo on local machine `git clone https://gitlab.manjaro.org/webpage/manjaro-homepage`
 * `cd /manjaro-homepage/site`
 * Test run `hugo server -wDEFv --disableFastRender --noHTTPCache`
