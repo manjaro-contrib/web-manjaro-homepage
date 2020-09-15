@@ -5,4 +5,4 @@ image = "/img/partners/manjaro-computer.png"
 href = "https://manjarocomputer.eu/"
 +++
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque maximus porttitor aliquet. Duis at tortor eu dolor hendrerit mattis quis non purus. Sed nec rhoncus nulla. Maecenas et sodales tellus. Suspendisse potenti. Aliquam eget mollis elit. Donec commodo pretium odio, a cursus libero ornare id. Cras vitae vehicula dui. Nullam enim tortor, pretium et elit ut, sodales cursus nunc.
+LINUX-SERVICE.BE BVBA is a small computer reseller from Belgium offering quality notebooks with European software, assembled in the Netherlands and software installed in Belgium. With their great aftersales service LINUX-SERVICE.BE BVBA helps their customers to keep their private data were they belong and their life save from getting exposed to big corporations. Working closely together with Manjaro to bring evolution into computing by giving the Linux world a new face and operating experience. 
