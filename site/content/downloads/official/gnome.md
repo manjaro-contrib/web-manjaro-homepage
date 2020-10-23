@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://osdn.net/projects/manjaro/storage/gnome/20.1.2/manjaro-gnome-20.1.2-201019-linux58.iso"
-Download_x64_Checksum = "f927d6de934a49ed35c0cc0c5dcd5cef7c2de070"
+Download_x64_Checksum = "0426d564cc6796553b7f2e9c7fad530887b989b0"
 Download_x64_Sig = "https://osdn.net/projects/manjaro/storage/gnome/20.1.2/manjaro-gnome-20.1.2-201019-linux58.iso.sig"
 Download_x64_Torrent = "https://osdn.net/projects/manjaro/storage/gnome/20.1.2/manjaro-gnome-20.1.2-201019-linux58.iso.torrent"
 Download_Minimal_x64 = "https://osdn.net/projects/manjaro/storage/gnome/20.1.2/minimal/manjaro-gnome-20.1.2-minimal-201019-linux58.iso"
