@@ -48,7 +48,7 @@ unsafe= true
     tuxedo = "Individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
     manjaro = "Manjaro Computers by LINUX-SERVICE.BE BVBA from Belgium provide you hardware adjustable to your personal needs with anonymity addons and website/trackers blocker pre-configured, including excellent after-sale support."
     pine64 = "Our goal is to push the envelope and deliver 64-bit ARM devices that you want to use and develop for. Made with the community for the community!"
-    beelink = "Beelink is more than just a hardware manufacturer. With their own teams for hardware and software design plus R&D, they provide now Linux Mini-PCs!"
+    beelink = "Beelink is more than just a hardware manufacturer. With their own team for hardware, software design and R&D, they now provide Linux Mini-PCs!"
 
 # --- Top Menu
 
