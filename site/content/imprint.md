@@ -52,7 +52,7 @@ Country: Germany
 Email: [Direct contact](mailto:content@manjaro.org)  
 Tel: +49 8092 33090 96  
 
-### Informationen to Dispute resolution
+### Information regarding resolution of disputes
 
 The EU Commission provides on its website the following link to the [ODR platform](http://ec.europa.eu/consumers/odr). This platform shall be a point of entry for out-of-court resolutions of disputes arising from online sales and service contracts concluded between consumers and traders. Manjaro is neither obliged nor prepared to attend a dispute settlement procedure before an alternative dispute resolution entity.
 
