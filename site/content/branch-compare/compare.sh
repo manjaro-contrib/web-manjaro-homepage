@@ -38,18 +38,18 @@ for branch in stable testing unstable; do
 	done
 done
 
-if [[ -f ../datas.${arch}.txt ]]; then
-    cp ../datas.${arch}.txt datas.work -f
+if [[ -f ../packages.${arch}.txt ]]; then
+    cp ../packages.${arch}.txt datas.work -f
 fi
 
-udate="$(curl -s ${mirror}/${prearch}unstable/state | awk -F'=' '/^date/ {print $2}')"
-udate="${udate:0:-4}"
+date="$(curl -s ${mirror}/${prearch}unstable/state | awk -F'=' '/^date/ {print $2}')"
+lastupdate="${date:0:-4}"
 cat > "datas.work" << EOH
 {
-  "lastupdate": "${udate//T/ }",
-  "data": [
+  "lastupdate": "${lastupdate//T/ }",
+  "packages": {
 EOH
-sep=""
+comma=""
 # Process each repo in turn
 for repo in ${repos[@]}; do
 	mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
@@ -59,18 +59,20 @@ for repo in ${repos[@]}; do
 
 	for package in "${map[@]}"; do
 		style='0'
+		none="n/a"
 		IFS=$' ' read -r name stable testing unstable <<< "$package"
 		[[ $(../vercmp-static "$testing" "$stable")  -eq 1 ]] && style='1'
 		[[ $(../vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
-		[[ "$testing" == "$unstable" ]] && unstable=""
-		[[ "$testing" == "$stable" ]] && testing=""
-		echo "${sep}[\"$name\",\"$stable\",\"$testing\",\"$unstable\",\"$repo\",$style]" >> "datas.work"
-		[[ -z "$sep" ]] && sep=","
+		[[ "$testing" == "" ]] && testing=none
+		[[ "$stable" == "" ]] && stable=none
+		[[ "$unstable" == "" ]] && unstable=none
+		echo "${comma}\"$name\":{\"version\": {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\"}}" >> "datas.work"
+		[[ -z "$comma" ]] && comma=","
 	done
 
 done
 
-echo -e "]\n}" >> "datas.work"
+echo -e "}\n}" >> "datas.work"
 
-cp datas.work ../datas.${arch}.txt -f
+cp datas.work ../packages.${arch}.json -f
 
