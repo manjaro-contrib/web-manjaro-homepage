@@ -15,5 +15,6 @@ meta_keywords = "packages, compare manjaro branch"
     unstable = "#ef5350"
 +++
 
+Manjaro has additional layers of [testing](/features/fresh-and-stable/)...
 
 
