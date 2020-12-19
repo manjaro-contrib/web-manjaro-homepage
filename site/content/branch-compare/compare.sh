@@ -66,7 +66,7 @@ for repo in ${repos[@]}; do
 		[[ "$testing" == "" ]] && testing=none
 		[[ "$stable" == "" ]] && stable=none
 		[[ "$unstable" == "" ]] && unstable=none
-		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\"}]" >> "datas.work"
+		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\",\"repository\":\"$repo\"}]" >> "datas.work"
 		[[ -z "$comma" ]] && comma=","
 	done
 

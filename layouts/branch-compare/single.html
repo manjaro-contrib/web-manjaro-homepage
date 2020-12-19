@@ -87,7 +87,14 @@ function versionsTemplate(key, packages) {
             <div class="col-12">
                 <hr>
             </div>
-            <div class="col col-md-5 package offset-md-2">${key}</div>
+            <div class="col col-md-5 package offset-md-2">
+                <span class="pkg">
+                    ${key}
+                </span>
+                <span class="repo">
+                    repository : ${packages[key].repository}
+                </span>
+            </div>
             <div class="col col-md-5 versions">${versions}</div>
         `
     return template
