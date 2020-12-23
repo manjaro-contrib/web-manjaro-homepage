@@ -749,6 +749,14 @@ h1:before {
     }
 
 .branch {
+    .dropdown-item:hover,
+    .dropdown-toggle:hover {
+        cursor: pointer;
+    }
+    .dropdown-item:hover,
+    .dropdown-item:active {
+        background: #0d5f4f;
+    }
     .versions span {
         display: inline;
         white-space: nowrap;

@@ -21,22 +21,22 @@
             <label class="custom-control-label" for="arm">ARM</label>
           </div>
           <li class="dropdown">
-            <a href="#" class="dropdown-toggle"  id="dropdown-editions" data-toggle="dropdown">
+            <a class="dropdown-toggle"  id="dropdown-editions" data-toggle="dropdown">
               <span>Filter</span>
               <span class="caret"></span>
             </a>
           <ul class="dropdown-menu dropdown-menu-bottom multi-level" aria-labelledby="dropdown-editions">
             <li class="dropdown-submenu">
-              <a href="#" class="dropdown-item" onclick=getNew() aria-expanded="Dropright">New</a>    
+              <a class="dropdown-item" onclick=getNew() aria-expanded="Dropright">New</a>    
             </li>
             <li class="dropdown-submenu">
-              <a href="#" class="dropdown-item" onclick=getDeleted() aria-expanded="Dropright">Deleted</a>    
+              <a class="dropdown-item" onclick=getDeleted() aria-expanded="Dropright">Deleted</a>    
             </li>
             <li class="dropdown-submenu">
-                <a href="#" class="dropdown-item" onclick=getModified() aria-expanded="Dropright">Modified</a>    
+                <a class="dropdown-item" onclick=getModified() aria-expanded="Dropright">Modified</a>    
               </li>
               <li class="dropdown-submenu">
-                <a href="#" class="dropdown-item" onclick=getKernels() aria-expanded="Dropright">Kernels</a>    
+                <a class="dropdown-item" onclick=getKernels() aria-expanded="Dropright">Kernels</a>    
               </li>
             </ul>
             </li>
@@ -107,6 +107,7 @@ function search(data, options) {
     if (options.lastupdate) {
         $('#lastupdate').text(`Last Updated: ${lastUpdate} ${packagesTotal} packages`)
     }
+    
     if (options.searchTerm || options.listview || options.filter) {
         results = {}
         if (options.listview) {
@@ -179,9 +180,8 @@ function getData(
         } else if ($('#arm').is(':checked')) {
             architecture = branchArm
         }
-        let url = window.location.href.replace("#", "") + architecture
         $.ajax({
-            url: url,
+            url: `${window.location.origin}${window.location.pathname}${architecture}`,
             cache: true,
             success: function(data) {
                 search(data, options) 
@@ -213,8 +213,8 @@ function searchInput() {
 }
 
 $(document).ready(function () {  
-    getData({listview:true, lastupdate:true})
-
+    const query = new URLSearchParams(window.location.search).get("query")
+    
     $("#x64").click(function(){
         lastindex = 0
         $('#x64').attr('checked', true)
@@ -246,7 +246,15 @@ $(document).ready(function () {
             getData({listview:true})
             }
         }
-    }); 
+    })
+
+    if (query) {
+        console.log('query:', query)
+        searchInput().value = query
+        getData({searchTerm: query, lastupdate:true})
+    } else {
+        getData({listview:true, lastupdate:true})
+    }
 })      
 </script>
 {{ end }}
