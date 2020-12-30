@@ -609,10 +609,6 @@ h1:before {
         font-weight: bold;
     }
 
-    .donate-page .flex-item {
-        margin-bottom: 100px;
-    }
-
     .landing-page .container {
         width: 100%;
         max-width: 100%;
@@ -2326,6 +2322,11 @@ h1:before {
     }
 }
 
+.donate .page-footer {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
 @media screen and (min-width: 992px) {
 
     .download-page {
@@ -2364,6 +2365,10 @@ h1:before {
 
     .edition h3 {
         text-align: left;
+    }
+
+    .donate .opencollective-banner iframe{
+        padding: 50px;
     }
 
     .navbar-transparent .nav-item.active .nav-link:not(.btn),
@@ -2512,11 +2517,6 @@ h1:before {
 
     .section-story-overview .col-md-6:first-child {
         border-right: 1px $green solid;
-    }
-
-
-    .donate-page .flex-grid {
-        display: flex;
     }
 
     .dropdown-menu {
