@@ -1,11 +1,11 @@
 +++
 Download_x64 = "https://manjaro-community.osdn.io/openbox/latest.php"
-Download_x64_Checksum = "f03a40df16b295030ef13f748c85513cda558f98"
+Download_x64_Checksum = "37a26e3c5fdd0ab8c4ddc787e334d79702ddb7e2"
 Download_x64_Sig = "https://manjaro-community.osdn.io/openbox/latest.sig"
 Download_x64_Torrent = "https://manjaro-community.osdn.io/openbox/latest.torrent"
 
 Download_Minimal_x64 = "https://manjaro-community.osdn.io/openbox/latest-minimal.php"
-Download_Minimal_x64_Checksum = "a162209448a39c2aa5c066f985ae0034ddb1d129"
+Download_Minimal_x64_Checksum = "235e17ae8488e2315b52ec44bcd73ec7d3bb187d"
 Download_Minimal_x64_Sig = "https://manjaro-community.osdn.io/openbox/latest-minimal.sig"
 Download_Minimal_x64_Torrent = "https://manjaro-community.osdn.io/openbox/latest-minimal.torrent"
 
