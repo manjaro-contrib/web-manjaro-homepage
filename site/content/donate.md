@@ -21,7 +21,7 @@ Most of the Core Team members and community volunteers dedicate their time and e
 
 <div style="text-align:center">
     <p class="donate-option">Manjaro US</p>
-    <a href="https://funding.communitybridge.org/projects/manjaro" target="_blank"><img src="/img/donation/donate-cb.png" width=240 /></a>  
+    <a href="https://crowdfunding.lfx.linuxfoundation.org/projects/manjaro" target="_blank"><img src="/img/donation/lfx_donation_button.png" width=240 /></a>  
 
 <div style="text-align:center">
     <p class="donate-option">Manjaro UK</p>  
