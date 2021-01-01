@@ -232,7 +232,7 @@ $(document).ready(function () {
     });
  
     searchInput().addEventListener("keyup", function(event) {        
-        let searchTerm = searchInput().value
+        let searchTerm = searchInput().value.toLowerCase()
         if (searchTerm.length > 2) {
             getData({"searchTerm": searchTerm })
         }          
