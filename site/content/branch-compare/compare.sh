@@ -24,7 +24,7 @@ done< <(grep '^\[' "./pacman.${arch}.conf" 2>/dev/null)
 cd "${arch}"
 
 # Refresh package lists
-declare -r mirror="https://mirror.netzspielplatz.de/manjaro/packages"
+declare -r mirror="https://manjaro.moson.eu"
 prearch=""
 archreal="$arch"
 if [[ "$arch" == "arm" ]]; then
