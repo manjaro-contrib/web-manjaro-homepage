@@ -212,6 +212,16 @@ function searchInput() {
     return document.getElementById("search");
 }
 
+function onScroll() {
+        var scrollHeight = $(document).height();
+        var scrollPosition = $(window).height() + $(window).scrollTop();
+        if ((scrollHeight - scrollPosition) / scrollHeight === 0) {
+            if (lastindex != 0 && !blockViewUpdate) { 
+            getData({listview:true})
+            }
+        }
+    }
+
 $(document).ready(function () {  
     const query = new URLSearchParams(window.location.search).get("query")
     
@@ -238,15 +248,6 @@ $(document).ready(function () {
         }          
     })
  
-    $(window).on("scroll", function() {
-        var scrollHeight = $(document).height();
-        var scrollPosition = $(window).height() + $(window).scrollTop();
-        if ((scrollHeight - scrollPosition) / scrollHeight === 0) {
-            if (lastindex != 0 && !blockViewUpdate) { 
-            getData({listview:true})
-            }
-        }
-    })
 
     if (query) {
         console.log('query:', query)
@@ -255,6 +256,9 @@ $(document).ready(function () {
     } else {
         getData({listview:true, lastupdate:true})
     }
+    
+    $(document.body).on('touchmove', onScroll); // for mobile
+    $(window).on('scroll', onScroll); 
 })      
 </script>
 {{ end }}
