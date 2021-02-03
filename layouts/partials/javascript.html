@@ -136,18 +136,21 @@ function show_editions(editions) {
     }
 }
 
-if ($(window).width() < 991) {
+if ($(window).width() < 992) {
     $('.Official-logo').attr('src', '/img/icon-white.svg');
-}
+} else {
 
-$('#official').hover( function () {
-    $('.Official-logo').attr('src', '/img/icon-white.svg');
-}, function () {
-    if ($(window).width() > 991) {
-        $('.Official-logo').attr('src', '/img/icon.svg');
-}
-});
+    $('#Official').hover( function () {
+        $('.Official-logo').attr('src', '/img/icon-white.svg');
+    }, function () {
+        if ($(window).width() > 992) {
+            $('.Official-logo').attr('src', '/img/icon.svg');
+       }
+    })
+};
+
 $('.Official').show();
+
 setTimeout(function () { 
     displayArrow();
         }, 1400);

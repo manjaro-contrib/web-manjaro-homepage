@@ -446,9 +446,17 @@ h1:before {
 }
 
 .Official-logo {
-    width: 12.14px !important;
+    width: 16px !important;
     margin-top: -4px;
     margin-right: 5px;
+    margin-left: -2px;
+}
+
+.dropdown-menu .dropdown-submenu:first-child a {
+    padding: .25rem 1.46rem;
+}
+.dropdown-menu .dropdown-submenu:nth-child(2) a {
+    padding: .25rem 1.37rem;
 }
 
 @media screen and (max-width: 575px) {
