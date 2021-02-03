@@ -47,40 +47,8 @@
               </div>
             </div>
           </li>
-      {{ else if .Params.download_x86 }}
-      <li class="flex-item">
-        <div class="content">
-          <div class="top">
-            <img src="/img/download/x86.svg" alt="Icon" style="width: 200px; height: 200px;" />
-            <h3>{{ .Site.Params.download_edition.download_x86_title }}</h3>
-            <hr />
-            <p>{{ .Site.Params.download_edition.download_x86_description }}</p>
-          </div>
-          <div class="bottom">
-            <div style="margin-top: auto; margin-bottom: 10px;font-size: 12px;">
-              <a href="{{ .Params.download_x86 }}" class="btn btn-success btn-xl"
-                onClick="download_link = '{{ .Params.download_x86 }}'" target="_blank" data-toggle="modal"
-                data-target="#download-how-to-try">
-                {{ .Site.Params.download_edition.download_button }}</a>
-              <p></p>
-              {{ if .Params.download_x86_torrent }}
-              {{ with .Params.download_x86_torrent }} <a href="{{ . }}"
-                target="_blank">{{ $.Site.Params.download_edition.download_torrent }}</a>{{end}}<br>
-              {{ else }}
-              <br><span>Torrent Not Available.</span><br>
-              {{ end }}
-              <div>
-                <div style="margin-top: auto; margin-bottom: 10px; font-size: 12px;">
-                  {{ with .Params.download_x86_sig }} <a href="{{ . }}"
-                    target="_blank">{{ $.Site.Params.download_edition.download_gpg }}</a>{{end}}<br />
-                  SHA1: {{ .Params.download_x86_checksum }}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      {{ end }}
+          {{ end }}
+      
       {{ if .Params.Download_Minimal_x64 }}
       <li class="flex-item">
         <div class="content">
@@ -110,8 +78,9 @@
             </div>
           </div>
         </div>
-      </li>{{ end }}
-      </ul>      </div>
+      </li>
+      {{ end }}
+      </ul></div>
 
       {{ if or (.Params.download_x64_torrent) (.Params.download_x86_torrent) }}
       {{ range (where .Site.Pages ".Type" "download-additional-info-torrent")}}
