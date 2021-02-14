@@ -70,12 +70,13 @@ let lastindex = 0
 let blockViewUpdate = false
 
 
-function build(results) { 
+function build(results, stagingExists) { 
     $("h2").css("display", "block")
     $("hr").css("display", "block") 
-    for (var key in results) {
-        $('.packages').append(versionsTemplate(key, results))
+    for (var key in results) { 
+        $('.packages').append(versionsTemplate(key, results, stagingExists))
 }}
+
 
 function realPkgName(pkgname) {
     // remove repo before Name : "core#linux54"
@@ -86,12 +87,19 @@ function realPkgName(pkgname) {
     }
 }
 
-function versionsTemplate(key, packages) {
+function versionsTemplate(key, packages, stagingExists) {
     var name = realPkgName(key)
+    var tmp = ''
+    var supclass = ''
+    if (stagingExists) {
+        tmp = `<div data-value="Stable-staging"><span data-value="Stable-staging">&nbsp;:&nbsp;${packages[key].stable_staging}</span></div>`
+        supclass = 'stage_staging'
+    }
     let versions = `
-        <div>Stable<span>&nbsp;:&nbsp;${packages[key].stable}</span></div>
-        <div>Testing<span>&nbsp;:&nbsp;${packages[key].testing}</span></div>
-        <div>Unstable<span>&nbsp;:&nbsp;${packages[key].unstable}</span></div>
+        <div data-value="Stable"><span>&nbsp;:&nbsp;${packages[key].stable}</span></div>
+        ${tmp}        
+        <div data-value="Testing"><span>&nbsp;:&nbsp;${packages[key].testing}</span></div>
+        <div data-value="Unstable"><span>&nbsp;:&nbsp;${packages[key].unstable}</span></div>
         `
     let template = `
             <div class="col-12">
@@ -105,7 +113,7 @@ function versionsTemplate(key, packages) {
                     repository : ${packages[key].repository}
                 </span>
             </div>
-            <div class="col col-md-5 versions">${versions}</div>
+            <div class="col col-md-5 versions ${supclass}">${versions}</div>
         `
     return template
 }
@@ -114,6 +122,7 @@ function search(data, options) {
     let packages = data.packages
     let packagesTotal = packages.length
     let lastUpdate = data.lastupdate
+    let stagingExists = data.stable_staging == 1
     if (options.lastupdate) {
         $('#lastupdate').text(`Last Updated: ${lastUpdate} ${packagesTotal} packages`)
     }
@@ -177,8 +186,8 @@ function search(data, options) {
                
             }
         } 
-        console.log(results)
-        build(results)   
+        //console.log(results)
+        build(results, stagingExists)   
     }
 }
 

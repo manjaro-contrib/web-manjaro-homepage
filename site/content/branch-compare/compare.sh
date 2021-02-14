@@ -23,15 +23,18 @@ done< <(grep '^\[' "./pacman.${arch}.conf" 2>/dev/null)
 [ -d "${arch}" ] || mkdir "${arch}"
 cd "${arch}"
 
-# Refresh package lists
+declare -a branches=(stable stable-staging testing unstable)
 declare -r mirror="https://mirror.easyname.at/manjaro"
 prearch=""
 archreal="$arch"
 if [[ "$arch" == "arm" ]]; then
     prearch="arm-"
     archreal="aarch64"
+    branches=(stable testing unstable)
 fi
-for branch in stable testing unstable; do
+
+# Refresh package lists
+for branch in ${branches[@]}; do
 	mkdir -p $branch/sync
 	for repo in ${repos[@]}; do
 		wget -qN $mirror/${prearch}$branch/$repo/${archreal}/$repo.db -P $branch/sync/
@@ -44,18 +47,34 @@ fi
 
 date="$(curl -s ${mirror}/${prearch}unstable/state | awk -F'=' '/^date/ {print $2}')"
 lastupdate="${date:0:-4}"
+if $([[ " ${branches[@]} " =~ " stable-staging " ]]); then
+    stagingexists=1
+else
+    stagingexists=0
+fi
 cat > "datas.work" << EOH
 {
   "lastupdate": "${lastupdate//T/ }",
+  "stable_staging": $stagingexists,
   "packages": [
 EOH
 comma=""
 # Process each repo in turn
 for repo in ${repos[@]}; do
-	mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort))
+    if [[ " ${branches[@]} " =~ " stable-staging " ]]; then
+        #echo "stable-staging exists"
+        mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort)) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable-staging "$repo" | sed "s|$repo |$repo#|" | sort))
+    else
+        #echo "stable-staging NOT exists"
+        mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort))
+    fi
 
 	for package in "${map[@]}"; do
 		style='0'
@@ -66,7 +85,12 @@ for repo in ${repos[@]}; do
 		[[ "$testing" == "" ]] && testing=none
 		[[ "$stable" == "" ]] && stable=none
 		[[ "$unstable" == "" ]] && unstable=none
-		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\",\"repository\":\"$repo\"}]" >> "datas.work"
+		stagingvalue=""
+		if [[ " ${branches[@]} " =~ " stable-staging " ]]; then
+            [[ "$stablestaging" == "" ]] && stablestaging=none
+            stagingvalue=",\"stable_staging\":\"$stablestaging\""
+		fi
+		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\"$stagingvalue,\"repository\":\"$repo\"}]" >> "datas.work"
 		[[ -z "$comma" ]] && comma=","
 	done
 done
