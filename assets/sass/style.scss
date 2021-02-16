@@ -842,26 +842,29 @@ h1:before {
     .versions div:nth-child(2) span {
         padding-left: 12px;
     }*/
-    .versions div::before { content: attr(data-value) }
-    .versions div[data-value="Stable"] { 
-        background-color: #b2dfdb;
-        span { padding-left: 18px; }
+    .versions {
+        div::before { content: attr(title); white-space: nowrap; }
+        div span::before { content: ":"; padding:0em 0.3em; }
+        div[title="Stable"] {
+            background-color: #b2dfdb;
+            span { padding-left: 18px; }
+        }
+        div[title="Testing"] {
+            background-color: #fff9c4;
+            span { padding-left: 12px; }
+        }
+        div[title="Unstable"] {
+            background-color: #ffccbc;
+            span { padding-left: 0px; }
+        }
+        div[title="Stable-staging"] { background-color: #ddd; }
     }
-    .versions div[data-value="Testing"] { 
-        background-color: #fff9c4;
-        span { padding-left: 12px; }
-    }
-    .versions div[data-value="Unstable"] { 
-        background-color: #ffccbc;
-        span { padding-left: 0px; }
-    }
-    .versions div[data-value="Stable-staging"] { background-color: #ccc; }
-    
-    .stage_staging div[data-value="Stable"] span { padding-left: 52px; } 
-    .stage_staging div[data-value="Testing"] span { padding-left: 47px; }
-    .stage_staging div[data-value="Unstable"] span { padding-left: 36px; }
-    /*.stage_staging div[data-value="Stable-staging"] span { padding-left: 0px; }*/
 
+    .stage_staging {
+        div[title="Stable"] span { padding-left: 52px; }
+        div[title="Testing"] span { padding-left: 47px; }
+        div[title="Unstable"] span { padding-left: 36px; }
+    }
 
     #lastupdate {
         text-align: center;

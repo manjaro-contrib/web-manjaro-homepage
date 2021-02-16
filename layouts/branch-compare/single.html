@@ -92,14 +92,14 @@ function versionsTemplate(key, packages, stagingExists) {
     var tmp = ''
     var supclass = ''
     if (stagingExists) {
-        tmp = `<div data-value="Stable-staging"><span data-value="Stable-staging">&nbsp;:&nbsp;${packages[key].stable_staging}</span></div>`
+        tmp = `<div title="Stable-staging"><span>${packages[key].stable_staging}</span></div>`
         supclass = 'stage_staging'
     }
     let versions = `
-        <div data-value="Stable"><span>&nbsp;:&nbsp;${packages[key].stable}</span></div>
-        ${tmp}        
-        <div data-value="Testing"><span>&nbsp;:&nbsp;${packages[key].testing}</span></div>
-        <div data-value="Unstable"><span>&nbsp;:&nbsp;${packages[key].unstable}</span></div>
+        <div title="Stable"><span>${packages[key].stable}</span></div>
+        ${tmp}
+        <div title="Testing"><span>${packages[key].testing}</span></div>
+        <div title="Unstable"><span>${packages[key].unstable}</span></div>
         `
     let template = `
             <div class="col-12">
@@ -161,29 +161,28 @@ function search(data, options) {
 
             } else if (options.filter == "new") {
                 if (version.stable == "n/a") {
-                    results[pkg_name] = version               
+                    results[pkg_name] = version
                 }  
 
             } else if (options.filter == "deleted") {
                 if (version.unstable == "n/a") {
-                    results[pkg_name] = version                
+                    results[pkg_name] = version
                 }
             } else if (options.filter == "modified") {
                if (version.stable != version.testing || version.stable != version.unstable) {
-                   results[pkg_name] = version                
+                   results[pkg_name] = version
                }
             } else if (options.filter == "kernels") {
                 if ($('#x64').is(':checked')) {
                     var regex = /\#linux([0-9]{2,3}|-lts|-latest)$/g;
                     if (pkg_name.match(regex)) {
-                        results[pkg_name] = version                
+                        results[pkg_name] = version
                     }
                 } else if ($('#arm').is(':checked')) {
                     if (pkg_name.indexOf("#linux-")>0) {
-                        results[pkg_name] = version                
+                        results[pkg_name] = version
                     }
                 }
-               
             }
         } 
         //console.log(results)
