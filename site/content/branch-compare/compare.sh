@@ -53,23 +53,22 @@ comma=""
 # Process each repo in turn
 for repo in ${repos[@]}; do
 	mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo ||" | sort) \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo ||" | sort)) \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo ||" | sort))
+		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
+		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
+		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort))
 
 	for package in "${map[@]}"; do
 		style='0'
 		none="n/a"
 		IFS=$' ' read -r name stable testing unstable <<< "$package"
-		[[ $(../vercmp-static "$testing" "$stable")  -eq 1 ]] && style='1'
-		[[ $(../vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
+		#[[ $(../vercmp-static "$testing" "$stable")  -eq 1 ]] && style='1'
+		#[[ $(../vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
 		[[ "$testing" == "" ]] && testing=none
 		[[ "$stable" == "" ]] && stable=none
 		[[ "$unstable" == "" ]] && unstable=none
 		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\",\"repository\":\"$repo\"}]" >> "datas.work"
 		[[ -z "$comma" ]] && comma=","
 	done
-
 done
 
 echo -e "]}" >> "datas.work"
