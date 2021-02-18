@@ -79,7 +79,7 @@ for repo in ${repos[@]}; do
 	for package in "${map[@]}"; do
 		style='0'
 		none="n/a"
-		IFS=$' ' read -r name stable testing unstable <<< "$package"
+		IFS=$' ' read -r name stable testing unstable stablestaging<<< "$package"
 		#[[ $(../vercmp-static "$testing" "$stable")  -eq 1 ]] && style='1'
 		#[[ $(../vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
 		[[ "$testing" == "" ]] && testing=none
