@@ -73,11 +73,21 @@ let blockViewUpdate = false
 function build(results) { 
     $("h2").css("display", "block")
     $("hr").css("display", "block") 
-    for (var key in results) { 
+    for (var key in results) {
         $('.packages').append(versionsTemplate(key, results))
 }}
 
+function realPkgName(pkgname) {
+    // remove repo before Name : "core#linux54"
+    if (pkgname.indexOf('#')>0) {
+        return pkgname.substr(pkgname.indexOf('#')+1);
+    } else {
+        return pkgname
+    }
+}
+
 function versionsTemplate(key, packages) {
+    var name = realPkgName(key)
     let versions = `
         <div>Stable<span>&nbsp;:&nbsp;${packages[key].stable}</span></div>
         <div>Testing<span>&nbsp;:&nbsp;${packages[key].testing}</span></div>
@@ -89,7 +99,7 @@ function versionsTemplate(key, packages) {
             </div>
             <div class="col col-md-5 package offset-md-2">
                 <span class="pkg">
-                   <a href="https://discover.manjaro.org/packages/${key}" target="_blank">${key}</a>
+                   <a href="https://discover.manjaro.org/packages/${name}" target="_blank">${name}</a>
                 </span>
                 <span class="repo">
                     repository : ${packages[key].repository}
