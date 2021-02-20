@@ -263,11 +263,16 @@ $(document).ready(function () {
         getData({listview:true})
     });
  
-    searchInput().addEventListener("keyup", function(event) {        
+    searchInput().addEventListener("keyup", function(event) {
         let searchTerm = searchInput().value.toLowerCase()
         if (searchTerm.length > 2) {
             getData({"searchTerm": searchTerm })
         }          
+    })
+    searchInput().addEventListener("keypress", function(event) {
+        if(event.keyCode == 32){
+            event.returnValue = false;
+        }
     })
  
 
