@@ -70,13 +70,18 @@ let lastindex = 0
 let blockViewUpdate = false
 
 
-function build(results, stagingExists) { 
+function build(results, stagingExists) {
     $("h2").css("display", "block")
     $("hr").css("display", "block") 
-    for (var key in results) { 
+    for (var key in results) {
         $('.packages').append(versionsTemplate(key, results, stagingExists))
-}}
-
+    }
+    document.querySelectorAll('.versions div[title]').forEach(item => {
+        item.addEventListener('dblclick', event => {
+            document.documentElement.style.setProperty("--d" + event.target.getAttribute('title').toLowerCase(), 'none');
+        })
+    })
+}
 
 function realPkgName(pkgname) {
     // remove repo before Name : "core#linux54"

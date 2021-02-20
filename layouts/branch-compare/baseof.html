@@ -2,6 +2,15 @@
 <html lang="en">
   {{partial "head" . }}
 
+  <style>
+    :root {
+        --dstable: inline-table;
+        --dstable-staging: inline-table;
+        --dtesting: inline-table;
+        --dunstable: inline-table;
+    }
+  </style>
+
 	<body class="{{ .Params.class | default "branch" }} sidebar-collapse">
    {{ partial "loading-screen" . }} 
    {{ partial "navbar" . }}
