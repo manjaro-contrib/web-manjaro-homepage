@@ -41,6 +41,14 @@ for branch in ${branches[@]}; do
 	done
 done
 
+convertName() {
+    #old: sed "s|core |core#|" | sort
+    while read INPUT; do
+        declare -a datas=( $INPUT )
+        echo "${datas[1]}#${datas[0]} ${datas[2]}"
+    done
+}
+
 if [[ -f ../packages.${arch}.txt ]]; then
     cp ../packages.${arch}.txt datas.work -f
 fi
@@ -64,16 +72,16 @@ for repo in ${repos[@]}; do
     if [[ " ${branches[@]} " =~ " stable-staging " ]]; then
         #echo "stable-staging exists"
         mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
-                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
-                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
-                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort)) \
-                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable-staging "$repo" | sed "s|$repo |$repo#|" | sort))
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | convertName | sort) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | convertName | sort)) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | convertName| sort)) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable-staging "$repo" | convertName | sort))
     else
         #echo "stable-staging NOT exists"
         mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
-            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
-            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
-            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort))
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | convertName | sort) \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | convertName | sort)) \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | convertName | sort))
     fi
 
 	for package in "${map[@]}"; do

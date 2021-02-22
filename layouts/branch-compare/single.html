@@ -65,6 +65,7 @@
 
 const branch64 = "packages.x86_64.json"
 const branchArm = "packages.arm.json"
+const nameSorted = true
 let itemsLimit = 50
 let lastindex = 0
 let blockViewUpdate = false
@@ -86,7 +87,7 @@ function build(results, stagingExists) {
 function realPkgName(pkgname) {
     // remove repo before Name : "core#linux54"
     if (pkgname.indexOf('#')>0) {
-        return pkgname.substr(pkgname.indexOf('#')+1);
+        return pkgname.substr(0, pkgname.indexOf('#'));
     } else {
         return pkgname
     }
@@ -207,6 +208,12 @@ function getData(
             url: `${window.location.origin}${window.location.pathname}${architecture}`,
             cache: true,
             success: function(data) {
+                if (nameSorted) {
+                    data.packages.sort(function(a, b) {
+                        var orderBool = a[0] > b[0];
+                        return orderBool ? 1 : -1;
+                    })
+                }
                 search(data, options) 
             },
             error: function(error) { 
