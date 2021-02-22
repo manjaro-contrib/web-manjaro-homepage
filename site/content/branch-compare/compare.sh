@@ -42,9 +42,10 @@ for branch in ${branches[@]}; do
 done
 
 convertName() {
-    #old: sed "s|core |core#|" | sort
+    #old: sed "s|core |core#|"
+    declare -a datas
     while read INPUT; do
-        declare -a datas=( $INPUT )
+        datas=( $INPUT )
         echo "${datas[1]}#${datas[0]} ${datas[2]}"
     done
 }
@@ -55,10 +56,9 @@ fi
 
 date="$(curl -s ${mirror}/${prearch}unstable/state | awk -F'=' '/^date/ {print $2}')"
 lastupdate="${date:0:-4}"
+stagingexists=0
 if $([[ " ${branches[@]} " =~ " stable-staging " ]]); then
     stagingexists=1
-else
-    stagingexists=0
 fi
 cat > "datas.work" << EOH
 {
@@ -69,7 +69,7 @@ EOH
 comma=""
 # Process each repo in turn
 for repo in ${repos[@]}; do
-    if [[ " ${branches[@]} " =~ " stable-staging " ]]; then
+    if [[ $stagingexists == 1 ]]; then
         #echo "stable-staging exists"
         mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
                 <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | convertName | sort) \
@@ -84,21 +84,18 @@ for repo in ${repos[@]}; do
             <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | convertName | sort))
     fi
 
+    none="n/a"
 	for package in "${map[@]}"; do
-		style='0'
-		none="n/a"
 		IFS=$' ' read -r name stable testing unstable stablestaging<<< "$package"
-		#[[ $(../vercmp-static "$testing" "$stable")  -eq 1 ]] && style='1'
-		#[[ $(../vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
 		[[ "$testing" == "" ]] && testing=none
 		[[ "$stable" == "" ]] && stable=none
 		[[ "$unstable" == "" ]] && unstable=none
-		stagingvalue=""
-		if [[ " ${branches[@]} " =~ " stable-staging " ]]; then
+		stagingitem=""
+		if [[ $stagingexists == 1 ]]; then
             [[ "$stablestaging" == "" ]] && stablestaging=none
-            stagingvalue=",\"stable_staging\":\"$stablestaging\""
+            stagingitem=",\"stable_staging\":\"$stablestaging\""
 		fi
-		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\"$stagingvalue,\"repository\":\"$repo\"}]" >> "datas.work"
+		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\"$stagingitem,\"repository\":\"$repo\"}]" >> "datas.work"
 		[[ -z "$comma" ]] && comma=","
 	done
 done
