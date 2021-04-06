@@ -202,33 +202,42 @@ unsafe= true
 # --- Submenu Shop ---
 
 [[menu.main]]
+    name = "Manjaro Hardware"
+    url = "/hardware"
+    pre = "<i class='fas fa-laptop'></i>"
+    weight = 1
+    parent = "shop"
+    
+[[menu.main]]
+    name = "Manjaro CloudComputing"
+    url = "https://shells.com/manjaro"
+    pre = "<i class='fas fa-server'></i>"
+    weight = 1
+    parent = "shop"    
+
+[[menu.main]]
     name = "Merch & Accessories (EU)"
     url = "https://shop.spreadshirt.net/manjaro/"
     pre = "<i class='fas fa-tshirt'></i>"
-    weight = 1
+    weight = 3
     parent = "shop"
 
 [[menu.main]]
     name = "Merch & Accessories (US)"
     url = "https://shop.spreadshirt.com/manjaro/"
     pre = "<i class='fas fa-tshirt'></i>"
-    weight = 2
+    weight = 4
     parent = "shop"
 
 [[menu.main]]
     name = "Manjaro Stickers"
     url = "https://linux-aarhus.dk/en/product-category/manjaro-en/stickers-en/"
     pre = "<i class='fas fa-ticket-alt'></i>"
-    weight = 3
+    weight = 5
     parent = "shop"
 
 
-[[menu.main]]
-    name = "Manjaro Hardware"
-    url = "/hardware"
-    pre = "<i class='fas fa-laptop'></i>"
-    weight = 4
-    parent = "shop"
+
 
 #
 # --- End SubMenu Shop --- 
