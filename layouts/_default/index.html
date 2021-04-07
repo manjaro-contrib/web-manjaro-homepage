@@ -7,6 +7,7 @@
     <p class="col-md-12">{{ .Params.whatIsManjaro }}</p>
     <a class="btn btn-primary btn-try-manjaro" style="width: 150px;" href="/download/"><span id="typed-elem"></span><i class="fas fa-angle-double-down"></i></a>
     <button id="scrolltocontent" class="btn btn-primary">{{ i18n "learn_more" }}<i class="fa fa-arrow-down"></i></button>
+    <a target="_blank" href="{{ .Site.Params.shells_link }}" id="shells" class="btn btn-primary"><span>{{ .Site.Params.shells_text }}</span><span><img src="/img/shells.svg"></span></a>
 {{ end }}
   </div>
 </div>

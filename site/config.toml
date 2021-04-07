@@ -28,6 +28,9 @@ unsafe= true
     meta_description = "Free fast and secure Linux based operating system for everyone, suitable replacement to Windows or MacOS with different Desktop Environments"
     meta_keywords = "manjaro linux, based on arch linux, free operating system"
 
+    shells_link = "http://shells.com/manjaro"
+    shells_text = "Try a Manjaro Shell"
+
     ### Download Menus
     editions = ["Official", "Community", "ARM", "Development"]
     arm_devices = ["Pinebook Pro", "Pinebook", "Raspberry Pi 4", "Rock Pi 4B", "Rock Pi 4C", "RockPro64", "Khadas Vim 1", "Khadas Vim 2", "Khadas Vim 3", "Khadas Edge-V Pro", "Odroid N2"]
