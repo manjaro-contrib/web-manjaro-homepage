@@ -29,7 +29,7 @@ unsafe= true
     meta_keywords = "manjaro linux, based on arch linux, free operating system"
 
     shells_link = "http://shells.com/manjaro"
-    shells_text = "Try a Manjaro Shell"
+    shells_text = "Get your Manjaro Shell"
 
     ### Download Menus
     editions = ["Official", "Community", "ARM", "Development"]
