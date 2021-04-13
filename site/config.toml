@@ -28,7 +28,7 @@ unsafe= true
     meta_description = "Free fast and secure Linux based operating system for everyone, suitable replacement to Windows or MacOS with different Desktop Environments"
     meta_keywords = "manjaro linux, based on arch linux, free operating system"
 
-    shells_link = "https://shells.com/manjaro"
+    shells_link = "https://www.shells.com/l/en-US/pricing?special=manjaro"
     shells_text = "Get your Manjaro Shell"
 
     ### Download Menus
