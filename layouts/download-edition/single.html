@@ -37,9 +37,13 @@
                       {{ else }}
                       <span>Torrent Not Available.</span><br>
                       {{ end }}
+                      {{ if .Params.download_x64_sig }}
                       {{ with .Params.download_x64_sig}}
                       <a href="{{ . }}"
                         target="_blank">{{ $.Site.Params.download_edition.download_gpg }}</a>{{end}}<br />
+                      {{ else }}
+                      <span>Signature Not Available.</span><br>
+                      {{ end }}  
                       SHA1: {{.Params.download_x64_checksum}}
                     </div>
                   </div>
@@ -85,13 +89,13 @@
       {{ if or (.Params.download_x64_torrent) (.Params.download_x86_torrent) }}
       {{ range (where .Site.Pages ".Type" "download-additional-info-torrent")}}
       <p>
-        {{ .Content | replaceRE ";torrent-x64;" $.Params.download_x64_torrent | replaceRE ";torrent-x86;" $.Params.download_x86_torrent | replaceRE ";baseurl;" .Site.BaseURL | markdownify }}
-        {{ end }}
-        {{ else }}
-        {{ range (where .Site.Pages ".Type" "download-additional-info-post")}}
-        <p>{{ .Content | markdownify }}
-          {{ end }}
-          {{ end }}
+      {{ .Content | replaceRE ";torrent-x64;" $.Params.download_x64_torrent | replaceRE ";torrent-x86;" $.Params.download_x86_torrent | replaceRE ";baseurl;" .Site.BaseURL | markdownify }}
+      {{ end }}
+      {{ if .Params.download_x64_sig }}
+      {{ range (where .Site.Pages ".Type" "download-additional-info-post")}}
+      <p>{{ .Content | markdownify }}
+      {{ end }}
+      {{ end }}
   </div>
   </section>
 </div>
