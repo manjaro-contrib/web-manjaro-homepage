@@ -3,10 +3,17 @@ Download_x64 = "https://download.manjaro.org/xfce/21.0.2/manjaro-xfce-21.0.2-210
 Download_x64_Checksum = "7d9d5d886188ebb0a05c9ceeabdb068fb2544feb"
 Download_x64_Sig = "https://download.manjaro.org/xfce/21.0.2/manjaro-xfce-21.0.2-210419-linux510.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/xfce/21.0.2/manjaro-xfce-21.0.2-210419-linux510.iso.torrent"
+
 Download_Minimal_x64 = "https://download.manjaro.org/xfce/21.0.2/manjaro-xfce-21.0.2-minimal-210419-linux510.iso"
 Download_Minimal_x64_Checksum = "fa164bee45382cd7529f00e483189c62d5fecd17"
 Download_Minimal_x64_Sig = "https://download.manjaro.org/xfce/21.0.2/manjaro-xfce-21.0.2-minimal-210419-linux510.iso.sig"
 Download_Minimal_x64_Torrent = "https://download.manjaro.org/xfce/21.0.2/manjaro-xfce-21.0.2-minimal-210419-linux510.iso.torrent"
+
+Download_Minimal_lts = ""
+Download_Minimal_x64_Checksum_lts = ""
+Download_Minimal_x64_Sig_lts = ""
+Download_Minimal_x64_Torrent_lts = ""
+
 Name = "XFCE"
 Screenshot = "xfce-full.jpg"
 Youtube = "I6WgT7JkkQk"

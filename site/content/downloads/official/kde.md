@@ -3,10 +3,18 @@ Download_x64 = "https://download.manjaro.org/kde/21.0.2/manjaro-kde-21.0.2-21041
 Download_x64_Checksum = "ac20e0249ec761cfb6e854bda47b818b9907bebb"
 Download_x64_Sig = "https://download.manjaro.org/kde/21.0.2/manjaro-kde-21.0.2-210419-linux510.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/kde/21.0.2/manjaro-kde-21.0.2-210419-linux510.iso.torrent"
+
 Download_Minimal_x64 = "https://download.manjaro.org/kde/21.0.2/manjaro-kde-21.0.2-minimal-210419-linux510.iso"
 Download_Minimal_x64_Checksum = "1cb9a0221bff9c9fa00503a5d36838dd0adb2b2f"
 Download_Minimal_x64_Sig = "https://download.manjaro.org/kde/21.0.2/manjaro-kde-21.0.2-minimal-210419-linux510.iso.sig"
 Download_Minimal_x64_Torrent = "https://download.manjaro.org/kde/21.0.2/manjaro-kde-21.0.2-minimal-210419-linux510.iso.torrent"
+
+
+Download_Minimal_lts = ""
+Download_Minimal_x64_Checksum_lts = ""
+Download_Minimal_x64_Sig_lts = ""
+Download_Minimal_x64_Torrent_lts = ""
+
 Name = "KDE Plasma"
 Screenshot = "kde-full.jpg"
 Youtube = "31hQNvha9v8"
