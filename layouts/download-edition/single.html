@@ -105,10 +105,10 @@
                   {{ if .Params.download_Minimal_x64_torrent_lts }}
                   {{ with .Params.Download_Minimal_x64_torrent_lts }}<a href="{{ . }}" target="_blank"
                     onClick="download_link = '{{ . }}'" data-toggle="modal" data-target="#download-how-to-try">
-                    {{ $.Site.Params.download_edition.download_torrent_lts }}</a>{{end}}<br />
+                    {{ $.Site.Params.download_edition.download_torrent }}</a>{{end}}<br />
                     {{ if .Params.Download_Minimal_x64_sig_lts }}
                     {{ with .Params.Download_Minimal_x64_sig_lts }}
-                    <a href="{{ . }}" target="_blank">{{ $.Site.Params.download_edition.download_gpg_lts }}</a>{{ end }}<br />
+                    <a href="{{ . }}" target="_blank">{{ $.Site.Params.download_edition.download_gpg }}</a>{{ end }}<br />
                     {{ else }}
                     <span>Signature Not Available.</span><br>
                     {{ end }}
