@@ -234,16 +234,6 @@ unsafe= true
     weight = 4
     parent = "shop"
 
-[[menu.main]]
-    name = "Manjaro Stickers"
-    url = "https://linux-aarhus.dk/en/product-category/manjaro-en/stickers-en/"
-    pre = "<i class='fas fa-ticket-alt'></i>"
-    weight = 5
-    parent = "shop"
-
-
-
-
 #
 # --- End SubMenu Shop --- 
 #
