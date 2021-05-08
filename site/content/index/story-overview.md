@@ -28,6 +28,6 @@ We have a polite, friendly and cheerful [Forum](https://forum.manjaro.org/), whe
 
 ### <i class="fas fa-compact-disc"></i>Availability
 
-Manjaro is available for 64 Bit architectures. [XFCE](https://www.xfce.org/), [KDE](https://kde.org/) and [Gnome](https://www.gnome.org/gnome-3/) [editions](/download/) are officially supported. Other flavors, including editions for 32 Bit architectures are maintained by the community.
+Manjaro is available for 64 Bit architectures. [XFCE](https://www.xfce.org/), [KDE](https://kde.org/) and [Gnome](https://www.gnome.org/gnome-3/) [editions](/download/) are officially supported. Other flavors are maintained by the community.
 
 ARM editions are specifically available for certain devices. Pre-built images can be downloaded.
