@@ -16,6 +16,7 @@ Version = "21.0.4"
 date = "2021-05-06T12:56:36UTC"
 title = "Deepin Stable"
 type="download-edition"
+weight = "5"
 meta_description = "Manjaro deepin modern and elegant desktop"
 meta_keywords = "manjaro deepin download, manjaro download"
 +++
