@@ -26,7 +26,8 @@
                   <a href="{{ .Params.download_x64 }}" class="btn btn-success btn-xl" target="_blank"
                     onClick="download_link = '{{ .Params.download_x64 }}'" data-toggle="modal"
                     data-target="#download-how-to-try">
-                    {{ .Site.Params.download_edition.download_button }}</a>
+                    {{ .Site.Params.download_edition.download_button }}<br>
+                    {{ if in .Params.download_x64 "download.manjaro" }}<span class="cdn77">Powered by CDN77</span>{{ end }}</a>
                   <p></p>
                   <div>
                     <div style="margin-top: auto; margin-bottom: 10px; font-size: 12px;">
@@ -62,7 +63,8 @@
               <a href="{{ .Params.Download_Minimal_x64 }}" class="btn btn-success btn-xl" target="_blank"
                 onClick="download_link = '{{ .Params.Download_Minimal_x64 }}'" data-toggle="modal"
                 data-target="#download-how-to-try">
-                {{ .Site.Params.download_edition.download_button_minimal }}</a>
+                {{ .Site.Params.download_edition.download_button_minimal }}<br>
+                {{ if in .Params.Download_Minimal_x64 "download.manjaro" }}<span class="cdn77">Powered by CDN77</span>{{ end }}</a>
               <p></p>
               <div>
                 <div style="margin-top: auto; margin-bottom: 10px; font-size: 12px;">
@@ -98,7 +100,8 @@
               <a href="{{ .Params.Download_Minimal_lts }}" class="btn btn-success btn-xl" target="_blank"
                 onClick="download_link = '{{ .Params.Download_Minimal_lts }}'" data-toggle="modal"
                 data-target="#download-how-to-try">
-                {{ .Site.Params.download_edition.download_button_minimal_lts }}</a>
+                {{ .Site.Params.download_edition.download_button_minimal_lts }}<br>
+                {{ if in .Params.Download_Minimal_lts "download.manjaro" }}<span class="cdn77">Powered by CDN77</span>{{ end }}</a>
               <p></p>
               <div>
                 <div style="margin-top: auto; margin-bottom: 10px; font-size: 12px;">
