@@ -1437,12 +1437,14 @@ h1:before {
     }
 }
 
-.bottom .btn-success span {
-    font-size: 10px !important;
-}
-
 .bottom .btn-success {
     font-weight: bold;
+    span {
+      font-size: 10px !important;
+      img {
+          margin-bottom: 0 !important;
+      }
+    }
 }
 
 .support-page {
