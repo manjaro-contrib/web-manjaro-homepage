@@ -1,16 +1,16 @@
 +++
 Download_x64 = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-210614-linux510.iso"
-Download_x64_Checksum = "eb29797ecb99f859cda72e90f21b94947bceb933"
+Download_x64_Checksum = "e49632759cc40064383420e8bafa7164ff3fa28e"
 Download_x64_Sig = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-210614-linux510.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-210614-linux510.iso.torrent"
 
 Download_Minimal_x64 = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-minimal-210614-linux510.iso"
-Download_Minimal_x64_Checksum = "68ff1a033c2886f5b03337681d1b4e9d89485916"
+Download_Minimal_x64_Checksum = "2cb5f763bd886642b9bf3199159a97f9d4480150"
 Download_Minimal_x64_Sig = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-minimal-210614-linux510.iso.sig"
 Download_Minimal_x64_Torrent = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-minimal-210614-linux510.iso.torrent"
 
 Download_Minimal_lts = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-minimal-210614-linux54.iso"
-Download_Minimal_x64_Checksum_lts = "edc67e0d320bc1f099b642e6e5339a48528d5693"
+Download_Minimal_x64_Checksum_lts = "a68120fef63cccfe88517a40fe78d6f490adcee3"
 Download_Minimal_x64_Sig_lts = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-minimal-210614-linux54.iso.sig"
 Download_Minimal_x64_Torrent_lts = "https://download.manjaro.org/gnome/21.0.7/manjaro-gnome-21.0.7-minimal-210614-linux54.iso.torrent"
 
