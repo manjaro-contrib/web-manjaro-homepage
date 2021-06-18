@@ -1,16 +1,16 @@
 +++
 Download_x64 = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-210614-linux510.iso"
-Download_x64_Checksum = "43f0f573d6c5d089cd280b622f228d1ea2933cf8"
+Download_x64_Checksum = "3ed1c2b59c517bce2ab7e11f6f5aed9d58ba806c"
 Download_x64_Sig = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-210614-linux510.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-210614-linux510.iso.torrent"
 
 Download_Minimal_x64 = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-minimal-210614-linux510.iso"
-Download_Minimal_x64_Checksum = "274f7ae290e317678327f841e5c0f82bfdd7fcf4"
+Download_Minimal_x64_Checksum = "e708396fe3388f9442ddf5cb8eef9d9ed9aeb579"
 Download_Minimal_x64_Sig = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-minimal-210614-linux510.iso.sig"
 Download_Minimal_x64_Torrent = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-minimal-210614-linux510.iso.torrent"
 
 Download_Minimal_lts = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-minimal-210614-linux54.iso"
-Download_Minimal_x64_Checksum_lts = "a293eb14c43cc5a7d55039151b0fc6fca724988f"
+Download_Minimal_x64_Checksum_lts = "fdeb8ff31b54b90cb41830a1a9d9530f58b463e7"
 Download_Minimal_x64_Sig_lts = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-minimal-210614-linux54.iso.sig"
 Download_Minimal_x64_Torrent_lts = "https://download.manjaro.org/xfce/21.0.7/manjaro-xfce-21.0.7-minimal-210614-linux54.iso.torrent"
 
