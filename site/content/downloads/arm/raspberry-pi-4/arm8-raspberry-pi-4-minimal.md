@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.04/Manjaro-ARM-minimal-rpi4-21.04.img.xz"
-Download_x64_Checksum = "0df0040c4f097e39f37530346c91a66ac4035a18"
-Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.04/Manjaro-ARM-minimal-rpi4-21.04.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-minimal-rpi4-21.06.img.xz"
+Download_x64_Checksum = "74000454d5a33fa6e1a627007bf0f192f33f0f9c"
+Download_x64_Sig = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-minimal-rpi4-21.06.img.xz.sig"
+Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-minimal-rpi4-21.06.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Raspberry Pi 4"
 shortDescription = "For people that do not need a desktop"
 Thumbnail = "arm-minimal-full.png"
-Version = "21.04"
-date = "04.2021"
+Version = "21.06"
+date = "06.2021"
 title = "Raspberry Pi 4 Minimal"
 type="download-edition"
 weight = "1"
@@ -27,3 +27,5 @@ This edition is supported by the Manjaro ARM team.
 
 The Minimal edition is Manjaro ARM, but without a Desktop Environment or Xorg at all.
 
+Device Maintainer: Ray Sherwin
+Edition Maintainer: Dan Johansen

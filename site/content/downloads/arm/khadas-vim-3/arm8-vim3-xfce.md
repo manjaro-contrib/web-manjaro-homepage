@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.04/Manjaro-ARM-xfce-vim3-21.04.img.xz"
-Download_x64_Checksum = "1e1338015fcfa30e50c456b1ec4c90202b795ccd"
-Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.04/Manjaro-ARM-xfce-vim3-21.04.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-xfce-vim3-21.06.img.xz"
+Download_x64_Checksum = "81842853a307e4909141c2006396453b13ee0ca1"
+Download_x64_Sig = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-xfce-vim3-21.06.img.xz.sig"
+Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-xfce-vim3-21.06.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Khadas Vim 3"
 shortDescription = "XFCE on ARM is one of the fastest DE's available and the most stable."
 Thumbnail = "arm-xfce-full.png"
-Version = "21.04"
-date = "04.2021"
+Version = "21.06"
+date = "06.2021"
 title = "Khadas Vim 3 XFCE"
 type="download-edition"
 weight = "1"
@@ -27,3 +27,5 @@ This edition is supported by the Manjaro ARM team and comes with XFCE desktop.
 
 XFCE is a lightweight, and very stable, GTK based desktop. It's modular and very customizable.
 
+Device Maintainer: Furkan Kardame
+Edition Maintainer: Ray Sherwin

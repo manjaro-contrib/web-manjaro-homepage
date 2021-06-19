@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/on2-images/releases/download/21.04/Manjaro-ARM-minimal-on2-21.04.img.xz"
-Download_x64_Checksum = "5119c6186fa39a8fe0dc6bc275cd75f0355bb7dd"
-Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/on2-images/releases/download/21.04/Manjaro-ARM-minimal-on2-21.04.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/on2-images/releases/download/21.06/Manjaro-ARM-minimal-on2-21.06.img.xz"
+Download_x64_Checksum = "4e80896f336053bf498e4b4bda0e5db4b456f011"
+Download_x64_Sig = "https://github.com/manjaro-arm/on2-images/releases/download/21.06/Manjaro-ARM-minimal-on2-21.06.img.xz.sig"
+Download_x64_Torrent = "https://github.com/manjaro-arm/on2-images/releases/download/21.06/Manjaro-ARM-minimal-on2-21.06.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Odroid N2"
 shortDescription = "For people that do not need a desktop"
 Thumbnail = "arm-minimal-full.png"
-Version = "21.04"
-date = "04.2021"
+Version = "21.06"
+date = "06.2021"
 title = "Odroid N2 Minimal"
 type="download-edition"
 weight = "1"
@@ -25,3 +25,5 @@ meta_keywords = "manjaro minimal arm, manjaro download"
 
 The Minimal edition is Manjaro ARM, but without a Desktop Environment or Xorg at all.
 
+Device Maintainer: Dan Johansen
+Edition Maintainer: Dan Johansen

@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.04/Manjaro-ARM-xfce-rpi4-21.04.img.xz"
-Download_x64_Checksum = "b5016eb6c1d08d34bb1494daaff5575ebfff1c42"
-Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.04/Manjaro-ARM-xfce-rpi4-21.04.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-xfce-rpi4-21.06.img.xz"
+Download_x64_Checksum = "f4c05ba48481bcb5464b8891622076c05edc0ecf"
+Download_x64_Sig = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-xfce-rpi4-21.06.img.xz.sig"
+Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-xfce-rpi4-21.06.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Raspberry Pi 4"
 shortDescription = "XFCE on ARM is one of the fastest DE's available and the most stable."
 Thumbnail = "arm-xfce-full.png"
-Version = "21.04"
-date = "04.2021"
+Version = "21.06"
+date = "06.2021"
 title = "Raspberry Pi 4 XFCE"
 type="download-edition"
 weight = "1"
@@ -27,3 +27,5 @@ This edition is supported by the Manjaro ARM team and comes with XFCE desktop.
 
 XFCE is a lightweight, and very stable, GTK based desktop. It's modular and very customizable.
 
+Device Maintainer: Ray Sherwin
+Edition Maintainer: Ray Sherwin

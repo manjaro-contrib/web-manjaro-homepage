@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.04/Manjaro-ARM-xfce-pinebook-21.04.img.xz"
-Download_x64_Checksum = "f4e16ace68add67d705ef01d388702238014ae7d"
-Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.04/Manjaro-ARM-xfce-pinebook-21.04.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.06/Manjaro-ARM-xfce-pinebook-21.06.img.xz"
+Download_x64_Checksum = "a67a770acff08fbc85d796cf6c6cc9de22d685f5"
+Download_x64_Sig = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.06/Manjaro-ARM-xfce-pinebook-21.06.img.xz.sig"
+Download_x64_Torrent = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.06/Manjaro-ARM-xfce-pinebook-21.06.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Pinebook"
 shortDescription = "XFCE on ARM is one of the fastest DE's available and the most stable."
 Thumbnail = "arm-xfce-full.png"
-Version = "21.04"
-date = "04.2021"
+Version = "21.06"
+date = "06.2021"
 title = "Pinebook XFCE"
 type="download-edition"
 weight = "1"
@@ -27,3 +27,5 @@ This edition is supported by the Manjaro ARM team and comes with XFCE desktop.
 
 XFCE is a lightweight, and very stable, GTK based desktop. It's modular and very customizable.
 
+Device Maintainer: Dan Johansen
+Edition Maintainer: Ray Sherwin
