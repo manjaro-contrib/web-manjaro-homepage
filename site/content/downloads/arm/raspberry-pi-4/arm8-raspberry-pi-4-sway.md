@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-sway-rpi4-21.06.img.xz"
-Download_x64_Checksum = "693b5cd763003a34617a3bb027a39092fac52d81"
+Download_x64_Checksum = "bf6ae4093aa59f4a703eb3367f211b329a00ff27"
 Download_x64_Sig = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-sway-rpi4-21.06.img.xz.sig"
 Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.06/Manjaro-ARM-sway-rpi4-21.06.img.xz.torrent"
 Download_x86 = ""
