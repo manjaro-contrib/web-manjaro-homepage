@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-sway-vim3-21.06.img.xz"
-Download_x64_Checksum = "4030cfdc36948cc3fcf92fa850524deab5739351"
+Download_x64_Checksum = "a4fb781db66103d9805ab486b5c8f625d856ff9a"
 Download_x64_Sig = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-sway-vim3-21.06.img.xz.sig"
 Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-sway-vim3-21.06.img.xz.torrent"
 Download_x86 = ""

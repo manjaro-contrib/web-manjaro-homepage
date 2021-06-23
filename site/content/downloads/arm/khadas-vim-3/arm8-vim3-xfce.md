@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-xfce-vim3-21.06.img.xz"
-Download_x64_Checksum = "cd3894d3b4f33d9344572b37f483dd50979a48e1"
+Download_x64_Checksum = "d34b5a4355880a4cbf3d81feb505b2749213ce9f"
 Download_x64_Sig = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-xfce-vim3-21.06.img.xz.sig"
 Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-xfce-vim3-21.06.img.xz.torrent"
 Download_x86 = ""

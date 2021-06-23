@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-kde-plasma-vim3-21.06.img.xz"
-Download_x64_Checksum = "cc3ac968e36e98b6a520288fc21d97117c246fc9"
+Download_x64_Checksum = "202c3fc1b66f7315d297f003998f75a79246c272"
 Download_x64_Sig = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-kde-plasma-vim3-21.06.img.xz.sig"
 Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.06/Manjaro-ARM-kde-plasma-vim3-21.06.img.xz.torrent"
 Download_x86 = ""
