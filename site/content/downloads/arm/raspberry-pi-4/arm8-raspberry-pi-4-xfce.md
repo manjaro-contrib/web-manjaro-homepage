@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-xfce-rpi4-21.07.img.xz"
-Download_x64_Checksum = "a0fc571fd437c513e94bc858d389ada4aae24e9c"
+Download_x64_Checksum = "48a40dca7a5f901c3d7f61a6c3cb3c6baa6aefa4"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-xfce-rpi4-21.07.img.xz.torrent"
 Download_x86 = ""

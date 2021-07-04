@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-kde-plasma-rpi4-21.07.img.xz"
-Download_x64_Checksum = "c316d635eb6f131f17d7db37ea53a966e8f75d01"
+Download_x64_Checksum = "64da6a27ab7f76971756c870e729e0e433fb4f44"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-kde-plasma-rpi4-21.07.img.xz.torrent"
 Download_x86 = ""
