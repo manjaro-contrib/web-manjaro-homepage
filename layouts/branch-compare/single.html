@@ -65,33 +65,47 @@
 
 const branch64 = "packages.x86_64.json"
 const branchArm = "packages.arm.json"
+const nameSorted = true
 let itemsLimit = 50
 let lastindex = 0
 let blockViewUpdate = false
 
 
-function build(results) { 
+function build(results, stagingExists) {
     $("h2").css("display", "block")
     $("hr").css("display", "block") 
     for (var key in results) {
-        $('.packages').append(versionsTemplate(key, results))
-}}
+        $('.packages').append(versionsTemplate(key, results, stagingExists))
+    }
+    document.querySelectorAll('.versions div[title]').forEach(item => {
+        item.addEventListener('dblclick', event => {
+            document.documentElement.style.setProperty("--d" + event.target.getAttribute('title').toLowerCase(), 'none');
+        })
+    })
+}
 
 function realPkgName(pkgname) {
     // remove repo before Name : "core#linux54"
     if (pkgname.indexOf('#')>0) {
-        return pkgname.substr(pkgname.indexOf('#')+1);
+        return pkgname.substr(0, pkgname.indexOf('#'));
     } else {
         return pkgname
     }
 }
 
-function versionsTemplate(key, packages) {
+function versionsTemplate(key, packages, stagingExists) {
     var name = realPkgName(key)
+    var tmp = ''
+    var supclass = ''
+    if (stagingExists) {
+        tmp = `<div title="Stable-staging"><span>${packages[key].stable_staging}</span></div>`
+        supclass = 'stage_staging'
+    }
     let versions = `
-        <div>Stable<span>&nbsp;:&nbsp;${packages[key].stable}</span></div>
-        <div>Testing<span>&nbsp;:&nbsp;${packages[key].testing}</span></div>
-        <div>Unstable<span>&nbsp;:&nbsp;${packages[key].unstable}</span></div>
+        <div title="Stable"><span>${packages[key].stable}</span></div>
+        ${tmp}
+        <div title="Testing"><span>${packages[key].testing}</span></div>
+        <div title="Unstable"><span>${packages[key].unstable}</span></div>
         `
     let template = `
             <div class="col-12">
@@ -105,7 +119,7 @@ function versionsTemplate(key, packages) {
                     repository : ${packages[key].repository}
                 </span>
             </div>
-            <div class="col col-md-5 versions">${versions}</div>
+            <div class="col col-md-5 versions ${supclass}">${versions}</div>
         `
     return template
 }
@@ -114,6 +128,7 @@ function search(data, options) {
     let packages = data.packages
     let packagesTotal = packages.length
     let lastUpdate = data.lastupdate
+    let stagingExists = data.stable_staging == 1
     if (options.lastupdate) {
         $('#lastupdate').text(`Last Updated: ${lastUpdate} ${packagesTotal} packages`)
     }
@@ -152,33 +167,32 @@ function search(data, options) {
 
             } else if (options.filter == "new") {
                 if (version.stable == "n/a") {
-                    results[pkg_name] = version               
+                    results[pkg_name] = version
                 }  
 
             } else if (options.filter == "deleted") {
                 if (version.unstable == "n/a") {
-                    results[pkg_name] = version                
+                    results[pkg_name] = version
                 }
             } else if (options.filter == "modified") {
                if (version.stable != version.testing || version.stable != version.unstable) {
-                   results[pkg_name] = version                
+                   results[pkg_name] = version
                }
             } else if (options.filter == "kernels") {
                 if ($('#x64').is(':checked')) {
                     var regex = /\#linux([0-9]{2,3}|-lts|-latest)$/g;
                     if (pkg_name.match(regex)) {
-                        results[pkg_name] = version                
+                        results[pkg_name] = version
                     }
                 } else if ($('#arm').is(':checked')) {
                     if (pkg_name.indexOf("#linux-")>0) {
-                        results[pkg_name] = version                
+                        results[pkg_name] = version
                     }
                 }
-               
             }
         } 
-        console.log(results)
-        build(results)   
+        //console.log(results)
+        build(results, stagingExists)   
     }
 }
 
@@ -194,6 +208,12 @@ function getData(
             url: `${window.location.origin}${window.location.pathname}${architecture}`,
             cache: true,
             success: function(data) {
+                if (nameSorted) {
+                    data.packages.sort(function(a, b) {
+                        var orderBool = a[0] > b[0];
+                        return orderBool ? 1 : -1;
+                    })
+                }
                 search(data, options) 
             },
             error: function(error) { 
@@ -250,11 +270,16 @@ $(document).ready(function () {
         getData({listview:true})
     });
  
-    searchInput().addEventListener("keyup", function(event) {        
+    searchInput().addEventListener("keyup", function(event) {
         let searchTerm = searchInput().value.toLowerCase()
         if (searchTerm.length > 1) {
             getData({"searchTerm": searchTerm })
         }          
+    })
+    searchInput().addEventListener("keypress", function(event) {
+        if(event.keyCode == 32){
+            event.returnValue = false;
+        }
     })
  
 

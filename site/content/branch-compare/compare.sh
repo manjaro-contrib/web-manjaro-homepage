@@ -23,20 +23,32 @@ done< <(grep '^\[' "./pacman.${arch}.conf" 2>/dev/null)
 [ -d "${arch}" ] || mkdir "${arch}"
 cd "${arch}"
 
-# Refresh package lists
+declare -a branches=(stable stable-staging testing unstable)
 declare -r mirror="https://mirror.easyname.at/manjaro"
 prearch=""
 archreal="$arch"
 if [[ "$arch" == "arm" ]]; then
     prearch="arm-"
     archreal="aarch64"
+    branches=(stable testing unstable)
 fi
-for branch in stable testing unstable; do
+
+# Refresh package lists
+for branch in ${branches[@]}; do
 	mkdir -p $branch/sync
 	for repo in ${repos[@]}; do
 		wget -qN $mirror/${prearch}$branch/$repo/${archreal}/$repo.db -P $branch/sync/
 	done
 done
+
+convertName() {
+    #old: sed "s|core |core#|"
+    declare -a datas
+    while read INPUT; do
+        datas=( $INPUT )
+        echo "${datas[1]}#${datas[0]} ${datas[2]}"
+    done
+}
 
 if [[ -f ../packages.${arch}.txt ]]; then
     cp ../packages.${arch}.txt datas.work -f
@@ -44,29 +56,46 @@ fi
 
 date="$(curl -s ${mirror}/${prearch}unstable/state | awk -F'=' '/^date/ {print $2}')"
 lastupdate="${date:0:-4}"
+stagingexists=0
+if $([[ " ${branches[@]} " =~ " stable-staging " ]]); then
+    stagingexists=1
+fi
 cat > "datas.work" << EOH
 {
   "lastupdate": "${lastupdate//T/ }",
+  "stable_staging": $stagingexists,
   "packages": [
 EOH
 comma=""
 # Process each repo in turn
 for repo in ${repos[@]}; do
-	mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | sed "s|$repo |$repo#|" | sort) \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | sed "s|$repo |$repo#|" | sort)) \
-		<(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | sed "s|$repo |$repo#|" | sort))
+    if [[ $stagingexists == 1 ]]; then
+        #echo "stable-staging exists"
+        mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | convertName | sort) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | convertName | sort)) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | convertName| sort)) \
+                <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable-staging "$repo" | convertName | sort))
+    else
+        #echo "stable-staging NOT exists"
+        mapfile -t map < <(join -a1 -a2 -e "n/a" -o auto --nocheck-order <(join -a1 -a2 -e "n/a" -o auto --nocheck-order \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b stable "$repo" | convertName | sort) \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b testing "$repo" | convertName | sort)) \
+            <(../pacman-static --config "../pacman.${arch}.conf" -Sl -b unstable "$repo" | convertName | sort))
+    fi
 
+    none="n/a"
 	for package in "${map[@]}"; do
-		style='0'
-		none="n/a"
-		IFS=$' ' read -r name stable testing unstable <<< "$package"
-		#[[ $(../vercmp-static "$testing" "$stable")  -eq 1 ]] && style='1'
-		#[[ $(../vercmp-static "$unstable" "$testing") -eq 1 ]] && style='2'
+		IFS=$' ' read -r name stable testing unstable stablestaging<<< "$package"
 		[[ "$testing" == "" ]] && testing=none
 		[[ "$stable" == "" ]] && stable=none
 		[[ "$unstable" == "" ]] && unstable=none
-		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\",\"repository\":\"$repo\"}]" >> "datas.work"
+		stagingitem=""
+		if [[ $stagingexists == 1 ]]; then
+            [[ "$stablestaging" == "" ]] && stablestaging=none
+            stagingitem=",\"stable_staging\":\"$stablestaging\""
+		fi
+		echo "${comma}[\"$name\", {\"stable\":\"$stable\",\"testing\":\"$testing\",\"unstable\":\"$unstable\"$stagingitem,\"repository\":\"$repo\"}]" >> "datas.work"
 		[[ -z "$comma" ]] && comma=","
 	done
 done

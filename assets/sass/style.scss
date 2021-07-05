@@ -841,7 +841,7 @@ h1:before {
     .dropdown-menu {
         margin-top: 8px;
     }
-    .versions div:nth-child(1) {
+    /*.versions div:nth-child(1) {
         background-color: #b2dfdb;
     }
     .versions div:nth-child(2) {
@@ -849,7 +849,7 @@ h1:before {
     }
     .versions div:nth-child(3) {
         background-color: #ffccbc;
-    }
+    }*/
     .versions div {
         padding: 4px;
         width: 100%;
@@ -860,12 +860,42 @@ h1:before {
         overflow-x: auto;
     }
 
-    .versions div:nth-child(1)  span {
+    /*.versions div:nth-child(1)  span {
         padding-left: 18px;
     }
     .versions div:nth-child(2) span {
         padding-left: 12px;
+    }*/
+    .versions {
+        div::before { content: attr(title); white-space: nowrap; }
+        div span::before { content: ":"; padding:0em 0.3em; }
+        div[title="Stable"] {
+            display: var(--dstable);
+            background-color: #b2dfdb;
+            span { padding-left: 18px; }
+        }
+        div[title="Testing"] {
+            display: var(--dtesting);
+            background-color: #fff9c4;
+            span { padding-left: 12px; }
+        }
+        div[title="Unstable"] {
+            display: var(--dunstable);
+            background-color: #ffccbc;
+            span { padding-left: 0px; }
+        }
+        div[title="Stable-staging"] {
+            display: var(--dstable-staging);
+            background-color: #ddd;
+        }
     }
+
+    .stage_staging {
+        div[title="Stable"] span { padding-left: 52px; }
+        div[title="Testing"] span { padding-left: 47px; }
+        div[title="Unstable"] span { padding-left: 36px; }
+    }
+
     #lastupdate {
         text-align: center;
         margin-bottom: 10px;
