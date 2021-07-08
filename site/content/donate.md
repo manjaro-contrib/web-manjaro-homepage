@@ -45,7 +45,7 @@ Most of the Core Team members and community volunteers dedicate their time and e
     <a href="https://www.patreon.com/bePatron?u=12307494" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script></a>  
 </div>
 
-### For what will my donations be used for?
+### What will my donations be used for?
 
 Your donations will be used to fund project-related expenses, for example:
 
@@ -56,7 +56,7 @@ Your donations will be used to fund project-related expenses, for example:
 
 ![Uses](/img/donation/uses.png#center)
 
-### Who is deciding on how my donation is used for?
+### Who is deciding on how my donation is being used?
 
 The Community board is approving the use of donations to fund project-related expenses in coordination with the fiscal host. The company may advise, but will never interfere with decision-making by the community board.
 
