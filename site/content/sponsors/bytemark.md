@@ -1,6 +1,6 @@
 +++
-class= "partners"
-type = "partners"
+class= "sponsors"
+type = "sponsors"
 image = "/img/partners/bytemark.png"
 href = "https://www.bytemark.co.uk/"
 +++

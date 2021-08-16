@@ -144,19 +144,26 @@ unsafe= true
     pre = "<i class='fa fa-users'></i></i>"
     weight = 1
     parent = "about"
+
+[[menu.main]]
+    name = "Sponsors"
+    url = "/sponsors/"
+    pre = "<i class='fa fa-users'></i></i>"
+    weight = 2
+    parent = "about"
     
 [[menu.main]]
     name = "Partners"
     url = "/partners/"
     pre = "<i class='fa fa-users'></i></i>"
-    weight = 1
+    weight = 3
     parent = "about"
 
 [[menu.main]]
     name = "Linux"
     url = "/linux/"
     pre = "<i class='fab fa-linux'></i></i>"
-    weight = 2
+    weight = 4
     parent = "about"
 
 # --- SubMenu Support ---

@@ -1,6 +1,6 @@
 +++
-class= "partners"
-type = "partners"
+class= "sponsors"
+type = "sponsors"
 image = "/img/partners/cdn77.png"
 href = "https://www.cdn77.com/"
 +++
