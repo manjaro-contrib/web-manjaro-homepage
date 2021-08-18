@@ -1,5 +1,6 @@
 +++
-Download_x64 = "https://manjaro-sway.download/"
+redirect = "https://manjaro-sway.download/"
+Download_x64 = ""
 Download_x64_Checksum = "N/A"
 Download_x64_Sig = ""
 Download_x64_Torrent = ""
@@ -21,8 +22,6 @@ meta_description = "Sway is a tiling Wayland compositor and a drop-in replacemen
 meta_keywords = "Sway is a tiling Wayland compositor and a drop-in replacement for the i3 window manager."
 +++
 
-This edition is supported by the Manjaro community and comes with Sway, Sway is a tiling Wayland compositor and a drop-in replacement for the i3 window manager.
+This edition is supported by the Manjaro community and comes with Sway, Sway is a tiling Wayland compositor based on wlroots.
 
 Please refer to the [manjaro sway github](https://github.com/Manjaro-Sway/manjaro-sway) repository for [downloads](https://github.com/Manjaro-Sway/manjaro-sway/releases), [issues](https://github.com/Manjaro-Sway/manjaro-sway/issues), [frequently asked questions](https://github.com/Manjaro-Sway/manjaro-sway/blob/main/SUPPORT.md) and if you'd like to contribute.
-
-
