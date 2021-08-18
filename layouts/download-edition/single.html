@@ -6,6 +6,10 @@
 </div>
 {{ end }}
 
+{{ if (.Params.Redirect) }}
+<meta http-equiv="refresh" content="0; url={{ .Params.Redirect }}" />
+{{ end }}
+
 {{ define "body" }}
 <div class="row">
   <div class="col-md-8 ml-auto mr-auto text-center">
