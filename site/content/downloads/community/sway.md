@@ -23,4 +23,6 @@ meta_keywords = "Sway is a tiling Wayland compositor and a drop-in replacement f
 
 This edition is supported by the Manjaro community and comes with Sway, Sway is a tiling Wayland compositor and a drop-in replacement for the i3 window manager.
 
+Please refer to the [manjaro sway github](https://github.com/Manjaro-Sway/manjaro-sway) repository for [downloads](https://github.com/Manjaro-Sway/manjaro-sway/releases), [issues](https://github.com/Manjaro-Sway/manjaro-sway/issues), [frequently asked questions](https://github.com/Manjaro-Sway/manjaro-sway/blob/main/SUPPORT.md) and if you'd like to contribute.
+
 
