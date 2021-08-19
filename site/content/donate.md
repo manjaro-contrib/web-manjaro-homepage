@@ -15,34 +15,31 @@ Most of the Core Team members and community volunteers dedicate their time and e
 ## Choose a donation method (x64)
 
 <div style="text-align:center">
-    <p class="donate-option">Manjaro Europe ( Preferred )</p>  
-    <a href="https://opencollective.com/manjaro/donate" target="_blank"><img src="https://opencollective.com/manjaro/donate/button@2x.png?color=blue" width=300 /></a>  
+    <p class="donate-option">Manjaro Europe ( Preferred )</p>
+    <a href="https://opencollective.com/manjaro/donate" target="_blank"><img src="https://opencollective.com/manjaro/donate/button@2x.png?color=blue" width=300 /></a>
 </div>
 
 <div style="text-align:center">
-    <p class="donate-option">Manjaro US</p>
-    <a href="https://crowdfunding.lfx.linuxfoundation.org/projects/manjaro" target="_blank"><img src="/img/donation/lfx_donation_button.png" width=240 /></a>  
-
-<div style="text-align:center">
-    <p class="donate-option">Manjaro UK</p>  
-    <a href="https://opencollective.com/manjaro-uk/donate" target="_blank"><img src="https://opencollective.com/manjaro-uk/donate/button@2x.png?color=white" width=240 /></a>  
+    <p class="donate-option">Manjaro UK</p>
+    <a href="https://opencollective.com/manjaro-uk/donate" target="_blank"><img src="https://opencollective.com/manjaro-uk/donate/button@2x.png?color=white" width=240 /></a>
 </div>
 
 <div style="text-align:center;margin-bottom:80px;">
-    <p class="donate-option">Manjaro US</p>  
-    <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a>  
+    <p class="donate-option">Manjaro US</p>
+    <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a>
+    <a href="https://crowdfunding.lfx.linuxfoundation.org/projects/manjaro" target="_blank"><img src="/img/donation/lfx_donation_button.png" width=240 /></a>
 </div>
 
 ## Choose a donation method (ARM)
 
 <div style="text-align:center">
-    <p class="donate-option">Manjaro ARM Europe</p>  
-    <a href="https://opencollective.com/manjaro-arm/donate" target="_blank"><img src="https://opencollective.com/manjaro-arm/donate/button@2x.png?color=blue" width=240 /></a>  
+    <p class="donate-option">Manjaro ARM Europe</p>
+    <a href="https://opencollective.com/manjaro-arm/donate" target="_blank"><img src="https://opencollective.com/manjaro-arm/donate/button@2x.png?color=blue" width=240 /></a>
 </div>
 
 <div style="text-align:center;margin-bottom:40px;">
-    <p class="donate-option">Manjaro ARM Patreon</p>  
-    <a href="https://www.patreon.com/bePatron?u=12307494" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script></a>  
+    <p class="donate-option">Manjaro ARM Patreon</p>
+    <a href="https://www.patreon.com/bePatron?u=12307494" data-patreon-widget-type="become-patron-button">Become a Patron!</a><script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script></a>
 </div>
 
 ### What will my donations be used for?
