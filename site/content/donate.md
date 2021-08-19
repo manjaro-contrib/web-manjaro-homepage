@@ -26,7 +26,7 @@ Most of the Core Team members and community volunteers dedicate their time and e
 
 <div style="text-align:center;margin-bottom:80px;">
     <p class="donate-option">Manjaro US</p>
-    <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a>
+    <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a><br>
     <a href="https://crowdfunding.lfx.linuxfoundation.org/projects/manjaro" target="_blank"><img src="/img/donation/lfx_donation_button.png" width=240 /></a>
 </div>
 
