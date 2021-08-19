@@ -16,7 +16,7 @@ Download_Minimal_x64_Torrent_lts = "https://download.manjaro.org/gnome/21.1.0/ma
 
 Name = "GNOME"
 Screenshot = "gnome-full.jpg"
-Youtube = "N1xem3UdgB8"
+Youtube = "i2U2oZ1b4RQ"
 edition = "Official"
 shortDescription = "For people who want a very modern and simple desktop"
 Thumbnail = "gnome.jpg"
