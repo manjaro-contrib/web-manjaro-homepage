@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/rockpro64-images/releases/download/21.06/Manjaro-ARM-xfce-rockpro64-21.06.img.xz"
-Download_x64_Checksum = "a0e1e9521562fe03ce495dff81b4a60c30079875"
-Download_x64_Sig = "https://github.com/manjaro-arm/rockpro64-images/releases/download/21.06/Manjaro-ARM-xfce-rockpro64-21.06.img.xz.sig"
-Download_x64_Torrent = "https://github.com/manjaro-arm/rockpro64-images/releases/download/21.06/Manjaro-ARM-xfce-rockpro64-21.06.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/rockpro64-images/releases/download/21.08/Manjaro-ARM-xfce-rockpro64-21.08.img.xz"
+Download_x64_Checksum = "c8cb2dcf2af103699632b9d74c468cbed4c27dbc"
+Download_x64_Sig = ""
+Download_x64_Torrent = "https://github.com/manjaro-arm/rockpro64-images/releases/download/21.08/Manjaro-ARM-xfce-rockpro64-21.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "RockPro64"
 shortDescription = "XFCE on ARM is one of the fastest DE's available and the most stable."
 Thumbnail = "arm-xfce-full.png"
-Version = "21.06"
-date = "06.2021"
+Version = "21.08"
+date = "08.2021"
 title = "RockPro64 XFCE"
 type="download-edition"
 weight = "1"
@@ -28,4 +28,5 @@ This edition is supported by the Manjaro ARM team and comes with XFCE desktop.
 XFCE is a lightweight, and very stable, GTK based desktop. It's modular and very customizable.
 
 Device Maintainer: Dan Johansen
+
 Edition Maintainer: Ray Sherwin

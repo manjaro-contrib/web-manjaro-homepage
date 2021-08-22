@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-gnome-rpi4-21.07.img.xz"
-Download_x64_Checksum = "af4c45810d87714b599413fd813dd7085abf4723"
+Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.08/Manjaro-ARM-gnome-rpi4-21.08.img.xz"
+Download_x64_Checksum = "803ec8e357e89661e76424cbbb3e7c1c93b66e77"
 Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-gnome-rpi4-21.07.img.xz.torrent"
+Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.08/Manjaro-ARM-gnome-rpi4-21.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Raspberry Pi 4"
 shortDescription = "Manjaro Gnome on ARM is a modern DE with a modern workflow."
 Thumbnail = "arm-gnome-full.png"
-Version = "21.07"
-date = "07.2021"
+Version = "21.08"
+date = "08.2021"
 title = "Raspberry Pi 4 Gnome"
 type="download-edition"
 weight = "1"
@@ -28,4 +28,5 @@ For people who look for a modern user experience.
 This edition comes with Gnome, a desktop based on GTK3 and GTK4, that has a slick user experience.
 
 Device Maintainer: Ray Sherwin
+
 Edition Maintainer: Andreas Gerlach

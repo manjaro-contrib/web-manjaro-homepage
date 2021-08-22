@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.06/Manjaro-ARM-sway-pinebook-21.06.img.xz"
-Download_x64_Checksum = "7ccc0d3eb478b7a899ba944cb5d3258a8f593f55"
-Download_x64_Sig = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.06/Manjaro-ARM-sway-pinebook-21.06.img.xz.sig"
-Download_x64_Torrent = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.06/Manjaro-ARM-sway-pinebook-21.06.img.xz.torrent"
+Download_x64 = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.08/Manjaro-ARM-sway-pinebook-21.08.img.xz"
+Download_x64_Checksum = "14a4d16f955b6997da1775ab997c24b3711e94ee"
+Download_x64_Sig = ""
+Download_x64_Torrent = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.08/Manjaro-ARM-sway-pinebook-21.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Pinebook"
 shortDescription = "Manjaro ARM with the lightweight tiling window manager sway."
 Thumbnail = "arm-sway-full.png"
-Version = "21.06"
-date = "06.2021"
+Version = "21.08"
+date = "08.2021"
 title = "Pinebook Sway"
 type="download-edition"
 weight = "1"
@@ -28,4 +28,5 @@ This edition is supported by the Manjaro ARM team and comes with the sway tiling
 Sway is an extremely lightweight tiling window manager for Wayland, famous for its efficiency with screen space and keyboard controlled workflow. The ideal environment for text and terminal focused usage for advanced users.
 
 Device Maintainer: Dan Johansen
+
 Edition Maintainer: Andreas Gerlach

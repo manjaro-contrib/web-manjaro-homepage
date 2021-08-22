@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-mate-rpi4-21.07.img.xz"
-Download_x64_Checksum = "f1c70523d0e774f42b1152fdf9d34d8967e4a75a"
+Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.08/Manjaro-ARM-mate-rpi4-21.08.img.xz"
+Download_x64_Checksum = "67623fb559c8a6d3bed8952213f76b9b423dbdb5"
 Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-mate-rpi4-21.07.img.xz.torrent"
+Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.08/Manjaro-ARM-mate-rpi4-21.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Raspberry Pi 4"
 shortDescription = "Manjaro MATE on ARM is a modern looking DE that follows the Gnome2 paradigm."
 Thumbnail = "arm-mate-full.png"
-Version = "21.07"
-date = "07.2021"
+Version = "21.08"
+date = "08.2021"
 title = "Raspberry Pi 4 MATE"
 type="download-edition"
 weight = "1"
@@ -28,4 +28,5 @@ For people who look for a traditional experience
 This edition comes with Mate, a desktop environment that continues the legacy of traditional user experience while carefully improving and modernizing it when needed.
 
 Device Maintainer: Ray Sherwin
+
 Edition Maintainer: Ray Sherwin

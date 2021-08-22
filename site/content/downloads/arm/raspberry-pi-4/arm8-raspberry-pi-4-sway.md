@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-sway-rpi4-21.07.img.xz"
-Download_x64_Checksum = "6bb6773264c808d19508b48b53c1fd0621b80402"
+Download_x64 = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.08/Manjaro-ARM-sway-rpi4-21.08.img.xz"
+Download_x64_Checksum = "982713b8ec5f07dc30b90b177f17bfc86a6adc8e"
 Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.07/Manjaro-ARM-sway-rpi4-21.07.img.xz.torrent"
+Download_x64_Torrent = "https://github.com/manjaro-arm/rpi4-images/releases/download/21.08/Manjaro-ARM-sway-rpi4-21.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Raspberry Pi 4"
 shortDescription = "Manjaro ARM with the lightweight tiling window manager sway."
 Thumbnail = "arm-sway-full.png"
-Version = "21.07"
-date = "07.2021"
+Version = "21.08"
+date = "08.2021"
 title = "Raspberry Pi 4 Sway"
 type="download-edition"
 weight = "1"
@@ -28,4 +28,5 @@ This edition is supported by the Manjaro ARM team and comes with the sway tiling
 Sway is an extremely lightweight tiling window manager for Wayland, famous for its efficiency with screen space and keyboard controlled workflow. The ideal environment for text and terminal focused usage for advanced users.
 
 Device Maintainer: Ray Sherwin
+
 Edition Maintainer: Andreas Gerlach

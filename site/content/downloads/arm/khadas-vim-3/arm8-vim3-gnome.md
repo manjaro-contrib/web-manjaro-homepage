@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.07/Manjaro-ARM-gnome-vim3-21.07.img.xz"
-Download_x64_Checksum = "8cf5e654c4a79233b8fbd0f549a4123dd987e555"
+Download_x64 = "https://github.com/manjaro-arm/vim3-images/releases/download/21.08/Manjaro-ARM-gnome-vim3-21.08.img.xz"
+Download_x64_Checksum = "568631fa854aeda16fe2413e62834b9ea6465f55"
 Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.07/Manjaro-ARM-gnome-vim3-21.07.img.xz.torrent"
+Download_x64_Torrent = "https://github.com/manjaro-arm/vim3-images/releases/download/21.08/Manjaro-ARM-gnome-vim3-21.08.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Khadas Vim 3"
 shortDescription = "Manjaro Gnome on ARM is a modern DE with a modern workflow."
 Thumbnail = "arm-gnome-full.png"
-Version = "21.07"
-date = "07.2021"
+Version = "21.08"
+date = "08.2021"
 title = "Khadas Vim 3 Gnome"
 type="download-edition"
 weight = "1"
@@ -28,4 +28,5 @@ For people who look for a modern user experience.
 This edition comes with Gnome, a desktop based on GTK3 and GTK4, that has a slick user experience.
 
 Device Maintainer: Furkan Kardame
+
 Edition Maintainer: Andreas Gerlach
