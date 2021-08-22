@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pbpro-images/releases/download/21.08/Manjaro-ARM-gnome-pbpro-21.08.img.xz"
-Download_x64_Checksum = "baf195f50be0b6cd519dc3b6cb465ae1b08de554"
+Download_x64_Checksum = "0459ac5bbad70a0e45d46d19cf726b6938eb67d5"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pbpro-images/releases/download/21.08/Manjaro-ARM-gnome-pbpro-21.08.img.xz.torrent"
 Download_x86 = ""

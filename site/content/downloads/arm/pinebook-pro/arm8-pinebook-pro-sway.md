@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pbpro-images/releases/download/21.08/Manjaro-ARM-sway-pbpro-21.08.img.xz"
-Download_x64_Checksum = "0731a272fc2a16cbf244930af3aa6bf49619f8ad"
+Download_x64_Checksum = "72e6dde26c4f241b7064cee4ec9b04cc4d0f6f3f"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pbpro-images/releases/download/21.08/Manjaro-ARM-sway-pbpro-21.08.img.xz.torrent"
 Download_x86 = ""

@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pbpro-images/releases/download/21.08/Manjaro-ARM-kde-plasma-pbpro-21.08.img.xz"
-Download_x64_Checksum = "9a9fbea612d10df70a9e0c8c7da23a14c00bcb73"
+Download_x64_Checksum = "af0f0596bd555c066ba08c0ccf9330f33c157c9a"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pbpro-images/releases/download/21.08/Manjaro-ARM-kde-plasma-pbpro-21.08.img.xz.torrent"
 Download_x86 = ""
