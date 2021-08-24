@@ -29,6 +29,6 @@ meta_description = "Manjaro gnome for people who want a very modern and simple d
 meta_keywords = "manjaro gnome download, manjaro download"
 +++
 
-This edition is supported by the Manjaro team and comes with the GNOME 3 desktop that breaks with traditional concepts and allows users to focus on their tasks. Desktop-specific applications are crafted with care and clearly defined by guidelines that make them more consistent to use.
+This edition is supported by the Manjaro team and comes with the GNOME 40 desktop that breaks with traditional concepts and allows users to focus on their tasks. Desktop-specific applications are crafted with care and clearly defined by guidelines that make them more consistent to use.
 
 If you are looking for older images check the [GNOME](https://osdn.net/projects/manjaro-archive/storage/gnome/) archive.
