@@ -11,7 +11,7 @@ Please read the Contributor Covenant, code of conduct.
 
 ### Installing and running localy 
 
-* Install on Manjaro with `pacman -S hugo git`
+* Install on Manjaro with `pamac install hugo git`
 * clonning repo on local machine `git clone https://gitlab.manjaro.org/webpage/manjaro-homepage`
 * `cd /manjaro-homepage/site`
 * Test run `hugo server -wDEFv --disableFastRender --noHTTPCache`
