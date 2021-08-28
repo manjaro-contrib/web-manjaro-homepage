@@ -38,15 +38,12 @@
                       {{ with .Params.download_x64_torrent }}<a href="{{ . }}" target="_blank"
                         onClick="download_link = '{{ . }}'" data-toggle="modal"
                         data-target="#download-how-to-try">{{ $.Site.Params.download_edition.download_torrent }}</a>{{end}}<br />
-                        {{ if .Params.download_x64_sig }}
+                      {{ end }} 
+                      {{ if .Params.download_x64_sig }}
                         {{ with .Params.download_x64_sig}}
                         <a href="{{ . }}" target="_blank">{{ $.Site.Params.download_edition.download_gpg }}</a>{{end}}<br />
                         {{ else }}
-                        <span>Signature Not Available.</span><br>
-                        {{ end }}
-                      {{ else }}
-                      <span>Torrent Not Available.</span><br>
-                      {{ end }}  
+                        {{ end }} 
                       SHA1: {{.Params.download_x64_checksum}}
                     </div>
                   </div>
@@ -75,14 +72,10 @@
                   {{ with .Params.Download_Minimal_x64_torrent }}<a href="{{ . }}" target="_blank"
                     onClick="download_link = '{{ . }}'" data-toggle="modal"
                     data-target="#download-how-to-try">{{ $.Site.Params.download_edition.download_torrent }}</a>{{end}}<br />
-                    {{ if .Params.Download_Minimal_x64_sig}}
+                  {{ end }}
+                  {{ if .Params.Download_Minimal_x64_sig}}
                     {{ with .Params.Download_Minimal_x64_sig}}
                     <a href="{{ . }}" target="_blank">{{ $.Site.Params.download_edition.download_gpg }}</a>{{end}}<br />
-                    {{ else }}
-                    <span>Signature Not Available.</span><br>
-                    {{ end }}
-                  {{ else }}
-                  <span>Torrent Not Available.</span><br>
                   {{ end }}
                   SHA1: {{.Params.Download_Minimal_x64_checksum}}
                 </div>
@@ -112,15 +105,11 @@
                   {{ with .Params.Download_Minimal_x64_torrent_lts }}<a href="{{ . }}" target="_blank"
                     onClick="download_link = '{{ . }}'" data-toggle="modal" data-target="#download-how-to-try">
                     {{ $.Site.Params.download_edition.download_torrent }}</a>{{end}}<br />
-                    {{ if .Params.Download_Minimal_x64_sig_lts }}
+                  {{ end }}
+                  {{ if .Params.Download_Minimal_x64_sig_lts }}
                     {{ with .Params.Download_Minimal_x64_sig_lts }}
                     <a href="{{ . }}" target="_blank">{{ $.Site.Params.download_edition.download_gpg }}</a>{{ end }}<br />
-                    {{ else }}
-                    <span>Signature Not Available.</span><br>
                     {{ end }}
-                  {{ else }}
-                  <span>Torrent Not Available.</span><br>
-                  {{ end }}
                   SHA1: {{.Params.Download_Minimal_x64_checksum_lts }}
                 </div>
               </div>
