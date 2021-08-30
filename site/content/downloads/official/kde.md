@@ -16,7 +16,7 @@ Download_Minimal_x64_Torrent_lts = "https://download.manjaro.org/kde/21.1.1/manj
 
 Name = "KDE Plasma"
 Screenshot = "kde-full.jpg"
-Youtube = "31hQNvha9v8"
+Youtube = "Mr9TkovpaME"
 edition = "Official"
 shortDescription = "Built-in interface to easily access and install themes, widgets, etc. While very user-friendly and certainly flashy."
 Thumbnail = "kde.jpg"
