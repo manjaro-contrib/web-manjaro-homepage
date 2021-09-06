@@ -21,6 +21,6 @@ meta_description = "Manjaro deepin modern and elegant desktop"
 meta_keywords = "manjaro deepin download, manjaro download"
 +++
 
-This edition is supported by the Manjaro community and comes with the [Deepin](https://www.deepin.org/) desktop that provides a very beginner-friendly and elegant experience."
+This edition is supported by the Manjaro community and comes with the [Deepin](https://www.deepin.org/) desktop that provides a very beginner-friendly and elegant experience.
 
 If you are looking for older images check the [Deepin](https://osdn.net/projects/manjaro-archive/storage/deepin/) archive.
