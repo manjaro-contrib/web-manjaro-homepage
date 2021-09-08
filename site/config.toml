@@ -32,7 +32,7 @@ unsafe= true
     shells_text = "Get your Manjaro Shell"
 
     ### Download Menus
-    editions = ["Official", "Community", "ARM", "Development"]
+    editions = ["Official", "Community", "ARM"]
     arm_devices = ["Khadas Vim 2", "Khadas Vim 3", "Odroid C4", "Odroid N2", "Odroid N2+", "Pine H64", "Pine64 LTS", "Pinebook", "Pinebook Pro", "Raspberry Pi 4", "Rock Pi 4B", "Rock Pi 4C", "Rock64", "RockPro64"]
 
 [params.download_edition]
