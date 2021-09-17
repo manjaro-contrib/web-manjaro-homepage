@@ -150,7 +150,11 @@ if ($(window).width() < 992) {
 };
 
 $('.edition').hide();
-$('.Official').show();
+if (window.location.hash) {
+  $(window.location.hash).show();
+} else {
+  $('.Official').show();
+}
 
 setTimeout(function () { 
     displayArrow();
