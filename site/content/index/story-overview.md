@@ -5,7 +5,7 @@ type = "story-overview"
 +++ 
 
 
-Manjaro an accessible, friendly, and open-source operating system. Providing all the benefits of cutting-edge software combined with a focus on getting started quickly, automated tools to require less manual intervention, and help readily available when needed, Manjaro is suitable for both newcomers and experienced computer users.
+Manjaro is an accessible, friendly, and open-source operating system. Providing all the benefits of cutting-edge software combined with a focus on getting started quickly, automated tools to require less manual intervention, and help readily available when needed, Manjaro is suitable for both newcomers and experienced computer users.
 
 
 Unlike proprietary operating systems you have full control over your hardware without restrictions. This makes Manjaro a powerful Operating System ideal in home, work, and development environments.
