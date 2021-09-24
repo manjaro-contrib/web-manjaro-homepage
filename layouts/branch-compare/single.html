@@ -101,7 +101,7 @@ function versionsTemplate(key, packages, stagingExists) {
     var tmp = ''
     var supclass = ''
     if (stagingExists) {
-        tmp = `<div title="Stable-staging"><span>${packages[key].stable_staging}</span></div>`
+        tmp = `<div title="Staging"><span>${packages[key].stable_staging}</span></div>`
         supclass = 'stage_staging'
     }
     let versions = `
