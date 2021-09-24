@@ -884,14 +884,15 @@ h1:before {
             background-color: #ffccbc;
             span { padding-left: 0px; }
         }
-        div[title="Stable-staging"] {
-            display: var(--dstable-staging);
+        div[title="Staging"] {
+            display: var(--dstaging);
             background-color: #ddd;
         }
     }
 
-    .stage_staging {
+    .staging {
         div[title="Stable"] span { padding-left: 52px; }
+        div[title="Staging"] span { padding-left: 45px; }
         div[title="Testing"] span { padding-left: 47px; }
         div[title="Unstable"] span { padding-left: 36px; }
     }
