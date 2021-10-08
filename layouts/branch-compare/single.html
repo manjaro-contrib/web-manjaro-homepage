@@ -270,6 +270,21 @@ function onScroll() {
         }
     }
 
+function debounce(func, wait, immediate) {
+	var timeout;
+	return function() {
+		var context = this, args = arguments;
+		var later = function() {
+			timeout = null;
+			if (!immediate) func.apply(context, args);
+		};
+		var callNow = immediate && !timeout;
+		clearTimeout(timeout);
+		timeout = setTimeout(later, wait);
+		if (callNow) func.apply(context, args);
+	};
+};
+
 $(document).ready(function () {  
     const query = new URLSearchParams(window.location.search).get("query")
     
@@ -288,12 +303,16 @@ $(document).ready(function () {
         searchInput().value = ""
         getData({listview:true})
     });
- 
-    searchInput().addEventListener("keyup", function(event) {
+
+    var timedSearch = debounce(function() {
         let searchTerm = searchInput().value.toLowerCase()
         if (searchTerm.length > 1) {
             getData({"searchTerm": searchTerm })
-        }          
+        }   
+    }, 1500);
+ 
+    searchInput().addEventListener("keyup", function(event) {
+        timedSearch()
     })
     searchInput().addEventListener("keypress", function(event) {
         if(event.keyCode == 32){
