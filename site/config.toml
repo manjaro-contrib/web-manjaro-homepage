@@ -230,7 +230,7 @@ unsafe= true
 [[menu.main]]
     name = "Manjaro Office"
     url = "https://softmaker.com/go/manjaro"
-    pre = "<i class='fas fa-server'></i>"
+    pre = "<i class='fas fa-print'></i>"
     weight = 3
     parent = "shop"
 
