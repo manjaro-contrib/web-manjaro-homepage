@@ -224,21 +224,28 @@ unsafe= true
     name = "Manjaro CloudComputing"
     url = "https://shells.com/manjaro"
     pre = "<i class='fas fa-server'></i>"
-    weight = 1
-    parent = "shop"    
+    weight = 2
+    parent = "shop"
+    
+[[menu.main]]
+    name = "Manjaro Office"
+    url = "https://softmaker.com/go/manjaro"
+    pre = "<i class='fas fa-server'></i>"
+    weight = 3
+    parent = "shop"
 
 [[menu.main]]
     name = "Merch & Accessories (EU)"
     url = "https://shop.spreadshirt.net/manjaro/"
     pre = "<i class='fas fa-tshirt'></i>"
-    weight = 3
+    weight = 4
     parent = "shop"
 
 [[menu.main]]
     name = "Merch & Accessories (US)"
     url = "https://shop.spreadshirt.com/manjaro/"
     pre = "<i class='fas fa-tshirt'></i>"
-    weight = 4
+    weight = 5
     parent = "shop"
 
 #
