@@ -151,7 +151,13 @@ if ($(window).width() < 992) {
 
 $('.edition').hide();
 if (window.location.hash) {
-  $(window.location.hash).show();
+    let hash = window.location.hash
+    if (hash == "#ARM") {
+        show_editions('.ARM')
+    } else if (hash == "#Community") {
+        show_editions('.Community')
+    } else { $('.Official').show();
+    }
 } else {
   $('.Official').show();
 }
