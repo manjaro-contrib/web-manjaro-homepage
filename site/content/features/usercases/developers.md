@@ -13,17 +13,17 @@
  
   ],
   "softwarepresented" : [
-  {"name" : "Visual Studio Code", "url" : "https://discover.manjaro.org/applications/code", "usage" : "Code editing" },
-  {"name" : "KDevelop", "url" : "https://discover.manjaro.org/applications/kdevelop", "usage" : "IDE" },
-  {"name" : "Geany", "url" : "https://discover.manjaro.org/applications/geany", "usage" : "Text-Editor" }
+  {"name" : "Visual Studio Code", "url" : "https://discover.manjaro.org/application/code", "usage" : "Code editing" },
+  {"name" : "KDevelop", "url" : "https://discover.manjaro.org/application/kdevelop", "usage" : "IDE" },
+  {"name" : "Geany", "url" : "https://discover.manjaro.org/application/geany", "usage" : "Text-Editor" }
   ]
 }
 
 Manjaro comes in many different editions, all with a unique workflow and user experience from a traditional desktop environment to window managers that are optimized for maximum performance and work efficiency.
 
-The system is set up easily, while giving developers all the freedom and space to tinker when wanted. All tools to compile and develop software are pre installed. The integrated package manager allows easy installation of IDEs like [Qt Creator](https://discover.manjaro.org/applications/qtcreator), [KDevelop](https://discover.manjaro.org/applications/kdevelop) or [Netbeans](https://discover.manjaro.org/packages/netbeans) and libraries like [libnoise](http://libnoise.sourceforge.net/), [boost](https://discover.manjaro.org/packages/boost-libs) or [matplotlib](https://discover.manjaro.org/packages/python-matplotlib).
+The system is set up easily, while giving developers all the freedom and space to tinker when wanted. All tools to compile and develop software are pre installed. The integrated package manager allows easy installation of IDEs like [Qt Creator](https://discover.manjaro.org/application/qtcreator), [KDevelop](https://discover.manjaro.org/application/kdevelop) or [Netbeans](https://discover.manjaro.org/package/netbeans) and libraries like [libnoise](http://libnoise.sourceforge.net/), [boost](https://discover.manjaro.org/package/boost-libs) or [matplotlib](https://discover.manjaro.org/package/python-matplotlib).
 
-Dependencies are automatically resolved and installing a library automatically installs all needed headers to directly use it. Each edition comes preinstalled with powerful editors like [Kate](https://discover.manjaro.org/applications/kate) or [Gedit](https://discover.manjaro.org/applications/gedit), while others like [Emacs](https://discover.manjaro.org/applications/emacs), [Geany](https://discover.manjaro.org/applications/geany) or [Bluefish](https://discover.manjaro.org/applications/bluefish) can be installed with one command or a few clicks.
+Dependencies are automatically resolved and installing a library automatically installs all needed headers to directly use it. Each edition comes preinstalled with powerful editors like [Kate](https://discover.manjaro.org/application/kate) or [Gedit](https://discover.manjaro.org/application/gedit), while others like [Emacs](https://discover.manjaro.org/application/emacs), [Geany](https://discover.manjaro.org/application/geany) or [Bluefish](https://discover.manjaro.org/application/bluefish) can be installed with one command or a few clicks.
 
 Additionaly to the repositories, Manjaro supports the Arch User Repository (AUR) that includes cutting edge software and libraries.
 

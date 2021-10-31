@@ -13,17 +13,17 @@
   
   ],
   "softwarepresented" : [
-  {"name" : "Krita", "url" : "https://discover.manjaro.org/applications/krita", "usage" : "Graphics editing, drawing" },
-  {"name" : "Kdenlive", "url" : "https://discover.manjaro.org/applications/kdenlive", "usage" : "Video editing" },
-  {"name" : "Ardour", "url" : "https://discover.manjaro.org/applications/ardour", "usage" : "Sound recording, mixing & editing" }
+  {"name" : "Krita", "url" : "https://discover.manjaro.org/application/krita", "usage" : "Graphics editing, drawing" },
+  {"name" : "Kdenlive", "url" : "https://discover.manjaro.org/application/kdenlive", "usage" : "Video editing" },
+  {"name" : "Ardour", "url" : "https://discover.manjaro.org/application/ardour", "usage" : "Sound recording, mixing & editing" }
   ]
 }
 
-Manjaro comes preinstalled with [GIMP](https://discover.manjaro.org/applications/gimp), a very powerful image manipulation program. For drawing [Krita](https://discover.manjaro.org/applications/krita) will fulfill most of your needs, while [Darktable](https://discover.manjaro.org/applications/darktable) brings a top-notch and free photography suite. Vector-graphics can be done with programs such as [Inkscape](https://discover.manjaro.org/applications/inkscape).
+Manjaro comes preinstalled with [GIMP](https://discover.manjaro.org/application/gimp), a very powerful image manipulation program. For drawing [Krita](https://discover.manjaro.org/application/krita) will fulfill most of your needs, while [Darktable](https://discover.manjaro.org/application/darktable) brings a top-notch and free photography suite. Vector-graphics can be done with programs such as [Inkscape](https://discover.manjaro.org/application/inkscape).
 
-For simple or advanced video-editing, [Kdenlive](https://discover.manjaro.org/applications/kdenlive) and [OpenShot](https://discover.manjaro.org/applications/openshot) will do almost anything you need.
+For simple or advanced video-editing, [Kdenlive](https://discover.manjaro.org/application/kdenlive) and [OpenShot](https://discover.manjaro.org/application/openshot) will do almost anything you need.
 
-3D-Modelling can be done using [Blender](https://discover.manjaro.org/applications/blender). Codecs for video and audio come pre-installed or are automatically fetched. Most of this software is freely available and can be easily and securely installed using Manjaro's integrated package manager.
+3D-Modelling can be done using [Blender](https://discover.manjaro.org/application/blender). Codecs for video and audio come pre-installed or are automatically fetched. Most of this software is freely available and can be easily and securely installed using Manjaro's integrated package manager.
 
-Manjaro repositories also contain software useful for musicians such as the easy to use recording and editing software [Audacity](https://discover.manjaro.org/applications/audacity). For more professional users [Ardour](https://discover.manjaro.org/applications/ardour) brings all the needed features. Sequencing, mixing and synthesizing can be done using [LMMS](https://discover.manjaro.org/applications/lmms). Manjaro maintains [realtime](https://forum.manjaro.org/t/a-realtime-kernel-for-manjaro/4066) versions of the Linux kernel that are designed for low latency and optimized for audio-engineering.
-With [Musescore](https://discover.manjaro.org/applications/musescore) you have a professional tool for creating, playing and printing scores.
+Manjaro repositories also contain software useful for musicians such as the easy to use recording and editing software [Audacity](https://discover.manjaro.org/application/audacity). For more professional users [Ardour](https://discover.manjaro.org/application/ardour) brings all the needed features. Sequencing, mixing and synthesizing can be done using [LMMS](https://discover.manjaro.org/application/lmms). Manjaro maintains [realtime](https://forum.manjaro.org/t/a-realtime-kernel-for-manjaro/4066) versions of the Linux kernel that are designed for low latency and optimized for audio-engineering.
+With [Musescore](https://discover.manjaro.org/application/musescore) you have a professional tool for creating, playing and printing scores.
