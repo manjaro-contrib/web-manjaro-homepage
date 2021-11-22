@@ -23,7 +23,7 @@ done< <(grep '^\[' "./pacman.${arch}.conf" 2>/dev/null)
 [ -d "${arch}" ] || mkdir "${arch}"
 cd "${arch}"
 
-declare -a branches=(stable stable-staging testing unstable)
+declare -a branches=(stable testing unstable)
 declare -r mirror="https://mirror.easyname.at/manjaro"
 prearch=""
 archreal="$arch"
