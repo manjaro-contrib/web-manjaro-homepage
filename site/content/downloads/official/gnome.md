@@ -1,13 +1,13 @@
 +++
-Download_x64 = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-211119-linux515.iso"
+Download_x64 = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-211119-linux513.iso"
 Download_x64_Checksum = "69cb5ab242f54939fac9d4c176932c075310ae73"
-Download_x64_Sig = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-211119-linux515.iso.sig"
-Download_x64_Torrent = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-211119-linux515.iso.torrent"
+Download_x64_Sig = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-211119-linux513.iso.sig"
+Download_x64_Torrent = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-211119-linux513.iso.torrent"
 
-Download_Minimal_x64 = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux515.iso"
+Download_Minimal_x64 = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux513.iso"
 Download_Minimal_x64_Checksum = "81386e1c4251d64819caf0c2bd4ae4cfc249e1f3"
-Download_Minimal_x64_Sig = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux515.iso.sig"
-Download_Minimal_x64_Torrent = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux515.iso.torrent"
+Download_Minimal_x64_Sig = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux513.iso.sig"
+Download_Minimal_x64_Torrent = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux513.iso.torrent"
 
 Download_Minimal_lts = "https://download.manjaro.org/gnome/21.2pre1/manjaro-gnome-21.2pre1-minimal-211119-linux54.iso"
 Download_Minimal_x64_Checksum_lts = "538172e7404ef8845def558fa3a67281f9d3b27d"

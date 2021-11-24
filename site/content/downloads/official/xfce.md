@@ -1,13 +1,13 @@
 +++
-Download_x64 = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-211119-linux515.iso"
+Download_x64 = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-211119-linux513.iso"
 Download_x64_Checksum = "a5e8c63d78f09eb1a6a010999a8a72aa9175c741"
-Download_x64_Sig = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-211119-linux515.iso.sig"
-Download_x64_Torrent = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-211119-linux515.iso.torrent"
+Download_x64_Sig = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-211119-linux513.iso.sig"
+Download_x64_Torrent = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-211119-linux513.iso.torrent"
 
-Download_Minimal_x64 = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux515.iso"
+Download_Minimal_x64 = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux513.iso"
 Download_Minimal_x64_Checksum = "b9b0312e1dcafcf154466354516e68927ed6380e"
-Download_Minimal_x64_Sig = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux515.iso.sig"
-Download_Minimal_x64_Torrent = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux515.iso.torrent"
+Download_Minimal_x64_Sig = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux513.iso.sig"
+Download_Minimal_x64_Torrent = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux513.iso.torrent"
 
 Download_Minimal_lts = "https://download.manjaro.org/xfce/21.2pre1/manjaro-xfce-21.2pre1-minimal-211119-linux54.iso"
 Download_Minimal_x64_Checksum_lts = "83930f01931c901c44c37eba1971a494187c5c71"
