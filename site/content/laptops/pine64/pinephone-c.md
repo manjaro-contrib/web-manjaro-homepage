@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "PinePhone (Convergence Package)"
-price = "199.00 USD"
+price = "199 USD"
 brand = "Pine64"
 type = "hardware"
 image = "pinephone"

@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "PinePhone"
-price = "149.00 USD"
+price = "149 USD"
 brand = "Pine64"
 type = "hardware"
 image = "pinephone"

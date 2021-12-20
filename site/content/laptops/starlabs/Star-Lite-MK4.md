@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "Star Lite MK4"
-price = "From 400.00 GBP"
+price = "From 400 GBP"
 brand = "Starlabs"
 type = "hardware"
 image = "StarLite-Manjaro-03x1500"

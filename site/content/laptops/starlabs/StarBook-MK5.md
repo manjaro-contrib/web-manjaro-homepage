@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "StarBook MK5"
-price = "From 778.00 GBP"
+price = "From 778 GBP"
 brand = "Starlabs"
 type = "hardware"
 image = "StarBook-2-Manjaro-03x1500"
