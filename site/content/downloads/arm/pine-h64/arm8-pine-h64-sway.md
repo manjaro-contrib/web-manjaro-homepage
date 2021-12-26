@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pine-h64-images/releases/download/21.12/Manjaro-ARM-sway-pine-h64-21.12.img.xz"
-Download_x64_Checksum = "33ca8e8ea5087c81fcb00835352b63ad6797649d"
+Download_x64_Checksum = "236661f775d8bf8e84d1ba10b25539c35955655c"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pine-h64-images/releases/download/21.12/Manjaro-ARM-sway-pine-h64-21.12.img.xz.torrent"
 Download_x86 = ""

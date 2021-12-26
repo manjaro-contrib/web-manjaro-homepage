@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/on2-plus-images/releases/download/21.12/Manjaro-ARM-minimal-on2-plus-21.12.img.xz"
-Download_x64_Checksum = "7d8ec81f92eba4bc49851b68af1379cd98be1c1f"
+Download_x64_Checksum = "38b372b1bf75a9146b5a3367ceac65e42e36c8f1"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/on2-plus-images/releases/download/21.12/Manjaro-ARM-minimal-on2-plus-21.12.img.xz.torrent"
 Download_x86 = ""

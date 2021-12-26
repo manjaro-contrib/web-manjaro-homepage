@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/oc4-images/releases/download/21.12/Manjaro-ARM-sway-oc4-21.12.img.xz"
-Download_x64_Checksum = "493ac423b9538f134830cd4c3359897e4b143d29"
+Download_x64_Checksum = "6af8bef5fc781da0ed45af9a4cb747cf15a3f346"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/oc4-images/releases/download/21.12/Manjaro-ARM-sway-oc4-21.12.img.xz.torrent"
 Download_x86 = ""

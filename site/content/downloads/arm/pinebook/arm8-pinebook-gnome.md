@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.12/Manjaro-ARM-gnome-pinebook-21.12.img.xz"
-Download_x64_Checksum = "07c7dd613dac5f20a21b151ac847849610e8b960"
+Download_x64_Checksum = "f538d7f310f61d19fccb4d94e88b083c4d4aaeaa"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.12/Manjaro-ARM-gnome-pinebook-21.12.img.xz.torrent"
 Download_x86 = ""

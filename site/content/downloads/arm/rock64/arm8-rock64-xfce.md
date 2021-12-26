@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/rock64-images/releases/download/21.12/Manjaro-ARM-xfce-rock64-21.12.img.xz"
-Download_x64_Checksum = "e1cc0c0056384270d5dffec8d4bbd9532f163cfc"
+Download_x64_Checksum = "a7e85f9592722ede404a9f98c01167b86a1ab5da"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/rock64-images/releases/download/21.12/Manjaro-ARM-xfce-rock64-21.12.img.xz.torrent"
 Download_x86 = ""

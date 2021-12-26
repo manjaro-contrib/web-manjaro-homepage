@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/ohc4-images/releases/download/21.12/Manjaro-ARM-mate-ohc4-21.12.img.xz"
-Download_x64_Checksum = "4457a1f617a7982fbd7fc6e9488a8eff8b350979"
+Download_x64_Checksum = "91c0a0ccbd5797028aae9198469b6758f2843a12"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/ohc4-images/releases/download/21.12/Manjaro-ARM-mate-ohc4-21.12.img.xz.torrent"
 Download_x86 = ""

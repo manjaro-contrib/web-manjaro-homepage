@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/vim2-images/releases/download/21.12/Manjaro-ARM-gnome-vim2-21.12.img.xz"
-Download_x64_Checksum = "11dc9fb6348a22249eab6911e47590e2ca0439ca"
+Download_x64_Checksum = "1429a42fc015185b371eeb848c7d036b8f7a1a2a"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/vim2-images/releases/download/21.12/Manjaro-ARM-gnome-vim2-21.12.img.xz.torrent"
 Download_x86 = ""

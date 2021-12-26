@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/rock64-images/releases/download/21.12/Manjaro-ARM-kde-plasma-rock64-21.12.img.xz"
-Download_x64_Checksum = "d81eb8c9bfeac15a76760201144a263a08a40d22"
+Download_x64_Checksum = "7cbc298a82b507d4ff53987ab9b702b61d747748"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/rock64-images/releases/download/21.12/Manjaro-ARM-kde-plasma-rock64-21.12.img.xz.torrent"
 Download_x86 = ""

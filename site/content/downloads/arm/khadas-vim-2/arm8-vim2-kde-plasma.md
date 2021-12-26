@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/vim2-images/releases/download/21.12/Manjaro-ARM-kde-plasma-vim2-21.12.img.xz"
-Download_x64_Checksum = "7e4681ac9f6f9716eb61913f74177e87a1c9210f"
+Download_x64_Checksum = "24a9c32c0028cc4baf174d1d90d2b4674d665a9d"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/vim2-images/releases/download/21.12/Manjaro-ARM-kde-plasma-vim2-21.12.img.xz.torrent"
 Download_x86 = ""

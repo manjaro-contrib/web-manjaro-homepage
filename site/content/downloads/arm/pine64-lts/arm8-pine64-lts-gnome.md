@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pine64-lts-images/releases/download/21.12/Manjaro-ARM-gnome-pine64-lts-21.12.img.xz"
-Download_x64_Checksum = "44e623575076a03a75f537599e539985d9c604aa"
+Download_x64_Checksum = "2c7c1314cb451583a4c3ba6a15511f94a32225eb"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pine64-lts-images/releases/download/21.12/Manjaro-ARM-gnome-pine64-lts-21.12.img.xz.torrent"
 Download_x86 = ""

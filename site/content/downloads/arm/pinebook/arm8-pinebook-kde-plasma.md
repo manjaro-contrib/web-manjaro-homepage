@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.12/Manjaro-ARM-kde-plasma-pinebook-21.12.img.xz"
-Download_x64_Checksum = "a921107ccdf6e00dd6d51561a6c856e0d37e9e85"
+Download_x64_Checksum = "e512265f489738afd19231875dc3f38e425829c4"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/pinebook-images/releases/download/21.12/Manjaro-ARM-kde-plasma-pinebook-21.12.img.xz.torrent"
 Download_x86 = ""

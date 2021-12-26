@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/oc4-images/releases/download/21.12/Manjaro-ARM-gnome-oc4-21.12.img.xz"
-Download_x64_Checksum = "7b2f4b4a3757d5d96a7d1f05f3350c72c8bfbb5d"
+Download_x64_Checksum = "e283d05e9ce11077136f798895c4658834c67705"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/oc4-images/releases/download/21.12/Manjaro-ARM-gnome-oc4-21.12.img.xz.torrent"
 Download_x86 = ""

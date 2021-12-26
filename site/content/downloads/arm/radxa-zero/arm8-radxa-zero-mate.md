@@ -1,6 +1,6 @@
 +++
 Download_x64 = "https://github.com/manjaro-arm/radxa-zero-images/releases/download/21.12/Manjaro-ARM-mate-radxa-zero-21.12.img.xz"
-Download_x64_Checksum = "cbfc496babb3141d25a4be255e362a4179bc83c6"
+Download_x64_Checksum = "13e2a11a605f4f67cf481bec5cd93331a7972006"
 Download_x64_Sig = ""
 Download_x64_Torrent = "https://github.com/manjaro-arm/radxa-zero-images/releases/download/21.12/Manjaro-ARM-mate-radxa-zero-21.12.img.xz.torrent"
 Download_x86 = ""
