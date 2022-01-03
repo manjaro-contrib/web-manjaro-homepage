@@ -377,7 +377,7 @@ unsafe= true
 
 [[menu.footer]]
     identifier = "copyright"
-    name = "2011 - 2021 Philip Müller & Manjaro Developers"
+    name = "2011 - 2022 Philip Müller & Manjaro Developers"
     pre = "<i class='fa fa-copyright'></i>"
     url = "/imprint/"
     weight = 2
