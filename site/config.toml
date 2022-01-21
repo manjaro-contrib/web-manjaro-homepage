@@ -30,6 +30,8 @@ unsafe= true
 
     shells_link = "https://www.shells.com/l/en-US/pricing?special=manjaro"
     shells_text = "Get your Manjaro Shell"
+    mini_link = "https://store.minisforum.com/products/deskmini-um700-manjaro-linux"
+    mini_text = "Check out our MINI PC"
 
     ### Download Menus
     editions = ["Official", "Community", "ARM"]

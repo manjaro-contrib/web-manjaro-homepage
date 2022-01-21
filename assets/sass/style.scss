@@ -398,7 +398,7 @@ p,
     }
 
     .page-header {
-        height: 110vh !important;
+        height: 100vh !important;
     }
 
     .page-header .page-header-image {
@@ -535,12 +535,6 @@ h1:before {
     .btn-group {
         a:first-child {
             border-radius: 20px !important;
-        }
-    }
-
-    .landing-page {
-        .title-container .text-left {
-            text-align: center !important;
         }
     }
 
@@ -928,58 +922,6 @@ h1:before {
 
 .landing-page {
 
-    .twitter-container {
-        position: absolute;
-        bottom: 20px;
-        left: 0;
-        right: 0;
-        margin: 0 auto;
-        width: 400px;
-        z-index: 999;
-    }
-
-    #buorg {
-        border: 0px solid white !important;
-
-        .buorg-pad {
-            background: #f44336;
-            border-color: #f44336;
-            border: 0px solid white !important;
-
-            * {
-                font-size: 0.94rem !important;
-                font-family: 'Comfortaa', cursive;
-                font-weight: bold !important;
-                color: white;
-            }
-        }
-
-        P.black-text {
-            color: #212020 !important;
-        }
-
-        a {
-            background: transparent;
-            color: white !important;
-            box-shadow: none;
-            margin: 0 4px;
-            font-weight: bold;
-
-            &:active,
-            &:hover,
-            &:focus {
-                text-decoration: underline;
-                color: white !important;
-            }
-
-            &:last-child {
-                border-left: 1px solid white;
-                border-radius: 0;
-                padding: 1px 12px;
-            }
-        }
-    }
-
     .tooltip.bottom {
         margin-top: 10px;
     }
@@ -1075,14 +1017,24 @@ h1:before {
         color: #e24329;
     }
 
+    .arrow-down {
+        font-style: normal !important;
+        color: white !important;
+        background-color: #263238 !important;
+    }
+
+    .fa-arrow-down {
+        font-style: normal !important;
+    }
+
     .social-icons-top {
 
         .fab {
             margin-top: 19px;
         }
 
-        text-align: right;
-        margin-top: -94px;
+        text-align: center;
+        margin-top: -140px;
 
         .facebook {
 
@@ -1144,12 +1096,12 @@ h1:before {
 
 
     .page-header {
-        max-height: 100% !important;
+        max-height: 100vh !important;
+        height: 100vh !important;
 
         & .container>.content-center {
-            -ms-transform: translate(-50.1%, -70.1%);
-            -webkit-transform: translate(-50.1%, -70.1%);
-            transform: translate(-50.1%, -70.1%);
+            transform: translateY(-50.1%);
+            left:0;
         }
     }
 
@@ -1191,17 +1143,46 @@ h1:before {
         background-color: transparent;
         padding: 18px !important;
         z-index: -1;
-        margin-top: 96px;
+        width: 100%;
+        max-width: 100% !important;
+        text-align: left !important;
+
+        img {
+            float: left;
+            margin-right: 15px;
+            margin-top: 8px;
+        }
+
+        #mini {
+            border: 1px solid rgba(216, 27, 96, .6);
+            position: relative;
+            margin-left: 5px;
+            }
+
+        #mini:hover {
+            background-color: rgba(216, 27, 96, .6)
+
+            }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 2.3rem;
+            text-align: left;
+        }
 
         p {
             color: white;
-            text-align: justify;
+            text-align: left;
             margin-bottom: 15px;
-            margin-top: 15px;
-            background: rgb(13, 95, 79);
-            background-color: rgba(13, 95, 79, 0.80);
+            margin-top: 20px;
             padding: 14px;
+            padding-top: 0;
+            color: #1de9b6;
+            font-size: 1.2rem;
+            font-weight: bold;
         }
+
+        
 
         a,
         button {
@@ -2061,15 +2042,6 @@ h1:before {
         *:not(button) {
             font-size: 14px;
         }
-
-        .title-container {
-            margin-top: 62px;
-            text-align: center;
-
-            .title {
-                font-size: 22px;
-            }
-        }
     }
 
     .blog {
@@ -2326,11 +2298,6 @@ h1:before {
         min-height: 255px !important;
     }
 
-    .landing-page .title-container {
-        max-width: 80% !important;
-        top: 44% !important;
-    }
-
     .section-story-overview {
         padding-bottom: 0px;
     }
@@ -2452,35 +2419,10 @@ h1:before {
 
     .landing-page {
         .title-container {
-            animation: bottom-t-top 2s;
             position: relative;
-            animation-iteration-count: 1;
-            will-change: transform;
         }
 
-        .social-animation a {
-            animation: right-t-left 1s;
-            transform: translate(2000%, -0%);
-            animation-fill-mode: forwards;
-            will-change: transform;
-
-            &:nth-child(1) {
-                animation-delay: 2s;
-            }
-
-            &:nth-child(2) {
-                animation-delay: 2.2s;
-            }
-
-            &:nth-child(3) {
-                animation-delay: 2.4s;
-            }
-
-            &:nth-child(4) {
-                animation-delay: 2.6s;
-            }
-        }
-
+        
         @keyframes bottom-t-top {
             0% {
                 transform: translate(-50%, 200%);
@@ -2561,11 +2503,6 @@ h1:before {
         margin-top: -4px;
     }
 
-    .landing-page .title-container {
-        max-width: 70% !important;
-        top: 44% !important;
-    }
-
     .landing-page .navbar-transparent .nav-item:nth-child(1) {
         display: none;
     }
@@ -2636,20 +2573,6 @@ h1:before {
 
 .section-story-overview .image-container:nth-child(2) {
     margin-left: 0px;
-}
-
-@media screen and (min-width: 1200px) {
-    .landing-page .title-container {
-        max-width: 60% !important;
-        top: 40% !important;
-    }
-}
-
-@media screen and (min-width: 1600px) {
-    .landing-page .title-container {
-        max-width: 55% !important;
-        top: 40% !important;
-    }
 }
 
 /* For content images*/
