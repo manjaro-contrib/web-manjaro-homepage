@@ -401,15 +401,6 @@ p,
         height: 100vh !important;
     }
 
-    .page-header .page-header-image {
-        will-change: transform;
-        -webkit-filter: grayscale(0%);
-        /* Safari 6.0 - 9.0 */
-        filter: grayscale(0%);
-        -moz-filter: grayscale(0%);
-        transition: filter 3.5s ease;
-    }
-
     .col-12.text-center {
         text-align: center;
     }
@@ -730,15 +721,6 @@ p,
     color: #2c2c2c;
     font-family: comfortaa, cursive;
     font-weight: 700;
-}
-
-.page-header .page-header-image {
-    will-change: transform;
-    -webkit-filter: grayscale(100%);
-    /* Safari 6.0 - 9.0 */
-    filter: grayscale(100%);
-    -moz-filter: grayscale(100%);
-    transition: filter 3.5s ease;
 }
 
 .linux .row h2:first-child {
@@ -1096,7 +1078,7 @@ p,
         & .container>.content-center {
             transform: translateY(-50.1%);
             left:0;
-            top: 40%;
+            top: calc(40% + 62px);
         }
     }
 

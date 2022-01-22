@@ -1,6 +1,6 @@
 +++ 
 class = "landing-page" 
-background = "/img/bg.png" 
+background = "/img/bg.jpg" 
 title =  "OPERATING SYSTEM FOR EVERYONE" 
 whatIsManjaro = "Manjaro is a open source operating system that can be installed on Desktops/Laptops/Tablets or Mobile Phones, diferent user interfaces are available." 
 description = "description of the page for search engine meta tags"
