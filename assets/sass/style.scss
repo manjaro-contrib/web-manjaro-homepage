@@ -458,12 +458,6 @@ p,
     }
 }
 
-h1:before {
-    color: #34be5b;
-    content: "#";
-}
-
-
 ::selection {
     background: $green;
     color: white;
@@ -1102,6 +1096,7 @@ h1:before {
         & .container>.content-center {
             transform: translateY(-50.1%);
             left:0;
+            top: 40%;
         }
     }
 
@@ -1149,7 +1144,7 @@ h1:before {
 
         img {
             float: left;
-            margin-right: 15px;
+            margin-right: 20px;
             margin-top: 8px;
         }
 
@@ -1180,6 +1175,7 @@ h1:before {
             color: #1de9b6;
             font-size: 1.2rem;
             font-weight: bold;
+            padding-left: 0;
         }
 
         
