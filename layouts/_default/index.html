@@ -7,34 +7,32 @@
     <a class="btn btn-primary btn-try-manjaro" style="width: 150px;" href="/download/"><span id="typed-elem"></span><i class="fas fa-angle-double-down"></i></a>
     <a target="_blank" href="{{ .Site.Params.shells_link }}" id="shells" class="btn btn-primary"><span>{{ .Site.Params.shells_text }}</span><span><img src="/img/shells.svg"></span></a>
     <a target="_blank" href="{{ .Site.Params.mini_link }}" id="mini" class="btn btn-primary"><span>{{ .Site.Params.mini_text }}</span><span></span></a>
-{{ end }}
+
+    
+          <div class="social-icons-top">
+    
+            <a href="{{.Params.gitlab}}"  target="_blank" class="btn btn-icon btn-round gitlab"> 
+                <i class="fab fa-gitlab"></i>
+            </a>        
+            <a href="{{.Params.twitter}}"  target="_blank" class="btn btn-icon btn-round twitter"> 
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="{{.Params.youtube}}"  target="_blank" class="btn btn-icon btn-round youtube"> 
+                <i class="fab fa-youtube"></i>
+            </a>
+            <a href="{{.Params.facebook}}"  target="_blank" class="btn btn-icon btn-round facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+        </div>
+    
+
+    {{ end }}
   </div>
 </div>
 {{ end }}
-{{ define "body" }}
-<div class="row">
-  <div class="col-md-8 ml-auto mr-auto">
-      <div class="social-icons-top social-animation">
 
-        <a href="{{.Params.gitlab}}"  target="_blank" class="btn btn-icon btn-round gitlab"> 
-            <i class="fab fa-gitlab"></i>
-        </a>        
-        <a href="{{.Params.twitter}}"  target="_blank" class="btn btn-icon btn-round twitter"> 
-          <i class="fab fa-twitter"></i>
-        </a>
-        <a href="{{.Params.youtube}}"  target="_blank" class="btn btn-icon btn-round youtube"> 
-            <i class="fab fa-youtube"></i>
-        </a>
-        <a href="{{.Params.facebook}}"  target="_blank" class="btn btn-icon btn-round facebook">
-          <i class="fab fa-facebook-f"></i>
-        </a>
-        <button class="btn btn-icon btn-round arrow-down">
-          <i class="fa fa-arrow-down"></i>
-        </button>
-    </div>
-  {{ .Content }}
-  </div>   
-</div>
-{{ partial "story-overview.html" . }}
-{{ end }}       
+{{ define "body" }}
+{{ end }}   
+
+
  

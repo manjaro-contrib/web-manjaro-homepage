@@ -21,12 +21,14 @@
                 {{ end }}
             </div>
       {{ end }}
+      {{ if not .IsHome}}
         <div class="{{ .Params.section | default "section"}}" style="min-height: 90vh;">
             <div class="container">
             {{ block "body" . }}
 	          {{ end }}
             </div>
         </div>
+      {{ end }}
       {{ partial "footer" . }}
     </div>
   </div>

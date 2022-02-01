@@ -536,10 +536,6 @@ p,
         }
     }
 
-    .landing-page .social-icons-top {
-        margin-top: -24px !important;
-    }
-
     .download-page {
         .container-fluid {
             padding-left: 0;
@@ -643,12 +639,6 @@ p,
 
         .row section p {
             margin-bottom: 0px;
-        }
-    }
-
-    .landing-page {
-        .social-icons-top .btn {
-            margin-bottom: 40px;
         }
     }
 
@@ -910,6 +900,107 @@ p,
         height: 0;
     }
 
+    .fa-facebook-f {
+        color: #44609c;
+    }
+
+    .fa-twitter {
+        color: #1da1f2;
+    }
+
+    .fa-youtube {
+        color: #dd2c00;
+    }
+
+    .fa-gitlab {
+        color: #e24329;
+    }
+
+    .page-footer {
+        margin-top: -82.5px;
+        background-color: transparent;
+    }
+
+    .page-footer * {
+        color: white !important;
+        position: relative;
+        z-index: 99999;
+    }
+
+    .back-to-top {
+        display: none;
+    }
+
+    .social-icons-top {
+
+        margin: 0;
+        margin-top: 20px;
+
+        .fab {
+            margin-top: 19px;
+        }
+
+        .facebook {
+            
+            &:hover,
+            &:active,
+            &:focus {
+                background-color: #44609c;
+            }
+        }
+
+        .twitter {
+
+            &:hover,
+            &:active,
+            &:focus {
+                background-color: #1da1f2;
+            }
+        }
+
+        .youtube {
+
+            &:hover,
+            &:active,
+            &:focus {
+                background-color: #dd2c00;
+            }
+        }
+
+        .gitlab {
+
+            &:hover,
+            &:active,
+            &:focus {
+                background-color: #e24329;
+            }
+        }
+
+        .btn {
+            color: $green;
+            margin-left: 5px;
+            position: relative;
+            z-index: 99;
+            height: 3.375rem;
+            min-width: 3.375rem;
+            width: 3.375rem;
+            font-size: 1.1rem;
+
+            &:hover,
+            &:active,
+            &:focus {
+                box-shadow: none;
+
+                i {
+                    color: white;
+                }
+            }
+        }
+        .btn:not(:active):not(:hover):not(:focus) {
+            background-color: white !important;
+        }
+    }
+
     .section-story-overview {
         .row {
             padding-top: 15px;
@@ -977,22 +1068,6 @@ p,
         color: #d84315;
     }
 
-    .fa-facebook-f {
-        color: #44609c;
-    }
-
-    .fa-twitter {
-        color: #1da1f2;
-    }
-
-    .fa-youtube {
-        color: #dd2c00;
-    }
-
-    .fa-gitlab {
-        color: #e24329;
-    }
-
     .arrow-down {
         font-style: normal !important;
         color: white !important;
@@ -1002,74 +1077,6 @@ p,
     .fa-arrow-down {
         font-style: normal !important;
     }
-
-    .social-icons-top {
-
-        .fab {
-            margin-top: 19px;
-        }
-
-        text-align: center;
-        margin-top: -140px;
-
-        .facebook {
-
-            &:hover,
-            &:active,
-            &:focus {
-                background-color: #44609c;
-            }
-        }
-
-        .twitter {
-
-            &:hover,
-            &:active,
-            &:focus {
-                background-color: #1da1f2;
-            }
-        }
-
-        .youtube {
-
-            &:hover,
-            &:active,
-            &:focus {
-                background-color: #dd2c00;
-            }
-        }
-
-        .gitlab {
-
-            &:hover,
-            &:active,
-            &:focus {
-                background-color: #e24329;
-            }
-        }
-
-        .btn {
-            color: $green;
-            margin-left: 5px;
-            position: relative;
-            z-index: 99;
-            height: 3.375rem;
-            min-width: 3.375rem;
-            width: 3.375rem;
-            font-size: 1.1rem;
-
-            &:hover,
-            &:active,
-            &:focus {
-                box-shadow: none;
-
-                i {
-                    color: white;
-                }
-            }
-        }
-    }
-
 
     .page-header {
         max-height: 100vh !important;
@@ -1891,44 +1898,13 @@ p,
         will-change: transform;
     }
 
-    .social-icons-top {
-        text-align: right;
-        position: relative;
-        margin-top: -43px;
-
         .btn {
             height: 2.075rem;
             min-width: 2.075rem;
             width: 2.075rem;
         }
 
-        i {
-            font-size: 14px !important;
-            padding-top: 10px;
-            color: white;
-        }
-
-        .facebook {
-            background-color: #44609c;
-
-            &:hover,
-            &:active,
-            &:focus {
-                background-color: #44609c;
-                box-shadow: 0 0 0 0.2rem rgba(68, 96, 156, .5) !important;
-            }
-        }
-
-        .twitter {
-            background-color: #1da1f2;
-
-            &:hover,
-            &:active,
-            &:focus {
-                background-color: #1da1f2;
-                box-shadow: 0 0 0 0.2rem rgba(29, 161, 242, .5) !important;
-            }
-        }
+        
     }
 
     .modal {
@@ -2194,7 +2170,7 @@ p,
         margin-bottom: 0;
         height: auto;
     }
-}
+
 
 #how-much-does-it-cost {
     margin-top: 40px;
