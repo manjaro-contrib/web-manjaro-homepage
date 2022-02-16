@@ -26,8 +26,8 @@ Most of the Core Team members and community volunteers dedicate their time and e
 
 <div style="text-align:center;margin-bottom:80px;">
     <p class="donate-option">Manjaro US</p>
-    <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a><br>
-    <a href="https://crowdfunding.lfx.linuxfoundation.org/projects/manjaro" target="_blank"><img src="/img/donation/lfx_donation_button.png" width=240 /></a>
+    <a href="https://opencollective.com/manjaro-us/donate" target="_blank"><img src="https://opencollective.com/manjaro-us/donate/button@2x.png?color=blue" width=240 /></a><!--<br>
+    <a href="https://crowdfunding.lfx.linuxfoundation.org/projects/manjaro" target="_blank"><img src="/img/donation/lfx_donation_button.png" width=240 /></a>-->
 </div>
 
 ## Choose a donation method (ARM)
@@ -67,7 +67,7 @@ You get a big THANK YOU from the Core Team, since contributions will keep commun
 
 ### How can I see how the money is spent?
 
-We use a transparent ledger, which shows where money comes from and where it goes. This builds accountability and trust. With this we have a transparent budget for our community related activities, while keeping personal info private. More on how it works can be found here: [CommunityBridge](https://docs.linuxfoundation.org/display/DOCS/Donate), [OpenCollective](https://opencollective.com/how-it-works).
+We use a transparent ledger, which shows where money comes from and where it goes. This builds accountability and trust. With this we have a transparent budget for our community related activities, while keeping personal info private. More on how it works can be found here:<!-- [CommunityBridge](https://docs.linuxfoundation.org/display/DOCS/Donate),--> [OpenCollective](https://opencollective.com/how-it-works).
 
 ### Does the fiscal host take any fee for managing?
 
@@ -75,7 +75,7 @@ Operating the donations programme involves a lot of complexity surrounding taxes
 
 Visit the info pages of our fiscal hosts to get more details on their fees:
 
-- [Global: Linux Foundation 501(c)(6)](https://docs.linuxfoundation.org/display/DOCS/CommunityBridge+FAQs)
+<!--- [Global: Linux Foundation 501(c)(6)](https://docs.linuxfoundation.org/display/DOCS/CommunityBridge+FAQs) -->
 - [Europe: Open Collective Europe ASBL](https://opencollective.com/europe)
 - [United Kingdom: Open Collective UK](https://opencollective.com/uk)
 - [America: Open Source Collective 501(c)(6)](https://opencollective.com/opensource)
@@ -86,7 +86,6 @@ Right now we only support credit card payments via Stripe through the platform. 
 
 |Host|Credit Card - |Bank Transfer - |Paypal|
 |:---|:---:|:---:|:---:|
-CommunityBridge|Yes|Yes|No|
 OpenCollective EU|Yes|Yes|No|
 OpenCollective UK|Yes|Yes|Yes|
 OpenCollective US|Yes|Yes|Yes|
@@ -94,5 +93,5 @@ OpenCollective US|Yes|Yes|Yes|
 
 ### Can I get a tax deduction?
 
-The [Linux Foundation 501(c)(6)](https://communitybridge.org/service-terms/) and [Open Source Collective 501(c)(6)](https://opencollective.com/opensource) are non-profits, which serve as fiscal hosts to most open source software projects. Donations to Linux Foundation 501(c)(6) and Open Source Collective 501(c)(6) are not tax deductible.
+The <!--[Linux Foundation 501(c)(6)](https://communitybridge.org/service-terms/) and--> [Open Source Collective 501(c)(6)](https://opencollective.com/opensource) are non-profits, which serve as fiscal hosts to most open source software projects. Donations to <!--Linux Foundation 501(c)(6) and--> Open Source Collective 501(c)(6) are not tax deductible.
 
