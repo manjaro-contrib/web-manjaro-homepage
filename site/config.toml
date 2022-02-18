@@ -274,8 +274,8 @@ unsafe= true
     identifier = "mirrors"
 
 [[menu.main]]
-    name = "Discover Software"
-    url = "https://discover.manjaro.org/"
+    name = "Software"
+    url = "https://software.manjaro.org/"
     pre = "<i class='fas fa-compass'></i>"
     weight = 2
     parent = "packages"
