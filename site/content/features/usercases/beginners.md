@@ -13,9 +13,9 @@
   
   ],
   "softwarepresented" : [
-  {"name" : "LibreOffice", "url" : "https://discover.manjaro.org/application/libreoffice-still", "usage" : "Complete office-suite" },
-  {"name" : "Thunderbird", "url" : "https://discover.manjaro.org/application/thunderbird", "usage" : "E-Mail client" },
-  {"name" : "Firefox", "url" : "https://discover.manjaro.org/application/firefox", "usage" : "Webbrowser" }
+  {"name" : "LibreOffice", "url" : "https://software.manjaro.org/package/libreoffice-still", "usage" : "Complete office-suite" },
+  {"name" : "Thunderbird", "url" : "https://software.manjaro.org/package/thunderbird", "usage" : "E-Mail client" },
+  {"name" : "Firefox", "url" : "https://software.manjaro.org/package/firefox", "usage" : "Webbrowser" }
   ]
 }
 
