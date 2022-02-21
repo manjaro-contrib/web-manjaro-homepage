@@ -1,7 +1,7 @@
 +++
 class= "hardware"
 model = "Aura 15 Gen1"
-price = "From 754 EUR"
+price = "From 904 EUR"
 brand = "Tuxedo"
 intro = "TUXEDO Computers are individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
 type = "hardware"
