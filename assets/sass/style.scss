@@ -1981,14 +1981,14 @@ p,
     }
 
     .blog .row {
-        min-height: 2000px;
+        min-height: 100vh;
     }
 
     .section {
 
         .container {
-            margin-top: 56px;
-            margin-bottom: 12px;
+            padding-top: 56px;
+            padding-bottom: 12px;
         }
 
         padding-top: 30px;
@@ -2003,7 +2003,8 @@ p,
         margin-top: 15px;
 
         div.text-center {
-            margin-bottom: 40px;
+            padding-top: 40px;
+            padding-bottom: 40px;
         }
     }
 
@@ -2058,7 +2059,7 @@ p,
 
         .card-text {
             margin: 0;
-            color: #cecccc;
+            color: #888;
         }
 
         .card-title {
@@ -2073,7 +2074,6 @@ p,
             button:first-child {
                 width: 100%;
                 border-top-left-radius: 0;
-                background-color: #888;
                 font-weight: bold;
             }
 
@@ -2086,12 +2086,7 @@ p,
                 text-align: right;
             }
         }
-
-        &:hover {
-            box-shadow: 0 5px 25px 0 rgba(0, 6, 0, .5);
-            color: #000;
-        }
-
+        
         img {
             width: auto;
         }
