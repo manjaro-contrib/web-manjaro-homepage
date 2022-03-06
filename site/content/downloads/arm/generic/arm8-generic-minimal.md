@@ -38,5 +38,10 @@ Flash the correct spi-imager.img to an SD card and boot your device from it. Sel
 Tested Devices:
 
 Pine64 LTS (tested by Dan Johansen)
+For better support, install the "pinebook-post-install" package.
 
 Pinebook Pro (tested by Furkan Kardame)
+For better support, install the "pinebookpro-post-install" package.
+
+Odroid N2(+) (tested by Dan Johansen)
+For better support, install the "on2-post-install" package.
