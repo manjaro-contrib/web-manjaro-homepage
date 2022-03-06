@@ -9,15 +9,14 @@
 		id="news-grid" {{ end }} class="row">
 			{{ range (.Paginator 6).Pages }}
 			{{ if .Summary}}
-			<article class='blog-post grid-item col-md-6 col-xl-4'>
+			<article class='blog-post grid-item col-sm-4'>
 					<div class="card">
 							<div class="card-body">
 								<time></time>
 								<h5 class="card-title">{{ .Title }}</h5>
-								<img class="card-img-top img-fluid" src="" alt="Card image cap">
 								<p class="card-text">{{ .Summary }}</p>
 								<div class="btn-group">
-								<button class="btn btn-success btn-sm btn-primary"><a href="{{ .Permalink }}">{{ i18n "read_more" }}</a></button>
+								<a href="{{ .Permalink }}" class="btn btn-primary" >{{ i18n "read_more" }}</a>
 								</div>
 							</div>
 					 </div>
