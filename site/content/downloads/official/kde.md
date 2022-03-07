@@ -10,7 +10,7 @@ Download_Minimal_x64_Sig = "https://download.manjaro.org/kde/21.2.4/manjaro-kde-
 Download_Minimal_x64_Torrent = "https://download.manjaro.org/kde/21.2.4/manjaro-kde-21.2.4-minimal-220301-linux515.iso.torrent"
 
 Download_Minimal_lts = "https://download.manjaro.org/kde/21.2.4/manjaro-kde-21.2.4-minimal-220301-linux510.iso"
-Download_Minimal_x64_Checksum_lts = "dfc62b8722101b142b4471fe1cb52c3ba26c1821"
+Download_Minimal_x64_Checksum_lts = "0d3f4a6bc13d2f46929ab89c9b6bbf5d7d86e900"
 Download_Minimal_x64_Sig_lts = "https://download.manjaro.org/kde/21.2.4/manjaro-kde-21.2.4-minimal-220301-linux510.iso.sig"
 Download_Minimal_x64_Torrent_lts = "https://download.manjaro.org/kde/21.2.4/manjaro-kde-21.2.4-minimal-220301-linux510.iso.torrent"
 
