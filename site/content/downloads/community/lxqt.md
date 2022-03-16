@@ -4,7 +4,7 @@ Download_x64_Checksum = "d88e3b958fcf49068fdc385f56199fea082bebfb"
 Download_x64_Sig = "https://download.manjaro.org/lxqt/21.2.5/manjaro-lxqt-21.2.5-220316-linux515.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/lxqt/21.2.5/manjaro-lxqt-21.2.5-220316-linux515.iso.torrent"
 
-Name = "LXQt"
+Name = "Lxqt"
 Screenshot = "lxqt-full.png"
 shortDescription = "Lightweight desktop build with the LXQt toolkit."
 edition = "Community"

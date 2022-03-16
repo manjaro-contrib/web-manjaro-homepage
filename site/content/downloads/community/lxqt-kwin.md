@@ -4,7 +4,7 @@ Download_x64_Checksum = "da48434377ee866ce5c477b23110dbfe757e23a9"
 Download_x64_Sig = "https://download.manjaro.org/lxqt-kwin/21.2.5/manjaro-lxqt-kwin-21.2.5-220316-linux515.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/lxqt-kwin/21.2.5/manjaro-lxqt-kwin-21.2.5-220316-linux515.iso.torrent"
 
-Name = "LXQt"
+Name = "Lxqt-Kwin"
 Screenshot = "lxqt-kwin-full.png"
 shortDescription = "Lightweight desktop build with the LXQt toolkit and the Kwin Window Manager."
 edition = "Community"

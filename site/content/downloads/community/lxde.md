@@ -4,7 +4,7 @@ Download_x64_Checksum = "3b5d897525d863765e72cfe2a05142d8d5bd71f6"
 Download_x64_Sig = "https://download.manjaro.org/lxde/21.2.5/manjaro-lxde-21.2.5-220316-linux515.iso.sig"
 Download_x64_Torrent = "https://download.manjaro.org/lxde/21.2.5/manjaro-lxde-21.2.5-220316-linux515.iso.torrent"
 
-Name = "LXDE"
+Name = "Lxde"
 Screenshot = "lxde-full.png"
 shortDescription = "Lightweight desktop build using the GTK toolkit"
 edition = "Community"
