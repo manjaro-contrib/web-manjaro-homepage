@@ -11,7 +11,7 @@ edition = "Community"
 Thumbnail = "lxde-full.jpg"
 Version = "21.2.5"
 date = "2022-03-16T14:41:53UTC"
-title = "LXDE"
+title = "Lxde"
 type="download-edition"
 weight = "5"
 +++
