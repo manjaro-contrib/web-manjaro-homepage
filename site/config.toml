@@ -35,7 +35,7 @@ unsafe= true
 
     ### Download Menus
     editions = ["Official", "Community", "ARM"]
-    arm_devices = ["PinePhone (Beta)", "Khadas Vim 2", "Khadas Vim 3", "Odroid C4", "Odroid HC4", "Odroid N2", "Odroid N2+", "Pine H64", "Pine64 LTS", "Pinebook", "Pinebook Pro", "Radxa Zero", "Raspberry Pi 4", "Rock64", "RockPro64", "Rock Pi 4B", "Rock Pi 4C", "Generic"]
+    arm_devices = ["Pinephone", "Khadas Vim 2", "Khadas Vim 3", "Odroid C4", "Odroid HC4", "Odroid N2", "Odroid N2+", "Pine H64", "Pine64 LTS", "Pinebook", "Pinebook Pro", "Radxa Zero", "Raspberry Pi 4", "Rock64", "RockPro64", "Rock Pi 4B", "Rock Pi 4C", "Generic"]
 
 [params.download_edition]
     download_x64_title = "64 bit version"
