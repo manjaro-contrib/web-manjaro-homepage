@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/generic-images/releases/download/22.03/Manjaro-ARM-kde-plasma-generic-22.03.img.xz"
-Download_x64_Checksum = "ed391fc0a19bac0e7080c7863bcdd9b53bf0d092"
+Download_x64 = "https://github.com/manjaro-arm/generic-images/releases/download/22.04/Manjaro-ARM-kde-plasma-generic-22.04.img.xz"
+Download_x64_Checksum = "bc08ad57ff70fa1d762b3e086ffebf86014270da"
 Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/generic-images/releases/download/22.03/Manjaro-ARM-kde-plasma-generic-22.03.img.xz.torrent"
+Download_x64_Torrent = "https://github.com/manjaro-arm/generic-images/releases/download/22.04/Manjaro-ARM-kde-plasma-generic-22.04.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Generic"
 shortDescription = "Plasma on ARM is a full-featured desktop experience and all the bells and whistles you might want."
 Thumbnail = "arm-kde-full.png"
-Version = "22.03"
-date = "03.2022"
+Version = "22.04"
+date = "04.2022"
 title = "Generic Aarch64 KDE Plasma"
 type="download-edition"
 weight = "1"
@@ -39,11 +39,11 @@ Flash the correct spi-imager.img to an SD card and boot your device from it. Sel
 
 Tested Devices:
 
-Pine64 LTS (tested by Dan Johansen)
+Pine64 LTS (tested by Dan Johansen): 
 For better support, install the "pinebook-post-install" package.
 
-Pinebook Pro (tested by Furkan Kardame)
+Pinebook Pro (tested by Furkan Kardame): 
 For better support, install the "pinebookpro-post-install" package.
 
-Odroid N2(+) (tested by Dan Johansen)
+Odroid N2(+) (tested by Dan Johansen): 
 For better support, install the "on2-post-install" package.

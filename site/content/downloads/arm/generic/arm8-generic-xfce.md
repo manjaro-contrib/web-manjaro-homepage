@@ -1,8 +1,8 @@
 +++
-Download_x64 = "https://github.com/manjaro-arm/generic-images/releases/download/22.03/Manjaro-ARM-xfce-generic-22.03.img.xz"
-Download_x64_Checksum = "e8f217212494858c81a492e9b1d88aec169d0b5a"
+Download_x64 = "https://github.com/manjaro-arm/generic-images/releases/download/22.04/Manjaro-ARM-xfce-generic-22.04.img.xz"
+Download_x64_Checksum = "a58fa889616e5f480c7e9a7377e14a93882156ab"
 Download_x64_Sig = ""
-Download_x64_Torrent = "https://github.com/manjaro-arm/generic-images/releases/download/22.03/Manjaro-ARM-xfce-generic-22.03.img.xz.torrent"
+Download_x64_Torrent = "https://github.com/manjaro-arm/generic-images/releases/download/22.04/Manjaro-ARM-xfce-generic-22.04.img.xz.torrent"
 Download_x86 = ""
 Download_x86_Checksum = ""
 Download_x86_Sig = ""
@@ -14,8 +14,8 @@ edition = "ARM"
 device = "Generic"
 shortDescription = "XFCE on ARM is one of the fastest DE's available and the most stable."
 Thumbnail = "arm-xfce-full.png"
-Version = "22.03"
-date = "03.2022"
+Version = "22.04"
+date = "04.2022"
 title = "Generic Aarch64 XFCE"
 type="download-edition"
 weight = "1"
@@ -39,11 +39,11 @@ Flash the correct spi-imager.img to an SD card and boot your device from it. Sel
 
 Tested Devices:
 
-Pine64 LTS (tested by Dan Johansen)
+Pine64 LTS (tested by Dan Johansen): 
 For better support, install the "pinebook-post-install" package.
 
-Pinebook Pro (tested by Furkan Kardame)
+Pinebook Pro (tested by Furkan Kardame): 
 For better support, install the "pinebookpro-post-install" package.
 
-Odroid N2(+) (tested by Dan Johansen)
+Odroid N2(+) (tested by Dan Johansen): 
 For better support, install the "on2-post-install" package.
