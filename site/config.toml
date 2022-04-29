@@ -51,6 +51,8 @@ unsafe= true
     download_torrent = "Download Torrent"
 
 [params.hardwareIntro]
+    beelink = "The devices manufactured by Beelink are of high quality. They are more than just a hardware manufacturer: they have their own hardware, software design and R&D team"
+    minisforum = "MinisForum aims to be the best Mini PC innovator, productor and supplier. With these products, customers can experience unparalleled satisfaction and reliability"
     starlabs = "Whilst many laptops had been 'converted' to run Linux - they seldom offered the experience that macOS and Windows users had. So, after a few pints, Starlabs decided to make one..."
     tuxedo = "Individually built, assembled and installed in Germany and delivered in such a way that you only have to unpack, connect and switch them on!"
     manjaro = "Manjaro Computers by LINUX-SERVICE.BE BVBA from Belgium provide you hardware adjustable to your personal needs with anonymity addons and website/trackers blocker pre-configured, including excellent after-sale support."
