@@ -1,16 +1,16 @@
 +++
-Download_x64 = "https://download.manjaro.org/lxde/21.2.5/manjaro-lxde-21.2.5-220316-linux515.iso"
-Download_x64_Checksum = "3b5d897525d863765e72cfe2a05142d8d5bd71f6"
-Download_x64_Sig = "https://download.manjaro.org/lxde/21.2.5/manjaro-lxde-21.2.5-220316-linux515.iso.sig"
-Download_x64_Torrent = "https://download.manjaro.org/lxde/21.2.5/manjaro-lxde-21.2.5-220316-linux515.iso.torrent"
+Download_x64 = "https://download.manjaro.org/lxde/21.2.6/manjaro-lxde-21.2.6-220509-linux515.iso"
+Download_x64_Checksum = "aeb062b52c32179a5a5a0f0fc3fb1e97b8f1bb9f"
+Download_x64_Sig = "https://download.manjaro.org/lxde/21.2.6/manjaro-lxde-21.2.6-220509-linux515.iso.sig"
+Download_x64_Torrent = "https://download.manjaro.org/lxde/21.2.6/manjaro-lxde-21.2.6-220509-linux515.iso.torrent"
 
 Name = "Lxde"
 Screenshot = "lxde-full.png"
 shortDescription = "Lightweight desktop build using the GTK toolkit"
 edition = "Community"
 Thumbnail = "lxde-full.jpg"
-Version = "21.2.5"
-date = "2022-03-16T14:41:53UTC"
+Version = "21.2.6"
+date = "2022-05-09T14:41:53UTC"
 title = "Lxde"
 type="download-edition"
 weight = "5"
@@ -21,4 +21,3 @@ Manjaro LXDE provides a lightweight GTK desktop environment. In addition to LXDE
 This edition is supported by the Manjaro community and uses Openbox Window Manager.
 
 If you are looking for older images check the [LXDE](https://osdn.net/projects/manjaro-archive/storage/lxde/) archive.
-
