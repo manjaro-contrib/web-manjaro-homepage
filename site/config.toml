@@ -30,8 +30,8 @@ unsafe= true
 
     shells_link = "https://www.shells.com/l/en-US/pricing?special=manjaro"
     shells_text = "Get your Manjaro Shell"
-    mini_link = "https://store.minisforum.com/products/deskmini-um700-manjaro-linux"
-    mini_text = "Check out our MINI PC"
+    mini_link = "https://store.minisforum.com/pages/manjaro-os-plasma"
+    mini_text = "Check out our MINI PCs"
 
     ### Download Menus
     editions = ["Official", "Community", "ARM"]
@@ -218,8 +218,8 @@ unsafe= true
 # --- Submenu Shop ---
 
 [[menu.main]]
-    name = "New Manjaro MiniPC"
-    url = "https://store.minisforum.com/collections/pre-sale/products/deskmini-um700-manjaro-linux"
+    name = "New Manjaro MiniPCs"
+    url = "https://store.minisforum.com/pages/manjaro-os-plasma"
     pre = "<i class='fas fa-desktop'></i>"
     weight = 1
     parent = "shop"
