@@ -4,7 +4,7 @@ set -euo pipefail
 
 # Get pacman and vercmp
 if [[ ! -f pacman-static ]]; then
-	curl "https://pkgbuild.com/~eschwartz/repo/x86_64/pacman-static-5.2.1-6-x86_64.pkg.tar.xz" | \
+	curl "https://al1.seblu.net/seblu/x86_64/pacman-static-6.0.1-4-x86_64.pkg.tar.xz" | \
 		bsdtar --strip-components=2 -xf - \*pacman-static \*vercmp-static
 	chmod u+x pacman-static vercmp-static
 fi
