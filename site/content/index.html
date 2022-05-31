@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.datatables.net/autofill/2.4.0/js/dataTables.autoFill.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.2.3/css/buttons.dataTables.min.css">
+    <script type="application/json" src="packages.x86_64.json"></script>
+</head>
+  <style>
+    :root {
+        --dstable: inline-table;
+        --dstaging: inline-table;
+        --dtesting: inline-table;
+        --dunstable: inline-table;
+    }
+  </style>
+
+	<body class="sidebar-collapse">
+        <div class="container">
+            <div class="form-group">
+                <p id="lastupdate"></p>
+                <input class="form-control" type="text" id="search" name="inputName" placeholder="Search" type="submit" autocomplete="on" />
+                <div class="custom-control custom-radio custom-control-inline">
+                    <input type="radio" id="x64" name="customRadioInline1" class="custom-control-input" checked>
+                    <label class="custom-control-label" for="x64">X64</label>
+                  </div>
+                  <div class="custom-control custom-radio custom-control-inline">
+                    <input type="radio" id="arm" name="customRadioInline1" class="custom-control-input">
+                    <label class="custom-control-label" for="arm">ARM</label>
+                  </div>
+                  <li class="dropdown">
+                    <a class="dropdown-toggle"  id="dropdown-editions" data-toggle="dropdown">
+                      <span>Filter</span>
+                      <span class="caret"></span>
+                    </a>
+                  <ul class="dropdown-menu dropdown-menu-bottom multi-level" aria-labelledby="dropdown-editions">
+                    <li class="dropdown-submenu">
+                      <a class="dropdown-item" onclick=getNew() aria-expanded="Dropright">New</a>    
+                    </li>
+                    <li class="dropdown-submenu">
+                      <a class="dropdown-item" onclick=getDeleted() aria-expanded="Dropright">Deleted</a>    
+                    </li>
+                    <li class="dropdown-submenu">
+                        <a class="dropdown-item" onclick=getModified() aria-expanded="Dropright">Modified</a>    
+                      </li>
+                      <li class="dropdown-submenu">
+                        <a class="dropdown-item" onclick=getKernels() aria-expanded="Dropright">Kernels</a>    
+                      </li>
+                    <li class="dropdown-submenu">
+                        <a class="dropdown-item" onclick=getKernelModules() aria-expanded="Dropright">Kernel Modules</a>
+                    </li>
+                    </ul>
+                    </li>
+            </div>
+            <div class="row">
+                <div class="col col-md-5 offset-md-2">
+                    <h2>Packages</h2>
+                </div>  
+            
+                <div class="col col-md-5">
+                   <h2>Branch</h2> 
+                </div>
+            </div>
+            <div class="row packages">
+              
+            </div>
+            <hr style="display: none;">
+          </div>
+               
+        <script type="text/javascript">
+        
+        const branch64 = "packages.x86_64.json"
+        const branchArm = "packages.arm.json"
+        const nameSorted = true
+        let itemsLimit = 50
+        let lastindex = 0
+        let blockViewUpdate = false
+        
+        
+        function build(results, stagingExists) {
+            $("h2").css("display", "block")
+            $("hr").css("display", "block") 
+            for (var key in results) {
+                $('.packages').append(versionsTemplate(key, results, stagingExists))
+            }
+            document.querySelectorAll('.versions div[title]').forEach(item => {
+                item.addEventListener('dblclick', event => {
+                    document.documentElement.style.setProperty("--d" + event.target.getAttribute('title').toLowerCase(), 'none');
+                })
+            })
+        }
+        
+        function realPkgName(pkgname) {
+            // remove repo before Name : "core#linux54"
+            if (pkgname.indexOf('#')>0) {
+                return pkgname.substr(0, pkgname.indexOf('#'));
+            } else {
+                return pkgname
+            }
+        }
+        
+        function versionsTemplate(key, packages, stagingExists) {
+            var name = realPkgName(key)
+            var tmp = ''
+            var supclass = ''
+            if (stagingExists) {
+                tmp = `<div title="Staging"><span>${packages[key].stable_staging}</span></div>`
+                supclass = 'staging'
+            }
+            let versions = `
+                <div title="Stable"><span>${packages[key].stable}</span></div>
+                ${tmp}
+                <div title="Testing"><span>${packages[key].testing}</span></div>
+                <div title="Unstable"><span>${packages[key].unstable}</span></div>
+                `
+            let template = `
+                    <div class="col-12">
+                        <hr>
+                    </div>
+                    <div class="col col-md-5 package offset-md-2">
+                        <span class="pkg">
+                           <a href="https://software.manjaro.org/package/${name}" target="_blank">${name}</a>
+                        </span>
+                        <span class="repo">
+                            ${packages[key].repository}
+                        </span>
+                    </div>
+                    <div class="col col-md-5 versions ${supclass}">${versions}</div>
+                `
+            return template
+        }
+        
+        function search(data, options) {
+            let packages = data.packages
+            let packagesTotal = packages.length
+            let lastUpdate = data.lastupdate
+            let stagingExists = data.stable_staging == 1
+            if (options.lastupdate) {
+                $('#lastupdate').text(`Last Updated: ${lastUpdate} ${packagesTotal} packages`)
+            }
+            
+            if (options.searchTerm || options.listview || options.filter) {
+                results = {}
+                if (options.listview) {
+                    searchInput().value = ""
+                    packages = data.packages.slice(lastindex, lastindex + itemsLimit)
+                    if (lastindex == 0) {
+                        blockViewUpdate = false
+                        $('.packages').empty()
+                    }
+                } else {
+                    $('.packages').empty()
+                    blockViewUpdate = true
+                    }
+                
+                if (!options.searchTerm) {
+                    searchInput().value = ""
+                }
+                
+                for (var index in packages) {
+                    let pkg_name = packages[index][0]
+                    let version = packages[index][1]
+                    
+                    if (options.listview) {
+                        lastindex++
+                        results[pkg_name] = version 
+                        if (lastindex == packagesTotal) {
+                            break
+                        }
+        
+                    } else if (pkg_name.includes(options.searchTerm)) {
+                        results[pkg_name] = version     
+        
+                    } else if (options.filter == "new") {
+                        if (version.stable == "n/a") {
+                            results[pkg_name] = version
+                        }  
+        
+                    } else if (options.filter == "deleted") {
+                        if (version.unstable == "n/a") {
+                            results[pkg_name] = version
+                        }
+                    } else if (options.filter == "modified") {
+                       if (version.stable != version.testing || version.stable != version.unstable) {
+                           results[pkg_name] = version
+                       }
+                    } else if (options.filter == "kernel-modules") {
+                        if ($('#x64').is(':checked')) {
+                            var regex = /\linux([0-9]{2,3})/g
+                            if (pkg_name.match(regex) && pkg_name.includes("-") && !pkg_name.endsWith("-headers#core")) {
+                                results[pkg_name] = version
+                            }
+                        }
+                        else if($('#arm').is(':checked')){
+                            if (pkg_name.startsWith("linux-") && pkg_name.includes("-")&&pkg_name.includes("-headers")) {
+                                results[pkg_name] = version
+                            }
+                        }
+                    }
+                     else if (options.filter == "kernels") {
+                        if ($('#x64').is(':checked')) {
+                            var regex = /\linux([0-9]{2,3})/g
+                            if (pkg_name.match(regex) && !pkg_name.includes("-") || pkg_name.endsWith("-headers#core")) {
+                                results[pkg_name] = version
+                            }
+                        } else if ($('#arm').is(':checked')) {
+                            if (pkg_name.startsWith("linux-")&&!pkg_name.includes("-headers")) {
+                                results[pkg_name] = version
+                            }
+                        }
+                    }
+                } 
+                //console.log(results) 
+                build(results, stagingExists)   
+            }
+        }
+        
+        function getData(
+            options = {}) {
+                let architecture = ""
+                if ($('#x64').is(':checked')) {
+                    architecture = branch64
+                } else if ($('#arm').is(':checked')) {
+                    architecture = branchArm
+                }
+                $.ajax({
+                    url: `${architecture}`,
+                    crossDomain: true,
+                    cache: true,
+                    "method": "GET",
+                    "headers": {
+                        "accept": "application/json",
+                        "Access-Control-Allow-Origin":"*"
+                    },
+                    success: function(data) {
+                        if (nameSorted) {
+                            data.packages.sort(function(a, b) {
+                                var orderBool = a[0] > b[0];
+                                return orderBool ? 1 : -1;
+                            })
+                        }
+                        search(data, options) 
+                    },
+                    error: function(error) { 
+                        console.log(error)   
+                    }
+                });
+        }
+        
+        function getDeleted() {
+             getData({filter:"deleted"})
+        }
+        
+        function getNew() {
+             getData({filter:"new"})
+        }
+        
+        function getModified() {
+             getData({filter:"modified"})
+        }
+        
+        function getKernels() {
+             getData({filter:"kernels"})
+        }
+        function getKernelModules() {
+            getData({ filter: "kernel-modules" })
+        }
+        
+        function searchInput() {
+            return document.getElementById("search");
+        }
+        
+        function onScroll() {
+                if ((window.innerHeight + Math.ceil(window.pageYOffset)) >= document.body.offsetHeight) {
+                    if (lastindex != 0 && !blockViewUpdate) { 
+                    //console.log(document.body.offsetHeight, Math.ceil(window.pageYOffset))
+                    getData({listview:true})
+                    }
+                }
+            }
+        
+        function debounce(func, wait, immediate) {
+            var timeout;
+            return function() {
+                var context = this, args = arguments;
+                var later = function() {
+                    timeout = null;
+                    if (!immediate) func.apply(context, args);
+                };
+                var callNow = immediate && !timeout;
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+                if (callNow) func.apply(context, args);
+            };
+        };
+        
+        $(document).ready(function () {  
+            const query = new URLSearchParams(window.location.search).get("query")
+            
+            $("#x64").click(function(){
+                lastindex = 0
+                $('#x64').attr('checked', true)
+                $('#arm').attr('checked', false)
+                searchInput().value = ""
+                getData({listview:true})
+            });  
+        
+            $("#arm").click(function(){
+                lastindex = 0
+                $('#arm').attr('checked', true)
+                $('#x64').attr('checked', false)
+                searchInput().value = ""
+                getData({listview:true})
+            });
+        
+            var timedSearch = debounce(function() {
+                let searchTerm = searchInput().value.toLowerCase()
+                if (searchTerm.length > 1) {
+                    getData({"searchTerm": searchTerm })
+                }   
+            }, 1500);
+         
+            searchInput().addEventListener("keyup", function(event) {
+                timedSearch()
+            })
+            searchInput().addEventListener("keypress", function(event) {
+                if(event.keyCode == 32){
+                    event.returnValue = false;
+                }
+            })
+         
+        
+            if (query) {
+                //console.log('query:', query)
+                searchInput().value = query
+                getData({searchTerm: query, lastupdate:true})
+            } else {
+                getData({listview:true, lastupdate:true})
+            }
+            
+            $(document.body).on('touchmove', onScroll); // for mobile
+            $(window).on('scroll', onScroll); 
+        })      
+        </script>
+    </div>
+  </body>
+</html>

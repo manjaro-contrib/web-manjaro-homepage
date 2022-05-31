@@ -1,38 +1,36 @@
 <!doctype html>
 <html lang="en">
   {{partial "head" . }}
-  <body class="{{ replace .Params.Title " " "-" | lower }} {{if eq .Title "News"}}{{ .Params.class | default "news" }}{{ else }}{{ .Params.class | default "page" }}{{ end }} sidebar-collapse">
-    {{ partial "loading-screen" . }} 
-    {{ if not .IsHome}}
-        {{ partial "navbar" . }} 
-      {{ else }}
-        {{ partial "nav-image-header" . }}
-        <div class="{{ .Params.wrapper | default "wrapper" }}">
-          {{ if eq .Params.class "landing-page" }}
-          <div class="page-header {{ .Params.headerstyle | default "page-header-small"}}" filter-color="{{ .Param "tint" | default "orange" }}">
-            <div class="page-header-image" data-parallax="true" style="background-image: url('{{ (.Param "background")  | default "img/header.jpg" | absURL }}');">
-            </div>
-            {{ else }}
-            <div class="page-header {{ .Params.headerstyle | default "page-header-small"}}" filter-color="{{ .Param "tint" | default "orange" }}">
-                <div class="page-header-image" data-parallax="true" style="background-image: url('{{ (.Param "background")  | default "img/header.jpg" | absURL }}');">
-                </div>
-                {{end}}                
-                {{ block "title" . }}
-                {{ end }}
-            </div>
-      {{ end }}
-      {{ if not .IsHome}}
-        <div class="{{ .Params.section | default "section"}}" style="min-height: 90vh;">
+
+  <style>
+    :root {
+        --dstable: inline-table;
+        --dstaging: inline-table;
+        --dtesting: inline-table;
+        --dunstable: inline-table;
+    }
+    .container {
+      padding-top: 0 !important;
+    }
+
+    footer {
+      display: none;
+    }
+  </style>
+
+	<body class="branch sidebar-collapse">
+        <div class="section" style="min-height: 90vh;">
             <div class="container">
+
             {{ block "body" . }}
-	          {{ end }}
+            {{ end }}
+
             </div>
         </div>
-      {{ end }}
-      {{ partial "footer" . }}
     </div>
-  </div>
   </body>
 {{partial "javascript" . }}
+{{ block "script" . }}
+{{ end }}
 </html>
 
